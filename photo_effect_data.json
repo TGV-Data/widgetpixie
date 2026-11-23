@@ -1,0 +1,519 @@
+[
+  {
+    "id": 1,
+    "listSvg": [
+      "Template_V1/photo_effect/data_1/svg_1.svg",
+      "Template_V1/photo_effect/data_1/svg_2.svg",
+      "Template_V1/photo_effect/data_1/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_1/cap_1.png",
+      "Template_V1/photo_effect/data_1/cap_2.png",
+      "Template_V1/photo_effect/data_1/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_1/background.png",
+    "sticker": "Template_V1/photo_effect/data_1/sticker.png",
+    "effectJson": "Template_V1/photo_effect/data_1/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_1/thumbnail.png"
+  },
+  {
+    "id": 2,
+    "listSvg": [
+      "Template_V1/photo_effect/data_10/svg_1.svg",
+      "Template_V1/photo_effect/data_10/svg_2.svg",
+      "Template_V1/photo_effect/data_10/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_10/cap_1.png",
+      "Template_V1/photo_effect/data_10/cap_2.png",
+      "Template_V1/photo_effect/data_10/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_10/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_10/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_10/thumbnail.png"
+  },
+  {
+    "id": 3,
+    "listSvg": [
+      "Template_V1/photo_effect/data_11/svg_1.svg",
+      "Template_V1/photo_effect/data_11/svg_2.svg",
+      "Template_V1/photo_effect/data_11/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_11/cap_1.png",
+      "Template_V1/photo_effect/data_11/cap_2.png",
+      "Template_V1/photo_effect/data_11/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_11/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_11/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_11/thumbnail.png"
+  },
+  {
+    "id": 4,
+    "listSvg": [
+      "Template_V1/photo_effect/data_12/svg_1.svg",
+      "Template_V1/photo_effect/data_12/svg_2.svg",
+      "Template_V1/photo_effect/data_12/svg_3.svg",
+      "Template_V1/photo_effect/data_12/svg_4.svg",
+      "Template_V1/photo_effect/data_12/svg_5.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_12/cap_1.png",
+      "Template_V1/photo_effect/data_12/cap_2.png",
+      "Template_V1/photo_effect/data_12/cap_3.png",
+      "Template_V1/photo_effect/data_12/cap_4.png",
+      "Template_V1/photo_effect/data_12/cap_5.png"
+    ],
+    "background": "Template_V1/photo_effect/data_12/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_12/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_12/thumbnail.png"
+  },
+  {
+    "id": 5,
+    "listSvg": [
+      "Template_V1/photo_effect/data_13/svg_1.svg",
+      "Template_V1/photo_effect/data_13/svg_2.svg",
+      "Template_V1/photo_effect/data_13/svg_3.svg",
+      "Template_V1/photo_effect/data_13/svg_4.svg",
+      "Template_V1/photo_effect/data_13/svg_5.svg",
+      "Template_V1/photo_effect/data_13/svg_6.svg",
+      "Template_V1/photo_effect/data_13/svg_7.svg",
+      "Template_V1/photo_effect/data_13/svg_8.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_13/cap_1.png",
+      "Template_V1/photo_effect/data_13/cap_2.png",
+      "Template_V1/photo_effect/data_13/cap_3.png",
+      "Template_V1/photo_effect/data_13/cap_4.png",
+      "Template_V1/photo_effect/data_13/cap_5.png",
+      "Template_V1/photo_effect/data_13/cap_6.png",
+      "Template_V1/photo_effect/data_13/cap_7.png",
+      "Template_V1/photo_effect/data_13/cap_8.png"
+    ],
+    "background": "Template_V1/photo_effect/data_13/background.png",
+    "sticker": "Template_V1/photo_effect/data_13/sticker.png",
+    "effectJson": "Template_V1/photo_effect/data_13/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_13/thumbnail.png"
+  },
+  {
+    "id": 6,
+    "listSvg": [
+      "Template_V1/photo_effect/data_14/svg_1.svg",
+      "Template_V1/photo_effect/data_14/svg_2.svg",
+      "Template_V1/photo_effect/data_14/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_14/cap_1.png",
+      "Template_V1/photo_effect/data_14/cap_2.png",
+      "Template_V1/photo_effect/data_14/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_14/background.png",
+    "sticker": "Template_V1/photo_effect/data_14/sticker.png",
+    "effectJson": "Template_V1/photo_effect/data_14/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_14/thumbnail.png"
+  },
+  {
+    "id": 7,
+    "listSvg": [
+      "Template_V1/photo_effect/data_15/svg_1.svg",
+      "Template_V1/photo_effect/data_15/svg_2.svg",
+      "Template_V1/photo_effect/data_15/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_15/cap_1.png",
+      "Template_V1/photo_effect/data_15/cap_2.png",
+      "Template_V1/photo_effect/data_15/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_15/background.png",
+    "sticker": "Template_V1/photo_effect/data_15/sticker.png",
+    "effectJson": "Template_V1/photo_effect/data_15/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_15/thumbnail.png"
+  },
+  {
+    "id": 8,
+    "listSvg": [
+      "Template_V1/photo_effect/data_16/svg_1.svg",
+      "Template_V1/photo_effect/data_16/svg_2.svg",
+      "Template_V1/photo_effect/data_16/svg_3.svg",
+      "Template_V1/photo_effect/data_16/svg_4.svg",
+      "Template_V1/photo_effect/data_16/svg_5.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_16/cap_1.png",
+      "Template_V1/photo_effect/data_16/cap_2.png",
+      "Template_V1/photo_effect/data_16/cap_3.png",
+      "Template_V1/photo_effect/data_16/cap_4.png",
+      "Template_V1/photo_effect/data_16/cap_5.png"
+    ],
+    "background": "Template_V1/photo_effect/data_16/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_16/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_16/thumbnail.png"
+  },
+  {
+    "id": 9,
+    "listSvg": [
+      "Template_V1/photo_effect/data_17/svg_1.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_17/cap_1.png"
+    ],
+    "background": "Template_V1/photo_effect/data_17/background.png",
+    "sticker": "Template_V1/photo_effect/data_17/sticker.png",
+    "effectJson": "Template_V1/photo_effect/data_17/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_17/thumbnail.png"
+  },
+  {
+    "id": 10,
+    "listSvg": [
+      "Template_V1/photo_effect/data_18/svg_1.svg",
+      "Template_V1/photo_effect/data_18/svg_2.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_18/cap_1.png",
+      "Template_V1/photo_effect/data_18/cap_2.png"
+    ],
+    "background": "Template_V1/photo_effect/data_18/background.png",
+    "sticker": "Template_V1/photo_effect/data_18/sticker.png",
+    "effectJson": "Template_V1/photo_effect/data_18/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_18/thumbnail.png"
+  },
+  {
+    "id": 11,
+    "listSvg": [
+      "Template_V1/photo_effect/data_19/svg_1.svg",
+      "Template_V1/photo_effect/data_19/svg_2.svg",
+      "Template_V1/photo_effect/data_19/svg_3.svg",
+      "Template_V1/photo_effect/data_19/svg_4.svg",
+      "Template_V1/photo_effect/data_19/svg_5.svg",
+      "Template_V1/photo_effect/data_19/svg_6.svg",
+      "Template_V1/photo_effect/data_19/svg_7.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_19/cap_1.png",
+      "Template_V1/photo_effect/data_19/cap_2.png",
+      "Template_V1/photo_effect/data_19/cap_3.png",
+      "Template_V1/photo_effect/data_19/cap_4.png",
+      "Template_V1/photo_effect/data_19/cap_5.png",
+      "Template_V1/photo_effect/data_19/cap_6.png",
+      "Template_V1/photo_effect/data_19/cap_7.png"
+    ],
+    "background": "Template_V1/photo_effect/data_19/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_19/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_19/thumbnail.png"
+  },
+  {
+    "id": 12,
+    "listSvg": [
+      "Template_V1/photo_effect/data_2/svg_1.svg",
+      "Template_V1/photo_effect/data_2/svg_2.svg",
+      "Template_V1/photo_effect/data_2/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_2/cap_1.png",
+      "Template_V1/photo_effect/data_2/cap_2.png",
+      "Template_V1/photo_effect/data_2/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_2/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_2/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_2/thumbnail.png"
+  },
+  {
+    "id": 13,
+    "listSvg": [
+      "Template_V1/photo_effect/data_20/svg_1.svg",
+      "Template_V1/photo_effect/data_20/svg_2.svg",
+      "Template_V1/photo_effect/data_20/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_20/cap_1.png",
+      "Template_V1/photo_effect/data_20/cap_2.png",
+      "Template_V1/photo_effect/data_20/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_20/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_20/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_20/thumbnail.png"
+  },
+  {
+    "id": 14,
+    "listSvg": [
+      "Template_V1/photo_effect/data_21/svg_1.svg",
+      "Template_V1/photo_effect/data_21/svg_2.svg",
+      "Template_V1/photo_effect/data_21/svg_3.svg",
+      "Template_V1/photo_effect/data_21/svg_4.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_21/cap_1.png",
+      "Template_V1/photo_effect/data_21/cap_2.png",
+      "Template_V1/photo_effect/data_21/cap_3.png",
+      "Template_V1/photo_effect/data_21/cap_4.png"
+    ],
+    "background": "Template_V1/photo_effect/data_21/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_21/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_21/thumbnail.png"
+  },
+  {
+    "id": 15,
+    "listSvg": [
+      "Template_V1/photo_effect/data_22/svg_1.svg",
+      "Template_V1/photo_effect/data_22/svg_2.svg",
+      "Template_V1/photo_effect/data_22/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_22/cap_1.png",
+      "Template_V1/photo_effect/data_22/cap_2.png",
+      "Template_V1/photo_effect/data_22/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_22/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_22/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_22/thumbnail.png"
+  },
+  {
+    "id": 16,
+    "listSvg": [
+      "Template_V1/photo_effect/data_23/svg_1.svg",
+      "Template_V1/photo_effect/data_23/svg_2.svg",
+      "Template_V1/photo_effect/data_23/svg_3.svg",
+      "Template_V1/photo_effect/data_23/svg_4.svg",
+      "Template_V1/photo_effect/data_23/svg_5.svg",
+      "Template_V1/photo_effect/data_23/svg_6.svg",
+      "Template_V1/photo_effect/data_23/svg_7.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_23/cap_1.png",
+      "Template_V1/photo_effect/data_23/cap_2.png",
+      "Template_V1/photo_effect/data_23/cap_3.png",
+      "Template_V1/photo_effect/data_23/cap_4.png",
+      "Template_V1/photo_effect/data_23/cap_5.png",
+      "Template_V1/photo_effect/data_23/cap_6.png",
+      "Template_V1/photo_effect/data_23/cap_7.png"
+    ],
+    "background": "Template_V1/photo_effect/data_23/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_23/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_23/thumbnail.png"
+  },
+  {
+    "id": 17,
+    "listSvg": [
+      "Template_V1/photo_effect/data_24/svg_1.svg",
+      "Template_V1/photo_effect/data_24/svg_2.svg",
+      "Template_V1/photo_effect/data_24/svg_3.svg",
+      "Template_V1/photo_effect/data_24/svg_4.svg",
+      "Template_V1/photo_effect/data_24/svg_5.svg",
+      "Template_V1/photo_effect/data_24/svg_6.svg",
+      "Template_V1/photo_effect/data_24/svg_7.svg",
+      "Template_V1/photo_effect/data_24/svg_8.svg",
+      "Template_V1/photo_effect/data_24/svg_9.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_24/cap_1.png",
+      "Template_V1/photo_effect/data_24/cap_2.png",
+      "Template_V1/photo_effect/data_24/cap_3.png",
+      "Template_V1/photo_effect/data_24/cap_4.png",
+      "Template_V1/photo_effect/data_24/cap_5.png",
+      "Template_V1/photo_effect/data_24/cap_6.png",
+      "Template_V1/photo_effect/data_24/cap_7.png",
+      "Template_V1/photo_effect/data_24/cap_8.png",
+      "Template_V1/photo_effect/data_24/cap_9.png"
+    ],
+    "background": "Template_V1/photo_effect/data_24/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_24/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_24/thumbnail.png"
+  },
+  {
+    "id": 18,
+    "listSvg": [
+      "Template_V1/photo_effect/data_25/svg_2.svg",
+      "Template_V1/photo_effect/data_25/svg_3.svg",
+      "Template_V1/photo_effect/data_25/svg_4.svg",
+      "Template_V1/photo_effect/data_25/svg_5.svg",
+      "Template_V1/photo_effect/data_25/svg_6.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_25/cap_2.png",
+      "Template_V1/photo_effect/data_25/cap_3.png",
+      "Template_V1/photo_effect/data_25/cap_4.png",
+      "Template_V1/photo_effect/data_25/cap_5.png",
+      "Template_V1/photo_effect/data_25/cap_6.png"
+    ],
+    "background": "Template_V1/photo_effect/data_25/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_25/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_25/thumbnail.png"
+  },
+  {
+    "id": 19,
+    "listSvg": [
+      "Template_V1/photo_effect/data_26/svg_1.svg",
+      "Template_V1/photo_effect/data_26/svg_2.svg",
+      "Template_V1/photo_effect/data_26/svg_3.svg",
+      "Template_V1/photo_effect/data_26/svg_4.svg",
+      "Template_V1/photo_effect/data_26/svg_5.svg",
+      "Template_V1/photo_effect/data_26/svg_6.svg",
+      "Template_V1/photo_effect/data_26/svg_7.svg",
+      "Template_V1/photo_effect/data_26/svg_8.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_26/cap_1.png",
+      "Template_V1/photo_effect/data_26/cap_2.png",
+      "Template_V1/photo_effect/data_26/cap_3.png",
+      "Template_V1/photo_effect/data_26/cap_4.png",
+      "Template_V1/photo_effect/data_26/cap_5.png",
+      "Template_V1/photo_effect/data_26/cap_6.png",
+      "Template_V1/photo_effect/data_26/cap_7.png",
+      "Template_V1/photo_effect/data_26/cap_8.png"
+    ],
+    "background": "Template_V1/photo_effect/data_26/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_26/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_26/thumbnail.png"
+  },
+  {
+    "id": 20,
+    "listSvg": [
+      "Template_V1/photo_effect/data_27/svg_1.svg",
+      "Template_V1/photo_effect/data_27/svg_2.svg",
+      "Template_V1/photo_effect/data_27/svg_3.svg",
+      "Template_V1/photo_effect/data_27/svg_4.svg",
+      "Template_V1/photo_effect/data_27/svg_5.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_27/cap_1.png",
+      "Template_V1/photo_effect/data_27/cap_2.png",
+      "Template_V1/photo_effect/data_27/cap_3.png",
+      "Template_V1/photo_effect/data_27/cap_4.png",
+      "Template_V1/photo_effect/data_27/cap_5.png"
+    ],
+    "background": "Template_V1/photo_effect/data_27/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_27/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_27/thumbnail.png"
+  },
+  {
+    "id": 21,
+    "listSvg": [
+      "Template_V1/photo_effect/data_3/svg_1.svg",
+      "Template_V1/photo_effect/data_3/svg_2.svg",
+      "Template_V1/photo_effect/data_3/svg_3.svg",
+      "Template_V1/photo_effect/data_3/svg_4.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_3/cap_1.png",
+      "Template_V1/photo_effect/data_3/cap_2.png",
+      "Template_V1/photo_effect/data_3/cap_3.png",
+      "Template_V1/photo_effect/data_3/cap_4.png"
+    ],
+    "background": "Template_V1/photo_effect/data_3/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_3/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_3/thumbnail.png"
+  },
+  {
+    "id": 22,
+    "listSvg": [
+      "Template_V1/photo_effect/data_4/svg_1.svg",
+      "Template_V1/photo_effect/data_4/svg_2.svg",
+      "Template_V1/photo_effect/data_4/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_4/cap_1.png",
+      "Template_V1/photo_effect/data_4/cap_2.png",
+      "Template_V1/photo_effect/data_4/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_4/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_4/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_4/thumbnail.png"
+  },
+  {
+    "id": 23,
+    "listSvg": [
+      "Template_V1/photo_effect/data_5/svg_1.svg",
+      "Template_V1/photo_effect/data_5/svg_2.svg",
+      "Template_V1/photo_effect/data_5/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_5/cap_1.png",
+      "Template_V1/photo_effect/data_5/cap_2.png",
+      "Template_V1/photo_effect/data_5/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_5/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_5/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_5/thumbnail.png"
+  },
+  {
+    "id": 24,
+    "listSvg": [
+      "Template_V1/photo_effect/data_6/svg_1.svg",
+      "Template_V1/photo_effect/data_6/svg_2.svg",
+      "Template_V1/photo_effect/data_6/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_6/cap_1.png",
+      "Template_V1/photo_effect/data_6/cap_2.png",
+      "Template_V1/photo_effect/data_6/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_6/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_6/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_6/thumbnail.png"
+  },
+  {
+    "id": 25,
+    "listSvg": [
+      "Template_V1/photo_effect/data_7/svg_1.svg",
+      "Template_V1/photo_effect/data_7/svg_2.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_7/cap_1.png",
+      "Template_V1/photo_effect/data_7/cap_2.png"
+    ],
+    "background": "Template_V1/photo_effect/data_7/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_7/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_7/thumbnail.png"
+  },
+  {
+    "id": 26,
+    "listSvg": [
+      "Template_V1/photo_effect/data_8/svg_1.svg",
+      "Template_V1/photo_effect/data_8/svg_2.svg",
+      "Template_V1/photo_effect/data_8/svg_3.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_8/cap_1.png",
+      "Template_V1/photo_effect/data_8/cap_2.png",
+      "Template_V1/photo_effect/data_8/cap_3.png"
+    ],
+    "background": "Template_V1/photo_effect/data_8/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_8/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_8/thumbnail.png"
+  },
+  {
+    "id": 27,
+    "listSvg": [
+      "Template_V1/photo_effect/data_9/svg_1.svg",
+      "Template_V1/photo_effect/data_9/svg_2.svg"
+    ],
+    "listCap": [
+      "Template_V1/photo_effect/data_9/cap_1.png",
+      "Template_V1/photo_effect/data_9/cap_2.png"
+    ],
+    "background": "Template_V1/photo_effect/data_9/background.png",
+    "sticker": "",
+    "effectJson": "Template_V1/photo_effect/data_9/effect.json",
+    "thumbnail": "Template_V1/photo_effect/data_9/thumbnail.png"
+  }
+]

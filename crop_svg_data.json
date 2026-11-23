@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "backgroundUrl": "Template_V1/crop_svg/background/bg_svg_1.png",
+    "maskUrl": "Template_V1/crop_svg/mask/mask_svg_1.svg"
+  },
+  {
+    "id": 2,
+    "backgroundUrl": "Template_V1/crop_svg/background/bg_svg_2.png",
+    "maskUrl": "Template_V1/crop_svg/mask/mask_svg_2.svg"
+  },
+  {
+    "id": 3,
+    "backgroundUrl": "Template_V1/crop_svg/background/bg_svg_3.png",
+    "maskUrl": "Template_V1/crop_svg/mask/mask_svg_3.svg"
+  },
+  {
+    "id": 4,
+    "backgroundUrl": "Template_V1/crop_svg/background/bg_svg_4.png",
+    "maskUrl": "Template_V1/crop_svg/mask/mask_svg_4.svg"
+  },
+  {
+    "id": 5,
+    "backgroundUrl": "Template_V1/crop_svg/background/bg_svg_5.png",
+    "maskUrl": "Template_V1/crop_svg/mask/mask_svg_5.svg"
+  }
+]
