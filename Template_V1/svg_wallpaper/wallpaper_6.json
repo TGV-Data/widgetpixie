@@ -1,0 +1,24 @@
+{
+  "id": 6,
+  "viewBoxWidth": 1080,
+  "viewBoxHeight": 2340,
+  "slots": [
+    {
+      "id": 1,
+      "pathData": "M928.625 224.508H235.125V702.906H928.625V224.508Z",
+      "placeholderColorHex": "#EEEDFE"
+    },
+    {
+      "id": 2,
+      "pathData": "M928.625 719.359H235.125V1227.14H928.625V719.359Z",
+      "placeholderColorHex": "#E1F5EE"
+    },
+    {
+      "id": 3,
+      "pathData": "M928.625 1243.6H235.125V1705.54H928.625V1243.6Z",
+      "placeholderColorHex": "#FAECE7"
+    }
+  ],
+  "backgroundUrl": "Template_V1/svg_wallpaper/wallpaper_background_6.png",
+  "stickerUrl": "Template_V1/svg_wallpaper/wallpaper_background_1.png"
+}

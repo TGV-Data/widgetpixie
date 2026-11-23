@@ -1,0 +1,49 @@
+{
+  "id": 2,
+  "viewBoxWidth": 1080,
+  "viewBoxHeight": 2340,
+  "slots": [
+    {
+      "id": 1,
+      "pathData": "M1074.49 1369.46L674.336 1269.28L574.153 1669.43L974.307 1769.62L1074.49 1369.46Z",
+      "placeholderColorHex": "#EEEDFE"
+    },
+    {
+      "id": 2,
+      "pathData": "M396.09 1268.91L51.8984 1352.04L135.025 1696.23L479.216 1613.11L396.09 1268.91Z",
+      "placeholderColorHex": "#E1F5EE"
+    },
+    {
+      "id": 3,
+      "pathData": "M236.734 836.619L0.601562 914.074L78.057 1150.21L314.189 1072.75L236.734 836.619Z",
+      "placeholderColorHex": "#FAECE7"
+    },
+    {
+      "id": 4,
+      "pathData": "M1053.79 831.886L806.469 807.631L782.214 1054.96L1029.54 1079.21L1053.79 831.886Z",
+      "placeholderColorHex": "#FFF3E0"
+    },
+    {
+      "id": 5,
+      "pathData": "M280.92 307L10.9688 422.984L126.953 692.936L396.905 576.951L280.92 307Z",
+      "placeholderColorHex": "#F3E5F5"
+    },
+    {
+      "id": 6,
+      "pathData": "M1052.88 407.145L840.391 320.9L754.146 533.387L966.632 619.631L1052.88 407.145Z",
+      "placeholderColorHex": "#EEEDFE"
+    },
+    {
+      "id": 7,
+      "pathData": "M730.669 264.87L436.891 269.402L441.423 563.18L735.201 558.648L730.669 264.87Z",
+      "placeholderColorHex": "#E1F5EE"
+    },
+    {
+      "id": 8,
+      "pathData": "M739.065 739.376L327.383 765.396L353.404 1177.08L765.086 1151.06L739.065 739.376Z",
+      "placeholderColorHex": "#FAECE7"
+    }
+  ],
+  "backgroundUrl": "Template_V1/svg_wallpaper/wallpaper_background_2.png",
+  "stickerUrl": "Template_V1/svg_wallpaper/wallpaper_background_1.png"
+}
