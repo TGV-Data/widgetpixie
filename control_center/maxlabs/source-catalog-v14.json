@@ -1,0 +1,2180 @@
+{
+  "groups": [
+    {
+      "title": "🪔 Diwali",
+      "folder": "diwali",
+      "controls": "diwali.json"
+    },
+    {
+      "title": "🎄 Christmas",
+      "folder": "christmas",
+      "controls": "christmas.json"
+    },
+    {
+      "title": "🌸 Pink",
+      "folder": "pink_pink",
+      "controls": "pink_pink.json"
+    },
+    {
+      "title": "🎆 New Year",
+      "folder": "new_year",
+      "controls": "new_year.json"
+    },
+    {
+      "title": "🎆 Lunar New Year",
+      "folder": "lunar_new_year",
+      "controls": "lunar_new_year.json"
+    },
+    {
+      "title": "🇲🇽 Mexico Day",
+      "folder": "mexico_day",
+      "controls": "mexico_day.json"
+    },
+    {
+      "title": "📱 iOS 27",
+      "folder": "ios_27",
+      "controls": "ios_27.json"
+    },
+    {
+      "title": "📱 iOS 26",
+      "folder": "ios_26",
+      "controls": "ios_26.json"
+    },
+    {
+      "title": "🌸 Aesthetic",
+      "folder": "aesthetic",
+      "controls": "aesthetic.json"
+    },
+    {
+      "title": "🎌 Anime",
+      "folder": "anime",
+      "controls": "anime.json"
+    },
+    {
+      "title": "🌙 Dark",
+      "folder": "dark",
+      "controls": "dark.json"
+    },
+    {
+      "title": "✨ Glitter",
+      "folder": "glitter",
+      "controls": "glitter.json"
+    },
+    {
+      "title": "🐱 Kawaii",
+      "folder": "kawaii",
+      "controls": "kawaii.json"
+    },
+    {
+      "title": "⚪ Simple",
+      "folder": "simple",
+      "controls": "simple.json"
+    },
+    {
+      "title": "🏖️ Summer Break",
+      "folder": "summer_break",
+      "controls": "summer_break.json"
+    },
+    {
+      "title": "🐾 Animal",
+      "folder": "animal",
+      "controls": "animal.json"
+    },
+    {
+      "title": "🇰🇷 Cute Korea",
+      "folder": "cute_korea",
+      "controls": "cute_korea.json"
+    },
+    {
+      "title": "🎮 Game",
+      "folder": "game",
+      "controls": "game.json"
+    },
+    {
+      "title": "😈 Kuromi",
+      "folder": "kuromi",
+      "controls": "kuromi.json"
+    },
+    {
+      "title": "💝 Valentine",
+      "folder": "valentine",
+      "controls": "valentine.json"
+    },
+    {
+      "title": "🎃 Halloween",
+      "folder": "halloween",
+      "controls": "halloween.json"
+    },
+    {
+      "title": "🦃 Thanksgiving",
+      "folder": "thanksgiving",
+      "controls": "thanksgiving.json"
+    }
+  ],
+  "items": [
+    {
+      "id": "control_golden_diya",
+      "name": "Golden Diya",
+      "designer": "",
+      "folder": "controls/diwali/golden_diya",
+      "thumbnail": "preview.webp",
+      "zipName": "golden_diya.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Gold",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_sparkling_diya",
+      "name": "Sparkling Diya",
+      "designer": "",
+      "folder": "controls/diwali/sparkling_diya",
+      "thumbnail": "preview.webp",
+      "zipName": "sparkling_diya.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_diwali_night",
+      "name": "Diwali Night",
+      "designer": "",
+      "folder": "controls/diwali/diwali_night",
+      "thumbnail": "preview.webp",
+      "zipName": "diwali_night.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Night",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_purple_festival",
+      "name": "Purple Festival",
+      "designer": "",
+      "folder": "controls/diwali/purple_festival",
+      "thumbnail": "preview.webp",
+      "zipName": "purple_festival.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Purple",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_ivory_glow",
+      "name": "Ivory Glow",
+      "designer": "",
+      "folder": "controls/diwali/ivory_glow",
+      "thumbnail": "preview.webp",
+      "zipName": "ivory_glow.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#000000",
+      "tag": [
+        "Glow",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_royal_diwali",
+      "name": "Royal Diwali",
+      "designer": "",
+      "folder": "controls/diwali/royal_diwali",
+      "thumbnail": "preview.webp",
+      "zipName": "royal_diwali.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_sacred_light",
+      "name": "Sacred Light",
+      "designer": "",
+      "folder": "controls/diwali/sacred_light",
+      "thumbnail": "preview.webp",
+      "zipName": "sacred_light.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_amethyst_diya",
+      "name": "Amethyst Diya",
+      "designer": "",
+      "folder": "controls/diwali/amethyst_diya",
+      "thumbnail": "preview.webp",
+      "zipName": "amethyst_diya.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_divine_lakshmi",
+      "name": "Divine Lakshmi",
+      "designer": "",
+      "folder": "controls/diwali/divine_lakshmi",
+      "thumbnail": "preview.webp",
+      "zipName": "divine_lakshmi.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_amber_flame",
+      "name": "Amber Flame",
+      "designer": "",
+      "folder": "controls/diwali/amber_flame",
+      "thumbnail": "preview.webp",
+      "zipName": "amber_flame.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_blue_snowfall",
+      "name": "Blue Snowfall",
+      "designer": "",
+      "folder": "controls/christmas/blue_snowfall",
+      "thumbnail": "preview.webp",
+      "zipName": "blue_snowfall.zip",
+      "isNew": true,
+      "songColor": "#07213A",
+      "artistColor": "#07213A",
+      "statusBarColor": "#05336C",
+      "tag": [
+        "Blue",
+        "Winter",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_classic_christmas",
+      "name": "Classic Christmas",
+      "designer": "",
+      "folder": "controls/christmas/classic_christmas",
+      "thumbnail": "preview.webp",
+      "zipName": "classic_christmas.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#000000",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_cozy_cocoa",
+      "name": "Cozy Cocoa",
+      "designer": "",
+      "folder": "controls/christmas/cozy_cocoa",
+      "thumbnail": "preview.webp",
+      "zipName": "cozy_cocoa.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_frosty_blue",
+      "name": "Frosty Blue",
+      "designer": "",
+      "folder": "controls/christmas/frosty_blue",
+      "thumbnail": "preview.webp",
+      "zipName": "frosty_blue.zip",
+      "isNew": true,
+      "songColor": "#0B3D76",
+      "artistColor": "#0B3D76",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Blue",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_pastel_christmas",
+      "name": "Pastel Christmas",
+      "designer": "",
+      "folder": "controls/christmas/pastel_christmas",
+      "thumbnail": "preview.webp",
+      "zipName": "pastel_christmas.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#000000",
+      "tag": [
+        "Pastel",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_pink_christmas",
+      "name": "Pink Christmas",
+      "designer": "",
+      "folder": "controls/christmas/pink_christmas",
+      "thumbnail": "preview.webp",
+      "zipName": "pink_christmas.zip",
+      "isNew": true,
+      "songColor": "#550431",
+      "artistColor": "#550431",
+      "statusBarColor": "#A81242",
+      "tag": [
+        "Pink",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_pink_snowman",
+      "name": "Pink Snowman",
+      "designer": "",
+      "folder": "controls/christmas/pink_snowman",
+      "thumbnail": "preview.webp",
+      "zipName": "pink_snowman.zip",
+      "isNew": true,
+      "songColor": "#550435",
+      "artistColor": "#550435",
+      "statusBarColor": "#000000",
+      "tag": [
+        "Pink",
+        "Winter",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_santa_delight",
+      "name": "Santa Delight",
+      "designer": "",
+      "folder": "controls/christmas/santa_delight",
+      "thumbnail": "preview.webp",
+      "zipName": "santa_delight.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_snowy_santa",
+      "name": "Snowy Santa",
+      "designer": "",
+      "folder": "controls/christmas/snowy_santa",
+      "thumbnail": "preview.webp",
+      "zipName": "snowy_santa.zip",
+      "isNew": true,
+      "songColor": "#550433",
+      "artistColor": "#550433",
+      "statusBarColor": "#511501",
+      "tag": [
+        "Winter",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_winter_wonderland",
+      "name": "Winter Wonderland",
+      "designer": "",
+      "folder": "controls/christmas/winter_wonderland",
+      "thumbnail": "preview.webp",
+      "zipName": "winter_wonderland.zip",
+      "isNew": true,
+      "songColor": "#550432",
+      "artistColor": "#550432",
+      "statusBarColor": "#0B234E",
+      "tag": [
+        "Winter",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_pink_snowflake",
+      "name": "Pink Snowflake",
+      "designer": "",
+      "folder": "controls/christmas/pink_snowflake",
+      "thumbnail": "preview.webp",
+      "zipName": "pink_snowflake.zip",
+      "isNew": true,
+      "songColor": "#68000A",
+      "artistColor": "#68000A",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Pink",
+        "Winter",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_blue_winter_glow",
+      "name": "Blue Winter Glow",
+      "designer": "",
+      "folder": "controls/christmas/blue_winter_glow",
+      "thumbnail": "preview.webp",
+      "zipName": "blue_winter_glow.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Blue",
+        "Glow",
+        "Winter"
+      ]
+    },
+    {
+      "id": "control_emerald_christmas",
+      "name": "Emerald Christmas",
+      "designer": "",
+      "folder": "controls/christmas/emerald_christmas",
+      "thumbnail": "preview.webp",
+      "zipName": "emerald_christmas.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_pink_candy_christmas",
+      "name": "Pink Candy Christmas",
+      "designer": "",
+      "folder": "controls/christmas/pink_candy_christmas",
+      "thumbnail": "preview.webp",
+      "zipName": "pink_candy_christmas.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Sweet",
+        "Pink",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_ruby_christmas",
+      "name": "Ruby Christmas",
+      "designer": "",
+      "folder": "controls/christmas/ruby_christmas",
+      "thumbnail": "preview.webp",
+      "zipName": "ruby_christmas.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_classic_holly",
+      "name": "Classic Holly",
+      "designer": "",
+      "folder": "controls/christmas/classic_holly",
+      "thumbnail": "preview.webp",
+      "zipName": "classic_holly.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_sweet_pink_snow",
+      "name": "Sweet Pink Snow",
+      "designer": "",
+      "folder": "controls/christmas/sweet_pink_snow",
+      "thumbnail": "preview.webp",
+      "zipName": "sweet_pink_snow.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#000000",
+      "tag": [
+        "Pink",
+        "Winter",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_purple_frost",
+      "name": "Purple Frost",
+      "designer": "",
+      "folder": "controls/christmas/purple_frost",
+      "thumbnail": "preview.webp",
+      "zipName": "purple_frost.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Purple",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_gingerbread_christmas",
+      "name": "Gingerbread Christmas",
+      "designer": "",
+      "folder": "controls/christmas/gingerbread_christmas",
+      "thumbnail": "preview.webp",
+      "zipName": "gingerbread_christmas.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#000000",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_cozy_reindeer",
+      "name": "Cozy Reindeer",
+      "designer": "",
+      "folder": "controls/christmas/cozy_reindeer",
+      "thumbnail": "preview.webp",
+      "zipName": "cozy_reindeer.zip",
+      "isNew": true,
+      "songColor": "#0C3B00",
+      "artistColor": "#0C3B00",
+      "statusBarColor": "#0C3300",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_golden_winter_town",
+      "name": "Golden Winter Town",
+      "designer": "",
+      "folder": "controls/christmas/golden_winter_town",
+      "thumbnail": "preview.webp",
+      "zipName": "golden_winter_town.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Gold",
+        "Winter",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_candlelit_lantern",
+      "name": "Candlelit Lantern",
+      "designer": "",
+      "folder": "controls/christmas/candlelit_lantern",
+      "thumbnail": "preview.webp",
+      "zipName": "candlelit_lantern.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_festive_neon",
+      "name": "Festive Neon",
+      "designer": "",
+      "folder": "controls/christmas/festive_neon",
+      "thumbnail": "preview.webp",
+      "zipName": "festive_neon.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Neon",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_frosted_cookies",
+      "name": "Frosted Cookies",
+      "designer": "",
+      "folder": "controls/christmas/frosted_cookies",
+      "thumbnail": "preview.webp",
+      "zipName": "frosted_cookies.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Sweet",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_gingerbread_cottage",
+      "name": "Gingerbread Cottage",
+      "designer": "",
+      "folder": "controls/christmas/gingerbread_cottage",
+      "thumbnail": "preview.webp",
+      "zipName": "gingerbread_cottage.zip",
+      "isNew": true,
+      "songColor": "#3F0006",
+      "artistColor": "#3F0006",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_spider_noel",
+      "name": "Spider Noel",
+      "designer": "",
+      "folder": "controls/christmas/spider_noel",
+      "thumbnail": "preview.webp",
+      "zipName": "spider_noel.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Christmas",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_teddy_holiday",
+      "name": "Teddy Holiday",
+      "designer": "",
+      "folder": "controls/christmas/teddy_holiday",
+      "thumbnail": "preview.webp",
+      "zipName": "teddy_holiday.zip",
+      "isNew": true,
+      "songColor": "#930000",
+      "artistColor": "#930000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Getaway",
+        "Animal",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_midnight_tree_glow",
+      "name": "Midnight Tree Glow",
+      "designer": "",
+      "folder": "controls/christmas/midnight_tree_glow",
+      "thumbnail": "preview.webp",
+      "zipName": "midnight_tree_glow.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Glow",
+        "Night",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_rustic_holiday_memories",
+      "name": "Rustic Holiday Memories",
+      "designer": "",
+      "folder": "controls/christmas/rustic_holiday_memories",
+      "thumbnail": "preview.webp",
+      "zipName": "rustic_holiday_memories.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Getaway",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_candy_pink_santa",
+      "name": "Candy Pink Santa",
+      "designer": "",
+      "folder": "controls/christmas/candy_pink_santa",
+      "thumbnail": "preview.webp",
+      "zipName": "candy_pink_santa.zip",
+      "isNew": true,
+      "songColor": "#652A00",
+      "artistColor": "#652A00",
+      "statusBarColor": "#703C20",
+      "tag": [
+        "Sweet",
+        "Pink",
+        "Christmas"
+      ]
+    },
+    {
+      "id": "control_bunny_cloud",
+      "name": "Bunny Cloud",
+      "designer": "",
+      "folder": "controls/pink_pink/bunny_cloud",
+      "thumbnail": "preview.webp",
+      "zipName": "bunny_cloud.zip",
+      "isNew": true,
+      "songColor": "#760000",
+      "artistColor": "#760000",
+      "statusBarColor": "#760000",
+      "tag": [
+        "Clouds",
+        "Animal",
+        "Pink"
+      ]
+    },
+    {
+      "id": "control_cotton_candy",
+      "name": "Cotton Candy",
+      "designer": "",
+      "folder": "controls/pink_pink/cotton_candy",
+      "thumbnail": "preview.webp",
+      "zipName": "cotton_candy.zip",
+      "isNew": true,
+      "songColor": "#8F1C38",
+      "artistColor": "#8F1C38",
+      "statusBarColor": "#8F1C38",
+      "tag": [
+        "Sweet",
+        "Pink"
+      ]
+    },
+    {
+      "id": "control_crochet",
+      "name": "Crochet",
+      "designer": "",
+      "folder": "controls/pink_pink/crochet",
+      "thumbnail": "preview.webp",
+      "zipName": "crochet.zip",
+      "isNew": true,
+      "songColor": "#670000",
+      "artistColor": "#670000",
+      "statusBarColor": "#670000",
+      "tag": [
+        "Pink",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_jelly_heart",
+      "name": "Jelly Heart",
+      "designer": "",
+      "folder": "controls/pink_pink/jelly_heart",
+      "thumbnail": "preview.webp",
+      "zipName": "jelly_heart.zip",
+      "isNew": true,
+      "songColor": "#740000",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#740000",
+      "tag": [
+        "Love",
+        "Pink"
+      ]
+    },
+    {
+      "id": "control_plushie",
+      "name": "Plushie",
+      "designer": "",
+      "folder": "controls/pink_pink/plushie",
+      "thumbnail": "preview.webp",
+      "zipName": "plushie.zip",
+      "isNew": true,
+      "songColor": "#980345",
+      "artistColor": "#980345",
+      "statusBarColor": "#980345",
+      "tag": [
+        "Pink",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_rose_sketch",
+      "name": "Rose Sketch",
+      "designer": "",
+      "folder": "controls/pink_pink/rose_sketch",
+      "thumbnail": "preview.webp",
+      "zipName": "rose_sketch.zip",
+      "isNew": true,
+      "songColor": "#980344",
+      "artistColor": "#980344",
+      "statusBarColor": "#980344",
+      "tag": [
+        "Floral",
+        "Pink"
+      ]
+    },
+    {
+      "id": "control_silk",
+      "name": "Silk",
+      "designer": "",
+      "folder": "controls/pink_pink/silk",
+      "thumbnail": "preview.webp",
+      "zipName": "silk.zip",
+      "isNew": true,
+      "songColor": "#AC2658",
+      "artistColor": "#AC2658",
+      "statusBarColor": "#AC2658",
+      "tag": [
+        "Pink",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_strawberry",
+      "name": "Strawberry",
+      "designer": "",
+      "folder": "controls/pink_pink/strawberry",
+      "thumbnail": "preview.webp",
+      "zipName": "strawberry.zip",
+      "isNew": true,
+      "songColor": "#260303",
+      "artistColor": "#260303",
+      "statusBarColor": "#260303",
+      "tag": [
+        "Pink",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_sweetie",
+      "name": "Sweetie",
+      "designer": "",
+      "folder": "controls/pink_pink/sweetie",
+      "thumbnail": "preview.webp",
+      "zipName": "sweetie.zip",
+      "isNew": true,
+      "songColor": "#870000",
+      "artistColor": "#870000",
+      "statusBarColor": "#870000",
+      "tag": [
+        "Pink",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_velvet",
+      "name": "Velvet",
+      "designer": "",
+      "folder": "controls/pink_pink/velvet",
+      "thumbnail": "preview.webp",
+      "zipName": "velvet.zip",
+      "isNew": true,
+      "songColor": "#721F30",
+      "artistColor": "#721F30",
+      "statusBarColor": "#721F30",
+      "tag": [
+        "Pink",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_blue_new_year",
+      "name": "Blue New Year",
+      "designer": "",
+      "folder": "controls/new_year/blue_new_year",
+      "thumbnail": "preview.webp",
+      "zipName": "blue_new_year.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Blue",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_candy_celebration",
+      "name": "Candy Celebration",
+      "designer": "",
+      "folder": "controls/new_year/candy_celebration",
+      "thumbnail": "preview.webp",
+      "zipName": "candy_celebration.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Sweet",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_champagne_celebration",
+      "name": "Champagne Celebration",
+      "designer": "",
+      "folder": "controls/new_year/champagne_celebration",
+      "thumbnail": "preview.webp",
+      "zipName": "champagne_celebration.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#511502",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_golden_new_year",
+      "name": "Golden New Year",
+      "designer": "",
+      "folder": "controls/new_year/golden_new_year",
+      "thumbnail": "preview.webp",
+      "zipName": "golden_new_year.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Gold",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_midnight_festive",
+      "name": "Midnight Festive",
+      "designer": "",
+      "folder": "controls/new_year/midnight_festive",
+      "thumbnail": "preview.webp",
+      "zipName": "midnight_festive.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Night",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_midnight_party",
+      "name": "Midnight Party",
+      "designer": "",
+      "folder": "controls/new_year/midnight_party",
+      "thumbnail": "preview.webp",
+      "zipName": "midnight_party.zip",
+      "isNew": true,
+      "songColor": "#550436",
+      "artistColor": "#550436",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Night",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_neon_countdown",
+      "name": "Neon Countdown",
+      "designer": "",
+      "folder": "controls/new_year/neon_countdown",
+      "thumbnail": "preview.webp",
+      "zipName": "neon_countdown.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Neon",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_new_year_wishes",
+      "name": "New Year Wishes",
+      "designer": "",
+      "folder": "controls/new_year/new_year_wishes",
+      "thumbnail": "preview.webp",
+      "zipName": "new_year_wishes.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_pastel_new_year",
+      "name": "Pastel New Year",
+      "designer": "",
+      "folder": "controls/new_year/pastel_new_year",
+      "thumbnail": "preview.webp",
+      "zipName": "pastel_new_year.zip",
+      "isNew": true,
+      "songColor": "#550437",
+      "artistColor": "#550437",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Pastel",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_royal_countdown",
+      "name": "Royal Countdown",
+      "designer": "",
+      "folder": "controls/new_year/royal_countdown",
+      "thumbnail": "preview.webp",
+      "zipName": "royal_countdown.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_blossom_goat",
+      "name": "Blossom Goat",
+      "designer": "",
+      "folder": "controls/lunar_new_year/blossom_goat",
+      "thumbnail": "preview.webp",
+      "zipName": "blossom_goat.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#000000",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_festive_goat",
+      "name": "Festive Goat",
+      "designer": "",
+      "folder": "controls/lunar_new_year/festive_goat",
+      "thumbnail": "preview.webp",
+      "zipName": "festive_goat.zip",
+      "isNew": true,
+      "songColor": "#210D0D",
+      "artistColor": "#210D0D",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_golden_goat",
+      "name": "Golden Goat",
+      "designer": "",
+      "folder": "controls/lunar_new_year/golden_goat",
+      "thumbnail": "preview.webp",
+      "zipName": "golden_goat.zip",
+      "isNew": true,
+      "songColor": "#212",
+      "artistColor": "#212",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Gold",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_lucky_goat",
+      "name": "Lucky Goat",
+      "designer": "",
+      "folder": "controls/lunar_new_year/lucky_goat",
+      "thumbnail": "preview.webp",
+      "zipName": "lucky_goat.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_rose_gold",
+      "name": "Rose Gold",
+      "designer": "",
+      "folder": "controls/lunar_new_year/rose_gold",
+      "thumbnail": "preview.webp",
+      "zipName": "rose_gold.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Floral",
+        "Gold"
+      ]
+    },
+    {
+      "id": "control_cactus_fiesta",
+      "name": "Cactus Fiesta",
+      "designer": "",
+      "folder": "controls/mexico_day/cactus_fiesta",
+      "thumbnail": "preview.webp",
+      "zipName": "cactus_fiesta.zip",
+      "isNew": true,
+      "songColor": "#002631",
+      "artistColor": "#002631",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_catrina_ember",
+      "name": "Catrina Ember",
+      "designer": "",
+      "folder": "controls/mexico_day/catrina_ember",
+      "thumbnail": "preview.webp",
+      "zipName": "catrina_ember.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Animal",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_marigold_midnight",
+      "name": "Marigold Midnight",
+      "designer": "",
+      "folder": "controls/mexico_day/marigold_midnight",
+      "thumbnail": "preview.webp",
+      "zipName": "marigold_midnight.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Gold",
+        "Night"
+      ]
+    },
+    {
+      "id": "control_mariachi_soul",
+      "name": "Mariachi Soul",
+      "designer": "",
+      "folder": "controls/mexico_day/mariachi_soul",
+      "thumbnail": "preview.webp",
+      "zipName": "mariachi_soul.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_sugar_skull_glow",
+      "name": "Sugar Skull Glow",
+      "designer": "",
+      "folder": "controls/mexico_day/sugar_skull_glow",
+      "thumbnail": "preview.webp",
+      "zipName": "sugar_skull_glow.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Glow",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_ofrenda_glow",
+      "name": "Ofrenda Glow",
+      "designer": "",
+      "folder": "controls/mexico_day/ofrenda_glow",
+      "thumbnail": "preview.webp",
+      "zipName": "ofrenda_glow.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Glow",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_marigold_bloom",
+      "name": "Marigold Bloom",
+      "designer": "",
+      "folder": "controls/mexico_day/marigold_bloom",
+      "thumbnail": "preview.webp",
+      "zipName": "marigold_bloom.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#000000",
+      "tag": [
+        "Floral",
+        "Gold"
+      ]
+    },
+    {
+      "id": "control_calavera_bus",
+      "name": "Calavera Bus",
+      "designer": "",
+      "folder": "controls/mexico_day/calavera_bus",
+      "thumbnail": "preview.webp",
+      "zipName": "calavera_bus.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_papel_picado_night",
+      "name": "Papel Picado Night",
+      "designer": "",
+      "folder": "controls/mexico_day/papel_picado_night",
+      "thumbnail": "preview.webp",
+      "zipName": "papel_picado_night.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Night",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_neon_fiesta",
+      "name": "Neon Fiesta",
+      "designer": "",
+      "folder": "controls/mexico_day/neon_fiesta",
+      "thumbnail": "preview.webp",
+      "zipName": "neon_fiesta.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Neon",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_ios_27",
+      "name": "iOS 27",
+      "designer": "",
+      "folder": "controls/ios_27/ios_27",
+      "thumbnail": "preview.webp",
+      "zipName": "ios_27.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "iOS",
+        "Modern",
+        "Minimal"
+      ]
+    },
+    {
+      "id": "control_ios_26",
+      "name": "iOS 26",
+      "designer": "",
+      "folder": "controls/ios_26/ios_26",
+      "thumbnail": "preview.webp",
+      "zipName": "ios_26.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "iOS",
+        "Modern",
+        "Minimal"
+      ]
+    },
+    {
+      "id": "control_pink_1",
+      "name": "Pink",
+      "designer": "",
+      "folder": "controls/aesthetic/pink_1",
+      "thumbnail": "preview.webp",
+      "zipName": "pink_1.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#EE4AEB",
+      "statusBarColor": "#F882F4",
+      "tag": [
+        "Aesthetic",
+        "Soft",
+        "Pink"
+      ]
+    },
+    {
+      "id": "control_black_and_beige",
+      "name": "Black And Beige",
+      "designer": "",
+      "folder": "controls/aesthetic/black_and_beige",
+      "thumbnail": "preview.webp",
+      "zipName": "black_and_beige.zip",
+      "isNew": true,
+      "songColor": "#9B8774",
+      "artistColor": "#6E592D",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Aesthetic",
+        "Soft"
+      ]
+    },
+    {
+      "id": "control_vampire_girl",
+      "name": "Vampire Girl",
+      "designer": "",
+      "folder": "controls/anime/vampire_girl",
+      "thumbnail": "preview.webp",
+      "zipName": "vampire_girl.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#D45EFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Anime",
+        "Vibrant"
+      ]
+    },
+    {
+      "id": "control_dark_moon",
+      "name": "Dark Moon",
+      "designer": "",
+      "folder": "controls/dark/dark_moon",
+      "thumbnail": "preview.webp",
+      "zipName": "dark_moon.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#424242",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Dark",
+        "Minimal",
+        "Mystical"
+      ]
+    },
+    {
+      "id": "control_pink_glitter_3",
+      "name": "Butterfly Glitter",
+      "designer": "",
+      "folder": "controls/glitter/pink_glitter_3",
+      "thumbnail": "preview.webp",
+      "zipName": "pink_glitter_3.zip",
+      "isNew": true,
+      "songColor": "#880D3E",
+      "artistColor": "#C95993",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Glitter",
+        "Sparkle",
+        "Pink"
+      ]
+    },
+    {
+      "id": "control_kawaii_bear",
+      "name": "Kawaii Bear",
+      "designer": "",
+      "folder": "controls/kawaii/kawaii_bear",
+      "thumbnail": "preview.webp",
+      "zipName": "kawaii_bear.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFAE69",
+      "statusBarColor": "#7F512C",
+      "tag": [
+        "Kawaii",
+        "Cute"
+      ]
+    },
+    {
+      "id": "control_bear_pink",
+      "name": "Bear Pink",
+      "designer": "",
+      "folder": "controls/kawaii/bear_pink",
+      "thumbnail": "preview.webp",
+      "zipName": "bear_pink.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Kawaii",
+        "Cute",
+        "Pink"
+      ]
+    },
+    {
+      "id": "control_cute_cinnamoroll",
+      "name": "Cute Cinamoroll",
+      "designer": "",
+      "folder": "controls/kawaii/cute_cinnamoroll",
+      "thumbnail": "preview.webp",
+      "zipName": "cute_cinnamoroll.zip",
+      "isNew": true,
+      "songColor": "#4B69C4",
+      "artistColor": "#305CE3",
+      "statusBarColor": "#4B69C4",
+      "tag": [
+        "Kawaii",
+        "Cute"
+      ]
+    },
+    {
+      "id": "control_kawaii_unicorn",
+      "name": "Kawaii Unicorn",
+      "designer": "",
+      "folder": "controls/kawaii/kawaii_unicorn",
+      "thumbnail": "preview.webp",
+      "zipName": "kawaii_unicorn.zip",
+      "isNew": true,
+      "songColor": "#4B69C4",
+      "artistColor": "#305CE3",
+      "statusBarColor": "#4B69C4",
+      "tag": [
+        "Kawaii",
+        "Cute"
+      ]
+    },
+    {
+      "id": "control_dream_purple",
+      "name": "Dream Purple",
+      "designer": "",
+      "folder": "controls/simple/dream_purple",
+      "thumbnail": "preview.webp",
+      "zipName": "dream_purple.zip",
+      "isNew": true,
+      "songColor": "#400D88",
+      "artistColor": "#8E50E4",
+      "statusBarColor": "#552993",
+      "tag": [
+        "Simple",
+        "Minimal"
+      ]
+    },
+    {
+      "id": "control_ocean_kiss",
+      "name": "Ocean Kiss",
+      "designer": "",
+      "folder": "controls/summer_break/ocean_kiss",
+      "thumbnail": "preview.webp",
+      "zipName": "ocean_kiss.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Ocean",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_summer_bloom",
+      "name": "Summer Bloom",
+      "designer": "",
+      "folder": "controls/summer_break/summer_bloom",
+      "thumbnail": "preview.webp",
+      "zipName": "summer_bloom.zip",
+      "isNew": true,
+      "songColor": "#8A6E46",
+      "artistColor": "#8A6E46",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Floral",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_coastal_breeze",
+      "name": "Coastal Breeze",
+      "designer": "",
+      "folder": "controls/summer_break/coastal_breeze",
+      "thumbnail": "preview.webp",
+      "zipName": "coastal_breeze.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Beach",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_watermelon_pop",
+      "name": "Watermelon Pop",
+      "designer": "",
+      "folder": "controls/summer_break/watermelon_pop",
+      "thumbnail": "preview.webp",
+      "zipName": "watermelon_pop.zip",
+      "isNew": true,
+      "songColor": "#BC1111",
+      "artistColor": "#BC1111",
+      "statusBarColor": "#9E2A26",
+      "tag": [
+        "Fruit",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_sunny_lemon",
+      "name": "Sunny Lemon",
+      "designer": "",
+      "folder": "controls/summer_break/sunny_lemon",
+      "thumbnail": "preview.webp",
+      "zipName": "sunny_lemon.zip",
+      "isNew": true,
+      "songColor": "#D0B355",
+      "artistColor": "#D0B355",
+      "statusBarColor": "#513F05",
+      "tag": [
+        "Fruit",
+        "Sunny",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_golden_whale",
+      "name": "Golden Whale",
+      "designer": "",
+      "folder": "controls/summer_break/golden_whale",
+      "thumbnail": "preview.webp",
+      "zipName": "golden_whale.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#1C5E5E",
+      "tag": [
+        "Ocean",
+        "Gold",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_whale_constellation",
+      "name": "Whale Constellation",
+      "designer": "",
+      "folder": "controls/summer_break/whale_constellation",
+      "thumbnail": "preview.webp",
+      "zipName": "whale_constellation.zip",
+      "isNew": true,
+      "songColor": "#526875",
+      "artistColor": "#526875",
+      "statusBarColor": "#365D9A",
+      "tag": [
+        "Ocean",
+        "Stars",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_blush_serenity",
+      "name": "Blush Serenity",
+      "designer": "",
+      "folder": "controls/summer_break/blush_serenity",
+      "thumbnail": "preview.webp",
+      "zipName": "blush_serenity.zip",
+      "isNew": true,
+      "songColor": "#D2908F",
+      "artistColor": "#D2908F",
+      "statusBarColor": "#613D4A",
+      "tag": [
+        "Calm",
+        "Pink",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_sunlit_boho",
+      "name": "Sunlit Boho",
+      "designer": "",
+      "folder": "controls/summer_break/sunlit_boho",
+      "thumbnail": "preview.webp",
+      "zipName": "sunlit_boho.zip",
+      "isNew": true,
+      "songColor": "#534000",
+      "artistColor": "#534000",
+      "statusBarColor": "#63351E",
+      "tag": [
+        "Boho",
+        "Sunny",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_coastal_escape",
+      "name": "Coastal Escape",
+      "designer": "",
+      "folder": "controls/summer_break/coastal_escape",
+      "thumbnail": "preview.webp",
+      "zipName": "coastal_escape.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#63351E",
+      "tag": [
+        "Beach",
+        "Getaway",
+        "Summer"
+      ]
+    },
+    {
+      "id": "control_cute_teen_cat",
+      "name": "Cute Teen Cat",
+      "designer": "",
+      "folder": "controls/animal/cute_teen_cat",
+      "thumbnail": "preview.webp",
+      "zipName": "cute_teen_cat.zip",
+      "isNew": false,
+      "songColor": "#80500A",
+      "artistColor": "#B37512",
+      "statusBarColor": "#673A08",
+      "tag": [
+        "Cute",
+        "Animal"
+      ]
+    },
+    {
+      "id": "control_teddy_bakery",
+      "name": "Teddy Bakery",
+      "designer": "",
+      "folder": "controls/cute_korea/teddy_bakery",
+      "thumbnail": "preview.webp",
+      "zipName": "teddy_bakery.zip",
+      "isNew": false,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFDAB9",
+      "statusBarColor": "#3B2A1D",
+      "tag": [
+        "Sweet",
+        "Animal",
+        "Cute"
+      ]
+    },
+    {
+      "id": "control_cafe_cookie",
+      "name": "Cafe Cookie",
+      "designer": "",
+      "folder": "controls/cute_korea/cafe_cookie",
+      "thumbnail": "preview.webp",
+      "zipName": "cafe_cookie.zip",
+      "isNew": false,
+      "songColor": "#944911",
+      "artistColor": "#944911",
+      "statusBarColor": "#84410F",
+      "tag": [
+        "Sweet",
+        "Cafe",
+        "Cute"
+      ]
+    },
+    {
+      "id": "control_milky_cloud",
+      "name": "Milky Cloud",
+      "designer": "",
+      "folder": "controls/cute_korea/milky_cloud",
+      "thumbnail": "preview.webp",
+      "zipName": "milky_cloud.zip",
+      "isNew": false,
+      "songColor": "#523500",
+      "artistColor": "#915F01",
+      "statusBarColor": "#703002",
+      "tag": [
+        "Clouds",
+        "Cute"
+      ]
+    },
+    {
+      "id": "control_froggy_cute",
+      "name": "Froggy Cute",
+      "designer": "",
+      "folder": "controls/cute_korea/froggy_cute",
+      "thumbnail": "preview.webp",
+      "zipName": "froggy_cute.zip",
+      "isNew": false,
+      "songColor": "#608908",
+      "artistColor": "#2D4800",
+      "statusBarColor": "#2D4800",
+      "tag": [
+        "Cute",
+        "Animal"
+      ]
+    },
+    {
+      "id": "control_fungal_glow",
+      "name": "Fungal Glow",
+      "designer": "",
+      "folder": "controls/game/fungal_glow",
+      "thumbnail": "preview.webp",
+      "zipName": "fungal_glow.zip",
+      "isNew": false,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Glow",
+        "Game"
+      ]
+    },
+    {
+      "id": "control_kuromi_neon_glow",
+      "name": "Kuromi Neon Glow",
+      "designer": "",
+      "folder": "controls/kuromi/kuromi_neon_glow",
+      "thumbnail": "preview.webp",
+      "zipName": "kuromi_neon_glow.zip",
+      "isNew": true,
+      "songColor": "#550062",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Neon",
+        "Glow",
+        "Kuromi"
+      ]
+    },
+    {
+      "id": "control_kuromi_mono_cute",
+      "name": "Kuromi Mono Cute",
+      "designer": "",
+      "folder": "controls/kuromi/kuromi_mono_cute",
+      "thumbnail": "preview.webp",
+      "zipName": "kuromi_mono_cute.zip",
+      "isNew": false,
+      "songColor": "#5B5B5B",
+      "artistColor": "#E5B2D0",
+      "statusBarColor": "#373737",
+      "tag": [
+        "Cute",
+        "Kuromi"
+      ]
+    },
+    {
+      "id": "control_gentle_heart",
+      "name": "Gentle Heart",
+      "designer": "",
+      "folder": "controls/valentine/gentle_heart",
+      "thumbnail": "preview.webp",
+      "zipName": "gentle_heart.zip",
+      "isNew": true,
+      "songColor": "#550062",
+      "artistColor": "#A933BC",
+      "statusBarColor": "#33378E",
+      "tag": [
+        "Soft",
+        "Love",
+        "Valentine"
+      ]
+    },
+    {
+      "id": "control_love_aura",
+      "name": "Love Aura",
+      "designer": "",
+      "folder": "controls/valentine/love_aura",
+      "thumbnail": "preview.webp",
+      "zipName": "love_aura.zip",
+      "isNew": false,
+      "songColor": "#550062",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Dreamy",
+        "Love",
+        "Valentine"
+      ]
+    },
+    {
+      "id": "control_purple_pumpkin_night",
+      "name": "Purple Pumpkin Night",
+      "designer": "",
+      "folder": "controls/halloween/purple_pumpkin_night",
+      "thumbnail": "preview.webp",
+      "zipName": "purple_pumpkin_night.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Purple",
+        "Night",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_haunted_autumn_village",
+      "name": "Haunted Autumn Village",
+      "designer": "",
+      "folder": "controls/halloween/haunted_autumn_village",
+      "thumbnail": "preview.webp",
+      "zipName": "haunted_autumn_village.zip",
+      "isNew": true,
+      "songColor": "#723616",
+      "artistColor": "#723616",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Halloween",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_jack_o_lantern_nightt",
+      "name": "Jack O Lantern Nightt",
+      "designer": "",
+      "folder": "controls/halloween/jack_o_lantern_nightt",
+      "thumbnail": "preview.webp",
+      "zipName": "jack_o_lantern_nightt.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Night",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_harvest_moon_halloween",
+      "name": "Harvest Moon Halloween",
+      "designer": "",
+      "folder": "controls/halloween/harvest_moon_halloween",
+      "thumbnail": "preview.webp",
+      "zipName": "harvest_moon_halloween.zip",
+      "isNew": true,
+      "songColor": "#000000",
+      "artistColor": "#000000",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Mystical",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_midnight_monster",
+      "name": "Midnight Monster",
+      "designer": "",
+      "folder": "controls/halloween/midnight_monster",
+      "thumbnail": "preview.webp",
+      "zipName": "midnight_monster.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Night",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_cozy_autumn_halloween",
+      "name": "Cozy Autumn Halloween",
+      "designer": "",
+      "folder": "controls/halloween/cozy_autumn_halloween",
+      "thumbnail": "preview.webp",
+      "zipName": "cozy_autumn_halloween.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#51240B",
+      "tag": [
+        "Halloween",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_spooky_purple_town",
+      "name": "Spooky Purple Town",
+      "designer": "",
+      "folder": "controls/halloween/spooky_purple_town",
+      "thumbnail": "preview.webp",
+      "zipName": "spooky_purple_town.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Purple",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_pumpkin_witch_carniva",
+      "name": "Pumpkin Witch Carniva",
+      "designer": "",
+      "folder": "controls/halloween/pumpkin_witch_carniva",
+      "thumbnail": "preview.webp",
+      "zipName": "pumpkin_witch_carniva.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Halloween",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_friendly_ghost_night",
+      "name": "Friendly Ghost Night",
+      "designer": "",
+      "folder": "controls/halloween/friendly_ghost_night",
+      "thumbnail": "preview.webp",
+      "zipName": "friendly_ghost_night.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Night",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_pastel_witch_night",
+      "name": "Pastel Witch Night",
+      "designer": "",
+      "folder": "controls/halloween/pastel_witch_night",
+      "thumbnail": "preview.webp",
+      "zipName": "pastel_witch_night.zip",
+      "isNew": true,
+      "songColor": "#23192E",
+      "artistColor": "#23192E",
+      "statusBarColor": "#3A2247",
+      "tag": [
+        "Pastel",
+        "Night",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_black_cat_halloween",
+      "name": "Black Cat Halloween",
+      "designer": "",
+      "folder": "controls/halloween/black_cat_halloween",
+      "thumbnail": "preview.webp",
+      "zipName": "black_cat_halloween.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#0B0501",
+      "tag": [
+        "Dark",
+        "Animal",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_moonlit_pumpkin_sky",
+      "name": "Moonlit Pumpkin Sky",
+      "designer": "",
+      "folder": "controls/halloween/moonlit_pumpkin_sky",
+      "thumbnail": "preview.webp",
+      "zipName": "moonlit_pumpkin_sky.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Mystical",
+        "Sky",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_neon_ghost_party",
+      "name": "Neon Ghost Party",
+      "designer": "",
+      "folder": "controls/halloween/neon_ghost_party",
+      "thumbnail": "preview.webp",
+      "zipName": "neon_ghost_party.zip",
+      "isNew": true,
+      "songColor": "#00FF26",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#3A2247",
+      "tag": [
+        "Neon",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_teal_haunted_night",
+      "name": "Teal Haunted Night",
+      "designer": "",
+      "folder": "controls/halloween/teal_haunted_night",
+      "thumbnail": "preview.webp",
+      "zipName": "teal_haunted_night.zip",
+      "isNew": true,
+      "songColor": "#562B14",
+      "artistColor": "#562B14",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Night",
+        "Halloween"
+      ]
+    },
+    {
+      "id": "control_dark_haunted_castlea",
+      "name": "Dark Haunted Castlea",
+      "designer": "",
+      "folder": "controls/halloween/dark_haunted_castlea",
+      "thumbnail": "preview.webp",
+      "zipName": "dark_haunted_castlea.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Halloween",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_harvest_sketch",
+      "name": "Harvest Sketch",
+      "designer": "",
+      "folder": "controls/thanksgiving/harvest_sketch",
+      "thumbnail": "preview.webp",
+      "zipName": "harvest_sketch.zip",
+      "isNew": true,
+      "songColor": "#68000A",
+      "artistColor": "#68000A",
+      "statusBarColor": "#511500",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_autumn_feast",
+      "name": "Autumn Feast",
+      "designer": "",
+      "folder": "controls/thanksgiving/autumn_feast",
+      "thumbnail": "preview.webp",
+      "zipName": "autumn_feast.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_golden_harvest",
+      "name": "Golden Harvest",
+      "designer": "",
+      "folder": "controls/thanksgiving/golden_harvest",
+      "thumbnail": "preview.webp",
+      "zipName": "golden_harvest.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#FFFFFF",
+      "tag": [
+        "Gold",
+        "Theme"
+      ]
+    },
+    {
+      "id": "control_cozy_turkey",
+      "name": "Cozy Turkey",
+      "designer": "",
+      "folder": "controls/thanksgiving/cozy_turkey",
+      "thumbnail": "preview.webp",
+      "zipName": "cozy_turkey.zip",
+      "isNew": true,
+      "songColor": "#FFFFFF",
+      "artistColor": "#FFFFFF",
+      "statusBarColor": "#511500",
+      "tag": [
+        "Theme",
+        "Custom"
+      ]
+    },
+    {
+      "id": "control_autumn_peach",
+      "name": "Autumn Peach",
+      "designer": "",
+      "folder": "controls/thanksgiving/autumn_peach",
+      "thumbnail": "preview.webp",
+      "zipName": "autumn_peach.zip",
+      "isNew": true,
+      "songColor": "#68000A",
+      "artistColor": "#68000A",
+      "statusBarColor": "#511500",
+      "tag": [
+        "Fruit",
+        "Theme"
+      ]
+    }
+  ]
+}
