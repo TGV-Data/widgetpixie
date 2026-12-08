@@ -1,0 +1,52 @@
+name: Publish WidgetPixie weather
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: widgetpixie-weather
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'TGV-Data/widgetpixie' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WEATHER_RELEASE: widgetpixie-weather-cache
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: scripts
+          persist-credentials: false
+
+      - name: Fetch city forecasts
+        env:
+          WEATHERAPI_KEY: ${{ secrets.WEATHERAPI_KEY }}
+        run: python3 scripts/publish_weather.py "$RUNNER_TEMP/current.json"
+
+      - name: Publish the latest snapshot
+        run: |
+          if ! gh release view "$WEATHER_RELEASE" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$WEATHER_RELEASE" --repo "$GITHUB_REPOSITORY" \
+              --target "$GITHUB_SHA" --title "WidgetPixie weather cache" --latest=false \
+              --notes "Current WidgetPixie forecast snapshot from WeatherAPI.com."
+          fi
+          gh release upload "$WEATHER_RELEASE" "$RUNNER_TEMP/current.json" \
+            --repo "$GITHUB_REPOSITORY" --clobber
+
+      - name: Remove expired forecasts after a failed run
+        if: failure()
+        run: |
+          if gh release download "$WEATHER_RELEASE" --repo "$GITHUB_REPOSITORY" \
+            --pattern current.json --output "$RUNNER_TEMP/previous.json" 2>/dev/null; then
+            if python3 -c 'import json,sys,time; data=json.load(open(sys.argv[1])); sys.exit(0 if time.time() - data["generatedAt"]/1000 >= 23*3600 else 1)' "$RUNNER_TEMP/previous.json"; then
+              gh release delete-asset "$WEATHER_RELEASE" current.json --repo "$GITHUB_REPOSITORY" --yes
+            fi
+          fi
