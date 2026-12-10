@@ -1,0 +1,342 @@
+[
+    {
+        "idWidget": "quote_1",
+        "collection": "quote",
+        "category" : "aesthetics",
+        "folder": "widgets/daily_quote/quote_1",
+        "zipName": "quote_1.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_2",
+        "collection": "quote",
+        "category" : "cartoon",
+        "folder": "widgets/daily_quote/quote_2",
+        "zipName": "quote_2.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_3",
+        "collection": "quote",
+        "category" : "anime_packs",
+        "folder": "widgets/daily_quote/quote_3",
+        "zipName": "quote_3.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_4",
+        "collection": "quote",
+        "category" : "cartoon",
+        "folder": "widgets/daily_quote/quote_4",
+        "zipName": "quote_4.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_5",
+        "collection": "quote",
+        "category" : "cutes",
+        "folder": "widgets/daily_quote/quote_5",
+        "zipName": "quote_5.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_6",
+        "collection": "quote",
+        "category" : "cutes",
+        "folder": "widgets/daily_quote/quote_6",
+        "zipName": "quote_6.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_7",
+        "collection": "quote",
+        "category" : "christmas",
+        "folder": "widgets/daily_quote/quote_7",
+        "zipName": "quote_7.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_8",
+        "collection": "quote",
+        "category" : "halloweens",
+        "folder": "widgets/daily_quote/quote_8",
+        "zipName": "quote_8.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_9",
+        "collection": "quote",
+        "category" : "halloweens",
+        "folder": "widgets/daily_quote/quote_9",
+        "zipName": "quote_9.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "quote_10",
+        "collection": "quote",
+        "category" : "cutes",
+        "folder": "widgets/daily_quote/quote_10",
+        "zipName": "quote_10.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "small_preview.webp",
+            "textColor": "#FFFFFF",
+            "textFont": "inter_semi_bold",
+            "collection": "positive",
+            "style": 1,
+            "requiredCrop": false
+        }
+    }
+]

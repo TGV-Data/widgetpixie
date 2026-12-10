@@ -1,0 +1,838 @@
+[
+    {
+        "idWidget": "weather_1",
+        "collection": "weather",
+        "category" : "sports",
+        "folder": "widgets/weather/weather_1",
+        "zipName": "weather_1.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_background.webp",
+            "textColor": "#ffffff",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "textColor": "#ffffff",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "big_background.webp",
+            "textColor": "#ffffff",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_2",
+        "collection": "weather",
+        "category" : "sports",
+        "folder": "widgets/weather/weather_2",
+        "zipName": "weather_2.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#4E4E4E",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "textColor": "#4E4E4E",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#4E4E4E",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_3",
+        "collection": "weather",
+        "folder": "widgets/weather/weather_3",
+        "zipName": "weather_3.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_4",
+        "collection": "weather",
+        "category" : "idols",
+        "folder": "widgets/weather/weather_4",
+        "zipName": "weather_4.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_background.webp",
+            "textColor": "#000000",
+            "style": 2,
+            "requiredCrop": false
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "textColor": "#000000",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "big_background.webp",
+            "textColor": "#000000",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_5",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_5",
+        "zipName": "weather_5.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#722121",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "textColor": "#722121",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#722121",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_6",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_6",
+        "zipName": "weather_6.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_7",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_7",
+        "zipName": "weather_7.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_8",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_8",
+        "zipName": "weather_8.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_9",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_9",
+        "zipName": "weather_9.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_10",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_10",
+        "zipName": "weather_10.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_11",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_11",
+        "zipName": "weather_11.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_12",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_12",
+        "zipName": "weather_12.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_13",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_13",
+        "zipName": "weather_13.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_14",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_14",
+        "zipName": "weather_14.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_15",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_15",
+        "zipName": "weather_15.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_16",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_16",
+        "zipName": "weather_16.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_17",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_17",
+        "zipName": "weather_17.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_18",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_18",
+        "zipName": "weather_18.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#953A3A",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#953A3A",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#953A3A",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_19",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_19",
+        "zipName": "weather_19.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_20",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_20",
+        "zipName": "weather_20.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_21",
+        "collection": "weather",
+        "folder": "widgets/weather/weather_21",
+        "zipName": "weather_21.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_22",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_22",
+        "zipName": "weather_22.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_23",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_23",
+        "zipName": "weather_23.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_24",
+        "collection": "weather",
+        "folder": "widgets/weather/weather_24",
+        "zipName": "weather_24.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#AA6C6C",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#AA6C6C",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#AA6C6C",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_25",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_25",
+        "zipName": "weather_25.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_26",
+        "collection": "weather",
+        "folder": "widgets/weather/weather_26",
+        "zipName": "weather_26.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_27",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_27",
+        "zipName": "weather_27.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_28",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_28",
+        "zipName": "weather_28.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_29",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_29",
+        "zipName": "weather_29.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "weather_30",
+        "collection": "weather",
+        "category" : "anime_packs",
+        "folder": "widgets/weather/weather_30",
+        "zipName": "weather_30.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 2,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    }
+]

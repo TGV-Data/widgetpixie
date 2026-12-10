@@ -1,0 +1,178 @@
+[
+  {
+    "idWidget": "photo_3",
+    "collection": "photo",
+    "category": "anime_packs",
+    "folder": "widgets/photo/photo_3",
+    "zipName": "",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_preview.webp",
+      "style": 1
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_preview.webp",
+      "style": 1
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_preview.webp",
+      "style": 1
+    }
+  },
+  {
+    "idWidget": "photo_4",
+    "collection": "photo",
+    "category": "cartoon",
+    "folder": "widgets/photo/photo_4",
+    "zipName": "",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_preview.webp",
+      "style": 1
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_preview.webp",
+      "style": 1
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_preview.webp",
+      "style": 1
+    }
+  },
+  {
+    "idWidget": "photo_5",
+    "collection": "photo",
+    "category": "cutes",
+    "folder": "widgets/photo/photo_5",
+    "zipName": "",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_preview.webp",
+      "style": 1
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_preview.webp",
+      "style": 1
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_preview.webp",
+      "style": 1
+    }
+  },
+  {
+    "idWidget": "photo_6",
+    "collection": "photo",
+    "category": "christmas",
+    "folder": "widgets/photo/photo_6",
+    "zipName": "",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_preview.webp",
+      "style": 1
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_preview.webp",
+      "style": 1
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_preview.webp",
+      "style": 1
+    }
+  },
+  {
+    "idWidget": "photo_7",
+    "collection": "photo",
+    "category": "christmas",
+    "folder": "widgets/photo/photo_7",
+    "zipName": "",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_preview.webp",
+      "style": 1
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_preview.webp",
+      "style": 1
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_preview.webp",
+      "style": 1
+    }
+  },
+  {
+    "idWidget": "photo_8",
+    "collection": "photo",
+    "category": "halloweens",
+    "folder": "widgets/photo/photo_8",
+    "zipName": "",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_preview.webp",
+      "style": 1
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_preview.webp",
+      "style": 1
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_preview.webp",
+      "style": 1
+    }
+  },
+  {
+    "idWidget": "photo_9",
+    "collection": "photo",
+    "category": "halloweens",
+    "folder": "widgets/photo/photo_9",
+    "zipName": "",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_preview.webp",
+      "style": 1
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_preview.webp",
+      "style": 1
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_preview.webp",
+      "style": 1
+    }
+  },
+  {
+    "idWidget": "photo_10",
+    "collection": "photo",
+    "category": "cutes",
+    "folder": "widgets/photo/photo_10",
+    "zipName": "",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_preview.webp",
+      "style": 1
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_preview.webp",
+      "style": 1
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_preview.webp",
+      "style": 1
+    }
+  }
+]

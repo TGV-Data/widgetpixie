@@ -1,0 +1,394 @@
+[
+  {
+    "idWidget": "calendar_3",
+    "collection": "calendar",
+    "category": "anime_packs",
+    "folder": "widgets/calendar/calendar_3",
+    "zipName": "calendar_3.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_4",
+    "collection": "calendar",
+    "category": "cartoon",
+    "folder": "widgets/calendar/calendar_4",
+    "zipName": "calendar_4.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_5",
+    "collection": "calendar",
+    "category": "cutes",
+    "folder": "widgets/calendar/calendar_5",
+    "zipName": "calendar_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#F15E83",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "textColor": "#F15E83",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#F15E83",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_7",
+    "collection": "calendar",
+    "category": "christmas",
+    "folder": "widgets/calendar/calendar_7",
+    "zipName": "calendar_7.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#A1C277",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "textColor": "#A1C277",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#A1C277",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_8",
+    "collection": "calendar",
+    "category": "halloweens",
+    "folder": "widgets/calendar/calendar_8",
+    "zipName": "calendar_8.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_9",
+    "collection": "calendar",
+    "category": "halloweens",
+    "folder": "widgets/calendar/calendar_9",
+    "zipName": "calendar_9.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_10",
+    "collection": "calendar",
+    "category": "cutes",
+    "folder": "widgets/calendar/calendar_10",
+    "zipName": "calendar_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_13",
+    "collection": "calendar",
+    "category": "idol",
+    "folder": "widgets/calendar/calendar_13",
+    "zipName": "calendar_13.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FCE666",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "textColor": "#FCE666",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FCE666",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_16",
+    "collection": "calendar",
+    "category": "new",
+    "folder": "widgets/calendar/calendar_16",
+    "zipName": "calendar_16.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_17",
+    "collection": "calendar",
+    "category": "new",
+    "folder": "widgets/calendar/calendar_17",
+    "zipName": "calendar_17.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_18",
+    "collection": "calendar",
+    "category": "new",
+    "folder": "widgets/calendar/calendar_18",
+    "zipName": "calendar_18.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_19",
+    "collection": "calendar",
+    "category": "new",
+    "folder": "widgets/calendar/calendar_19",
+    "zipName": "calendar_19.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_20",
+    "collection": "calendar",
+    "category": "new",
+    "folder": "widgets/calendar/calendar_20",
+    "zipName": "calendar_20.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "calendar_21",
+    "collection": "calendar",
+    "category": "new",
+    "folder": "widgets/calendar/calendar_21",
+    "zipName": "calendar_21.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "textColor": "#FFFFFF",
+      "requiredCrop": false
+    }
+  }
+]
