@@ -1,0 +1,20 @@
+[
+  { "icon_id": "youtube", "name": "YouTube", "folder": "style_6", "thumbnail": "style_6/YouTube.png", "package_name": "com.google.android.youtube", "premium": true },
+  { "icon_id": "facebook", "name": "Facebook", "folder": "style_6", "thumbnail": "style_6/Facebook.png", "package_name": "com.facebook.katana", "premium": true },
+  { "icon_id": "x", "name": "X", "folder": "style_6", "thumbnail": "style_6/X.png", "package_name": "com.x.android", "premium": true },
+  { "icon_id": "amazon", "name": "Amazon", "folder": "style_6", "thumbnail": "style_6/Amazon.png", "package_name": "com.amazon.mShop.android.shopping", "premium": true },
+  { "icon_id": "chrome", "name": "Chrome", "folder": "style_6", "thumbnail": "style_6/Chrome.png", "package_name": "com.android.chrome", "premium": true },
+  { "icon_id": "drive", "name": "Drive", "folder": "style_6", "thumbnail": "style_6/Drive.png", "package_name": "com.google.android.apps.docs", "premium": true },
+  { "icon_id": "google", "name": "Google", "folder": "style_6", "thumbnail": "style_6/Google.png", "package_name": "com.google.android.googlequicksearchbox", "premium": true },
+  { "icon_id": "instagram", "name": "Instagram", "folder": "style_6", "thumbnail": "style_6/Instagram.png", "package_name": "com.instagram.android", "premium": true },
+  { "icon_id": "line", "name": "LINE", "folder": "style_6", "thumbnail": "style_6/LINE.png", "package_name": "jp.naver.line.android", "premium": true },
+  { "icon_id": "linkedin", "name": "LinkedIn", "folder": "style_6", "thumbnail": "style_6/LinkedIn.png", "package_name": "com.linkedin.android", "premium": true },
+  { "icon_id": "messenger", "name": "Messenger", "folder": "style_6", "thumbnail": "style_6/Messenger.png", "package_name": "com.facebook.orca", "premium": true },
+  { "icon_id": "pinterest", "name": "Pinterest", "folder": "style_6", "thumbnail": "style_6/Pinterest.png", "package_name": "com.pinterest", "premium": true },
+  { "icon_id": "phone", "name": "Phone", "folder": "style_6", "thumbnail": "style_6/Phone.png", "package_name": "com.google.android.dialer", "premium": true },
+  { "icon_id": "reddit", "name": "Reddit", "folder": "style_6", "thumbnail": "style_6/Reddit.png", "package_name": "com.reddit.frontpage", "premium": true },
+  { "icon_id": "skype", "name": "Skype", "folder": "style_6", "thumbnail": "style_6/Skype.png", "package_name": "com.skype.raider", "premium": true },
+  { "icon_id": "snapchat", "name": "Snapchat", "folder": "style_6", "thumbnail": "style_6/Snapchat.png", "package_name": "com.snapchat.android", "premium": true },
+  { "icon_id": "spotify", "name": "Spotify", "folder": "style_6", "thumbnail": "style_6/Spotify.png", "package_name": "com.spotify.music", "premium": true },
+  { "icon_id": "whatsapp", "name": "WhatsApp", "folder": "style_6", "thumbnail": "style_6/WhatsApp.png", "package_name": "com.whatsapp", "premium": true }
+]

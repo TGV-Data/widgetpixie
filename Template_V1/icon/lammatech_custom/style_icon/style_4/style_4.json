@@ -1,0 +1,19 @@
+[
+  { "icon_id": "youtube", "name": "YouTube", "folder": "style_4", "thumbnail": "style_4/YouTube.png", "package_name": "com.google.android.youtube", "premium": true },
+  { "icon_id": "x", "name": "X", "folder": "style_4", "thumbnail": "style_4/X.png", "package_name": "com.x.android", "premium": true },
+  { "icon_id": "facebook", "name": "Facebook", "folder": "style_4", "thumbnail": "style_4/Facebook.png", "package_name": "com.facebook.katana", "premium": true },
+  { "icon_id": "behance", "name": "Behance", "folder": "style_4", "thumbnail": "style_4/Behance.png", "package_name": "com.behance.behance", "premium": true },
+  { "icon_id": "dribbble", "name": "Dribbble", "folder": "style_4", "thumbnail": "style_4/Dribbble.png", "package_name": "com.dribbble.client", "premium": true },
+  { "icon_id": "google", "name": "Google", "folder": "style_4", "thumbnail": "style_4/Google.png", "package_name": "com.google.android.googlequicksearchbox", "premium": true },
+  { "icon_id": "instagram", "name": "Instagram", "folder": "style_4", "thumbnail": "style_4/Instagram.png", "package_name": "com.instagram.android", "premium": true },
+  { "icon_id": "linkedin", "name": "LinkedIn", "folder": "style_4", "thumbnail": "style_4/LinkedIn.png", "package_name": "com.linkedin.android", "premium": true },
+  { "icon_id": "paypal", "name": "PayPal", "folder": "style_4", "thumbnail": "style_4/PayPal.png", "package_name": "com.paypal.android.p2pmobile", "premium": true },
+  { "icon_id": "pinterest", "name": "Pinterest", "folder": "style_4", "thumbnail": "style_4/Pinterest.png", "package_name": "com.pinterest", "premium": true },
+  { "icon_id": "setting", "name": "Setting", "folder": "style_4", "thumbnail": "style_4/Setting.png", "package_name": "com.android.settings", "premium": true },
+  { "icon_id": "skype", "name": "Skype", "folder": "style_4", "thumbnail": "style_4/Skype.png", "package_name": "com.skype.raider", "premium": true },
+  { "icon_id": "snapchat", "name": "Snapchat", "folder": "style_4", "thumbnail": "style_4/Snapchat.png", "package_name": "com.snapchat.android", "premium": true },
+  { "icon_id": "soundcloud", "name": "SoundCloud", "folder": "style_4", "thumbnail": "style_4/SoundCloud.png", "package_name": "com.soundcloud.android", "premium": true },
+  { "icon_id": "spotify", "name": "Spotify", "folder": "style_4", "thumbnail": "style_4/Spotify.png", "package_name": "com.spotify.music", "premium": true },
+  { "icon_id": "tumblr", "name": "Tumblr", "folder": "style_4", "thumbnail": "style_4/Tumblr.png", "package_name": "com.tumblr", "premium": true },
+  { "icon_id": "whatsapp", "name": "WhatsApp", "folder": "style_4", "thumbnail": "style_4/WhatsApp.png", "package_name": "com.whatsapp", "premium": true }
+]

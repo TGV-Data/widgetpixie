@@ -1,0 +1,282 @@
+[
+    {
+        "idWidget": "digital_clock_1",
+        "collection": "digital_clock",
+        "category" : "aesthetics",
+        "folder": "widgets/digital_clock/digital_clock_1",
+        "zipName": "digital_clock_2.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "big_background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_2",
+        "collection": "digital_clock",
+        "category" : "anime_packs",
+        "folder": "widgets/digital_clock/digital_clock_2",
+        "zipName": "digital_clock_2.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_3",
+        "collection": "digital_clock",
+        "category" : "cartoon",
+        "folder": "widgets/digital_clock/digital_clock_3",
+        "zipName": "digital_clock_3.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "style": 1,
+            "textColor": "#ffffff",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_4",
+        "collection": "digital_clock",
+        "category" : "cartoon",
+        "folder": "widgets/digital_clock/digital_clock_4",
+        "zipName": "digital_clock_4.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "style": 3,
+            "textColor": "#ffffff",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "style": 3,
+            "textColor": "#ffffff",
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "style": 3,
+            "textColor": "#ffffff",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_5",
+        "collection": "digital_clock",
+        "category" : "cutes",
+        "folder": "widgets/digital_clock/digital_clock_5",
+        "zipName": "digital_clock_5.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "small_background.webp",
+            "style": 4,
+            "textColor": "#FFBE82",
+            "requiredCrop": false
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "style": 4,
+            "textColor": "#FFBE82",
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "big_background.webp",
+            "style": 4,
+            "textColor": "#FFBE82",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_6",
+        "collection": "digital_clock",
+        "category" : "christmas",
+        "folder": "widgets/digital_clock/digital_clock_6",
+        "zipName": "digital_clock_6.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "style": 4,
+            "textColor": "#F9F38D",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "style": 4,
+            "textColor": "#F9F38D",
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "style": 4,
+            "textColor": "#F9F38D",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_7",
+        "collection": "digital_clock",
+        "category" : "christmas",
+        "folder": "widgets/digital_clock/digital_clock_7",
+        "zipName": "digital_clock_7.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "style": 1,
+            "textColor": "#FFFFFF",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "style": 1,
+            "textColor": "#FFFFFF",
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "style": 1,
+            "textColor": "#FFFFFF",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_8",
+        "collection": "digital_clock",
+        "category" : "halloweens",
+        "folder": "widgets/digital_clock/digital_clock_8",
+        "zipName": "digital_clock_8.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "style": 2,
+            "textColor": "#FFFFFF",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "style": 2,
+            "textColor": "#FFFFFF",
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "style": 2,
+            "textColor": "#FFFFFF",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_9",
+        "collection": "digital_clock",
+        "category" : "halloweens",
+        "folder": "widgets/digital_clock/digital_clock_9",
+        "zipName": "digital_clock_9.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "style": 3,
+            "textColor": "#844B4B",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "style": 3,
+            "textColor": "#844B4B",
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "style": 3,
+            "textColor": "#844B4B",
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "digital_clock_10",
+        "collection": "digital_clock",
+        "category" : "cutes",
+        "folder": "widgets/digital_clock/digital_clock_10",
+        "zipName": "digital_clock_10.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "style": 4,
+            "textColor": "#FFFFFF",
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "medium_background.webp",
+            "style": 4,
+            "textColor": "#FFFFFF",
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "style": 4,
+            "textColor": "#FFFFFF",
+            "requiredCrop": false
+        }
+    }
+]

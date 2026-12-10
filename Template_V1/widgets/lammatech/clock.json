@@ -1,0 +1,2178 @@
+[
+  {
+    "idWidget": "clock_7",
+    "collection": "clock",
+    "category": "halloweens",
+    "folder": "widgets/clock/clock_7",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_8",
+    "collection": "clock",
+    "category": "idol",
+    "folder": "widgets/clock/clock_8",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_9",
+    "collection": "clock",
+    "category": "love",
+    "folder": "widgets/clock/clock_9",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_31",
+    "collection": "clock",
+    "category": "aesthetics",
+    "folder": "widgets/clock/clock_31",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 13,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 13,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 13,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_32",
+    "collection": "clock",
+    "category": "aesthetics",
+    "folder": "widgets/clock/clock_32",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_33",
+    "collection": "clock",
+    "category": "aesthetics",
+    "folder": "widgets/clock/clock_33",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 4,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 4,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 4,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_34",
+    "collection": "clock",
+    "category": "aesthetics",
+    "folder": "widgets/clock/clock_34",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 13,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 13,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 13,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_35",
+    "collection": "clock",
+    "category": "aesthetics",
+    "folder": "widgets/clock/clock_35",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_36",
+    "collection": "clock",
+    "category": "cartoon",
+    "folder": "widgets/clock/clock_36",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_37",
+    "collection": "clock",
+    "category": "cartoon",
+    "folder": "widgets/clock/clock_37",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_38",
+    "collection": "clock",
+    "category": "cartoon",
+    "folder": "widgets/clock/clock_38",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_39",
+    "collection": "clock",
+    "category": "cartoon",
+    "folder": "widgets/clock/clock_39",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 5,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 5,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 5,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_40",
+    "collection": "clock",
+    "category": "cartoon",
+    "folder": "widgets/clock/clock_40",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_41",
+    "collection": "clock",
+    "category": "anime_packs",
+    "folder": "widgets/clock/clock_41",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_42",
+    "collection": "clock",
+    "category": "anime_packs",
+    "folder": "widgets/clock/clock_42",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_43",
+    "collection": "clock",
+    "category": "anime_packs",
+    "folder": "widgets/clock/clock_43",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 9,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 9,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 9,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_44",
+    "collection": "clock",
+    "category": "anime_packs",
+    "folder": "widgets/clock/clock_44",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_45",
+    "collection": "clock",
+    "category": "anime_packs",
+    "folder": "widgets/clock/clock_45",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_46",
+    "collection": "clock",
+    "category": "cutes",
+    "folder": "widgets/clock/clock_46",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 10,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 10,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 10,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_47",
+    "collection": "clock",
+    "category": "cutes",
+    "folder": "widgets/clock/clock_47",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_48",
+    "collection": "clock",
+    "category": "cutes",
+    "folder": "widgets/clock/clock_48",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_49",
+    "collection": "clock",
+    "category": "cutes",
+    "folder": "widgets/clock/clock_49",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_50",
+    "collection": "clock",
+    "category": "cutes",
+    "folder": "widgets/clock/clock_50",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 7,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 7,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 7,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_51",
+    "collection": "clock",
+    "category": "christmas",
+    "folder": "widgets/clock/clock_51",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_52",
+    "collection": "clock",
+    "category": "christmas",
+    "folder": "widgets/clock/clock_52",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_53",
+    "collection": "clock",
+    "category": "christmas",
+    "folder": "widgets/clock/clock_53",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_54",
+    "collection": "clock",
+    "category": "christmas",
+    "folder": "widgets/clock/clock_54",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 11,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 11,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 11,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_55",
+    "collection": "clock",
+    "category": "christmas",
+    "folder": "widgets/clock/clock_55",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_56",
+    "collection": "clock",
+    "category": "halloweens",
+    "folder": "widgets/clock/clock_56",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_57",
+    "collection": "clock",
+    "category": "halloweens",
+    "folder": "widgets/clock/clock_57",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_58",
+    "collection": "clock",
+    "category": "halloweens",
+    "folder": "widgets/clock/clock_58",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_59",
+    "collection": "clock",
+    "category": "halloweens",
+    "folder": "widgets/clock/clock_59",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_60",
+    "collection": "clock",
+    "category": "halloweens",
+    "folder": "widgets/clock/clock_60",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 8,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 8,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 8,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_61",
+    "collection": "clock",
+    "category": "love",
+    "folder": "widgets/clock/clock_61",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 12,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 12,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 12,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_62",
+    "collection": "clock",
+    "category": "love",
+    "folder": "widgets/clock/clock_62",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_63",
+    "collection": "clock",
+    "category": "love",
+    "folder": "widgets/clock/clock_63",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_64",
+    "collection": "clock",
+    "category": "love",
+    "folder": "widgets/clock/clock_64",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_65",
+    "collection": "clock",
+    "category": "love",
+    "folder": "widgets/clock/clock_65",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_66",
+    "collection": "clock",
+    "category": "idol",
+    "folder": "widgets/clock/clock_66",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_67",
+    "collection": "clock",
+    "category": "idol",
+    "folder": "widgets/clock/clock_67",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_68",
+    "collection": "clock",
+    "category": "idol",
+    "folder": "widgets/clock/clock_68",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_69",
+    "collection": "clock",
+    "category": "idol",
+    "folder": "widgets/clock/clock_69",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_70",
+    "collection": "clock",
+    "category": "idol",
+    "folder": "widgets/clock/clock_70",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_71",
+    "collection": "clock",
+    "category": "free_pack",
+    "folder": "widgets/clock/clock_71",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_72",
+    "collection": "clock",
+    "category": "free_pack",
+    "folder": "widgets/clock/clock_72",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 2,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_73",
+    "collection": "clock",
+    "category": "free_pack",
+    "folder": "widgets/clock/clock_73",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_74",
+    "collection": "clock",
+    "category": "free_pack",
+    "folder": "widgets/clock/clock_74",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 6,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 6,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 6,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_75",
+    "collection": "clock",
+    "category": "free_pack",
+    "folder": "widgets/clock/clock_75",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_76",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_76",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_77",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_77",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_78",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_78",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_79",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_79",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_80",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_80",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_81",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_81",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_82",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_82",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_83",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_83",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_84",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_84",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_85",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_85",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_86",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_86",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_87",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_87",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_88",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_88",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_89",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_89",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_90",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_90",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "clock_91",
+    "collection": "clock",
+    "category": "new",
+    "folder": "widgets/clock/clock_91",
+    "zipName": "clock_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "dialColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "requiredCrop": false
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  { "icon_id": "youtube", "name": "YouTube", "folder": "style_5", "thumbnail": "style_5/YouTube.png", "package_name": "com.google.android.youtube", "premium": true },
+  { "icon_id": "facebook", "name": "Facebook", "folder": "style_5", "thumbnail": "style_5/Facebook.png", "package_name": "com.facebook.katana", "premium": true },
+  { "icon_id": "x", "name": "X", "folder": "style_5", "thumbnail": "style_5/X.png", "package_name": "com.x.android", "premium": true },
+  { "icon_id": "dribbble", "name": "Dribbble", "folder": "style_5", "thumbnail": "style_5/Dribbble.png", "package_name": "com.dribbble.client", "premium": true },
+  { "icon_id": "drive", "name": "Drive", "folder": "style_5", "thumbnail": "style_5/Drive.png", "package_name": "com.google.android.apps.docs", "premium": true },
+  { "icon_id": "gmail", "name": "Gmail", "folder": "style_5", "thumbnail": "style_5/Gmail.png", "package_name": "com.google.android.gm", "premium": true },
+  { "icon_id": "instagram", "name": "Instagram", "folder": "style_5", "thumbnail": "style_5/Instagram.png", "package_name": "com.instagram.android", "premium": true },
+  { "icon_id": "line", "name": "Line", "folder": "style_5", "thumbnail": "style_5/Line.png", "package_name": "jp.naver.line.android", "premium": true },
+  { "icon_id": "linkedin", "name": "LinkedIn", "folder": "style_5", "thumbnail": "style_5/LinkedIn.png", "package_name": "com.linkedin.android", "premium": true },
+  { "icon_id": "maps", "name": "Maps", "folder": "style_5", "thumbnail": "style_5/Maps.png", "package_name": "com.google.android.apps.maps", "premium": true },
+  { "icon_id": "messenger", "name": "Messenger", "folder": "style_5", "thumbnail": "style_5/Messenger.png", "package_name": "com.facebook.orca", "premium": true },
+  { "icon_id": "pinterest", "name": "Pinterest", "folder": "style_5", "thumbnail": "style_5/Pinterest.png", "package_name": "com.pinterest", "premium": true },
+  { "icon_id": "skype", "name": "Skype", "folder": "style_5", "thumbnail": "style_5/Skype.png", "package_name": "com.skype.raider", "premium": true },
+  { "icon_id": "snapchat", "name": "Snapchat", "folder": "style_5", "thumbnail": "style_5/Snapchat.png", "package_name": "com.snapchat.android", "premium": true },
+  { "icon_id": "spotify", "name": "Spotify", "folder": "style_5", "thumbnail": "style_5/Spotify.png", "package_name": "com.spotify.music", "premium": true },
+  { "icon_id": "telegram", "name": "Telegram", "folder": "style_5", "thumbnail": "style_5/Telegram.png", "package_name": "org.telegram.messenger", "premium": true },
+  { "icon_id": "tiktok", "name": "Tiktok", "folder": "style_5", "thumbnail": "style_5/Tiktok.png", "package_name": "com.ss.android.ugc.trill", "premium": true },
+  { "icon_id": "whatsapp", "name": "WhatsApp", "folder": "style_5", "thumbnail": "style_5/WhatsApp.png", "package_name": "com.whatsapp", "premium": true },
+  { "icon_id": "wifi", "name": "Wifi", "folder": "style_5", "thumbnail": "style_5/Wifi.png", "package_name": "com.android.settings", "premium": true },
+  { "icon_id": "zoom", "name": "Zoom", "folder": "style_5", "thumbnail": "style_5/Zoom.png", "package_name": "us.zoom.videomeetings", "premium": true }
+]

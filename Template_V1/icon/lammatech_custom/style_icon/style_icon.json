@@ -1,0 +1,66 @@
+[
+  {
+    "id": "style_1",
+    "name": "Style 1",
+    "folder": "style_1",
+    "path": "style_1.json",
+    "premium": false,
+    "sort": "1"
+  },
+  {
+    "id": "style_2",
+    "name": "Style 2",
+    "folder": "style_2",
+    "path": "style_2.json",
+    "premium": false,
+    "sort": "2"
+  },
+  {
+    "id": "style_3",
+    "name": "Style 3",
+    "folder": "style_3",
+    "path": "style_3.json",
+    "premium": true,
+    "sort": "3"
+  },
+  {
+    "id": "style_4",
+    "name": "Style 4",
+    "folder": "style_4",
+    "path": "style_4.json",
+    "premium": true,
+    "sort": "4"
+  },
+  {
+    "id": "style_5",
+    "name": "Style 5",
+    "folder": "style_5",
+    "path": "style_5.json",
+    "premium": true,
+    "sort": "5"
+  },
+  {
+    "id": "style_6",
+    "name": "Style 6",
+    "folder": "style_6",
+    "path": "style_6.json",
+    "premium": true,
+    "sort": "6"
+  },
+  {
+    "id": "style_7",
+    "name": "Style 7",
+    "folder": "style_7",
+    "path": "style_7.json",
+    "premium": true,
+    "sort": "7"
+  },
+  {
+    "id": "style_8",
+    "name": "Style 8",
+    "folder": "style_8",
+    "path": "style_8.json",
+    "premium": true,
+    "sort": "8"
+  }
+]

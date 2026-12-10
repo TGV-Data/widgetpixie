@@ -1,0 +1,622 @@
+[
+  {
+    "idWidget": "xpanel_1",
+    "collection": "x_panel",
+    "category" : "sports",
+    "folder": "widgets/xpanel/xpanel_1",
+    "zipName": "xpanel_1.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 1,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 1,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 1,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_2",
+    "collection": "x_panel",
+    "category" : "loves",
+    "folder": "widgets/xpanel/xpanel_2",
+    "zipName": "xpanel_2.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 2,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 2,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 2,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_3",
+    "collection": "x_panel",
+    "category" : "idols",
+    "folder": "widgets/xpanel/xpanel_3",
+    "zipName": "xpanel_3.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "big_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_4",
+    "collection": "x_panel",
+    "category" : "cutes",
+    "folder": "widgets/xpanel/xpanel_4",
+    "zipName": "xpanel_4.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "small_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_5",
+    "collection": "x_panel",
+    "category" : "christmas",
+    "folder": "widgets/xpanel/xpanel_5",
+    "zipName": "xpanel_5.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_6",
+    "collection": "x_panel",
+    "category" : "anime_packs",
+    "folder": "widgets/xpanel/xpanel_6",
+    "zipName": "xpanel_6.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 1,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 1,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 1,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_7",
+    "collection": "x_panel",
+    "category" : "aesthetics",
+    "folder": "widgets/xpanel/xpanel_7",
+    "zipName": "xpanel_7.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 2,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 2,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 2,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_8",
+    "collection": "x_panel",
+    "category" : "cartoons",
+    "folder": "widgets/xpanel/xpanel_8",
+    "zipName": "xpanel_8.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_9",
+    "collection": "x_panel",
+    "category" : "free_packs",
+    "folder": "widgets/xpanel/xpanel_9",
+    "zipName": "xpanel_9.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_10",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_10",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_31",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_31",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_32",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_32",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_33",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_33",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_34",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_34",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_35",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_35",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_36",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_36",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_37",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_37",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_38",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_38",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_39",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_39",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  },
+  {
+    "idWidget": "xpanel_40",
+    "collection": "x_panel",
+    "category" : "holidays",
+    "folder": "widgets/xpanel/xpanel_40",
+    "zipName": "xpanel_10.zip",
+    "small": {
+      "preview": "small_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "medium": {
+      "preview": "medium_preview.webp",
+      "background": "medium_background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": true
+    },
+    "big": {
+      "preview": "big_preview.webp",
+      "background": "background.webp",
+      "style": 1,
+      "buttonStyle": 3,
+      "textColor": "#ffffff",
+      "requiredCrop": false
+    }
+  }
+]

@@ -1,0 +1,250 @@
+[
+    {
+        "idWidget": "battery_1",
+        "collection": "battery",
+        "category" : "aesthetics",
+        "folder": "widgets/battery/battery_1",
+        "zipName":"battery_1.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#6C594B",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#6C594B",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#6C594B",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "battery_2",
+        "collection": "battery",
+        "category" : "anime_packs",
+        "folder": "widgets/battery/battery_2",
+        "zipName":"battery_2.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#FF7190",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#FF7190",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#FF7190",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "battery_3",
+        "collection": "battery",
+        "category" : "cartoon",
+        "folder": "widgets/battery/battery_3",
+        "zipName":"battery_3.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#027DDF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#027DDF",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#027DDF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "battery_4",
+        "collection": "battery",
+        "category" : "christmas",
+        "folder": "widgets/battery/battery_4",
+        "zipName":"battery_4.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#FDB800",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "battery_5",
+        "collection": "battery",
+        "category" : "cutes",
+        "folder": "widgets/battery/battery_5",
+        "zipName":"battery_5.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#1596F9",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#FFFFFF",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "battery_6",
+        "collection": "battery",
+        "category" : "free_pack",
+        "folder": "widgets/battery/battery_6",
+        "zipName":"battery_5.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#60773C",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#60773C",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#60773C",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "battery_7",
+        "collection": "battery",
+        "category" : "halloweens",
+        "folder": "widgets/battery/battery_7",
+        "zipName":"battery_5.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#85180F",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#85180F",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#85180F",
+            "style": 1,
+            "requiredCrop": false
+        }
+    },
+    {
+        "idWidget": "battery_8",
+        "collection": "battery",
+        "category" : "idol",
+        "folder": "widgets/battery/battery_8",
+        "zipName":"battery_5.zip",
+        "small": {
+            "preview": "small_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#7CB935",
+            "style": 1,
+            "requiredCrop": true
+        },
+        "medium": {
+            "preview": "medium_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#7CB935",
+            "style": 1,
+            "requiredCrop": false
+        },
+        "big": {
+            "preview": "big_preview.webp",
+            "background": "background.webp",
+            "progress": "progress.webp",
+            "textColor": "#7CB935",
+            "style": 1,
+            "requiredCrop": false
+        }
+    }
+]
