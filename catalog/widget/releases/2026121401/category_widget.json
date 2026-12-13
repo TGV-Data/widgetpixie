@@ -1,0 +1,26 @@
+[
+  {
+    "type": "CLOCK"
+  },
+  {
+    "type": "CALENDAR"
+  },
+  {
+    "type": "PHOTO"
+  },
+  {
+    "type": "BATTERY"
+  },
+  {
+    "type": "DAILY_QUOTE"
+  },
+  {
+    "type": "XPANEL"
+  },
+  {
+    "type": "WEATHER"
+  },
+  {
+    "type": "PET"
+  }
+]
