@@ -1,0 +1,769 @@
+[
+  {
+    "category": "collage",
+    "id": 1,
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_1/svg_1.svg",
+      "widgets/photo_effects/data_1/svg_2.svg",
+      "widgets/photo_effects/data_1/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_1/cap_1.webp",
+      "widgets/photo_effects/data_1/cap_2.webp",
+      "widgets/photo_effects/data_1/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_1/background.webp",
+    "sticker": "widgets/photo_effects/data_1/sticker.webp",
+    "effectJson": "widgets/photo_effects/data_1/effect.json",
+    "thumbnail": "widgets/photo_effects/data_1/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 13,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_13/svg_1.svg",
+      "widgets/photo_effects/data_13/svg_2.svg",
+      "widgets/photo_effects/data_13/svg_3.svg",
+      "widgets/photo_effects/data_13/svg_4.svg",
+      "widgets/photo_effects/data_13/svg_5.svg",
+      "widgets/photo_effects/data_13/svg_6.svg",
+      "widgets/photo_effects/data_13/svg_7.svg",
+      "widgets/photo_effects/data_13/svg_8.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_13/cap_1.webp",
+      "widgets/photo_effects/data_13/cap_2.webp",
+      "widgets/photo_effects/data_13/cap_3.webp",
+      "widgets/photo_effects/data_13/cap_4.webp",
+      "widgets/photo_effects/data_13/cap_5.webp",
+      "widgets/photo_effects/data_13/cap_6.webp",
+      "widgets/photo_effects/data_13/cap_7.webp",
+      "widgets/photo_effects/data_13/cap_8.webp"
+    ],
+    "background": "widgets/photo_effects/data_13/background.webp",
+    "sticker": "widgets/photo_effects/data_13/sticker.webp",
+    "effectJson": "widgets/photo_effects/data_13/effect.json",
+    "thumbnail": "widgets/photo_effects/data_13/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4, 5, 6, 7, 8]
+  },
+  {
+    "id": 14,
+    "category": "collage",
+    "isReward": true,
+    "isPremium": true,
+    "listSvg": [
+      "widgets/photo_effects/data_14/svg_1.svg",
+      "widgets/photo_effects/data_14/svg_2.svg",
+      "widgets/photo_effects/data_14/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_14/cap_1.webp",
+      "widgets/photo_effects/data_14/cap_2.webp",
+      "widgets/photo_effects/data_14/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_14/background.webp",
+    "sticker": "widgets/photo_effects/data_14/sticker.webp",
+    "effectJson": "widgets/photo_effects/data_14/effect.json",
+    "thumbnail": "widgets/photo_effects/data_14/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 15,
+    "category": "collage",
+    "isReward": true,
+    "isPremium": true,
+    "listSvg": [
+      "widgets/photo_effects/data_15/svg_1.svg",
+      "widgets/photo_effects/data_15/svg_2.svg",
+      "widgets/photo_effects/data_15/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_15/cap_1.webp",
+      "widgets/photo_effects/data_15/cap_2.webp",
+      "widgets/photo_effects/data_15/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_15/background.webp",
+    "sticker": "widgets/photo_effects/data_15/sticker.webp",
+    "effectJson": "widgets/photo_effects/data_15/effect.json",
+    "thumbnail": "widgets/photo_effects/data_15/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 16,
+    "category": "collage",
+    "isReward": true,
+    "isPremium": true,
+    "listSvg": [
+      "widgets/photo_effects/data_16/svg_1.svg",
+      "widgets/photo_effects/data_16/svg_2.svg",
+      "widgets/photo_effects/data_16/svg_3.svg",
+      "widgets/photo_effects/data_16/svg_4.svg",
+      "widgets/photo_effects/data_16/svg_5.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_16/cap_1.webp",
+      "widgets/photo_effects/data_16/cap_2.webp",
+      "widgets/photo_effects/data_16/cap_3.webp",
+      "widgets/photo_effects/data_16/cap_4.webp",
+      "widgets/photo_effects/data_16/cap_5.webp"
+    ],
+    "background": "widgets/photo_effects/data_16/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_16/effect.json",
+    "thumbnail": "widgets/photo_effects/data_16/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": 17,
+    "category": "collage",
+    "isReward": true,
+    "isPremium": true,
+    "listSvg": [
+      "widgets/photo_effects/data_17/svg_1.svg"
+    ],
+    "listBoolean": [
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_17/cap_1.webp"
+    ],
+    "background": "widgets/photo_effects/data_17/background.webp",
+    "sticker": "widgets/photo_effects/data_17/sticker.webp",
+    "effectJson": "widgets/photo_effects/data_17/effect.json",
+    "thumbnail": "widgets/photo_effects/data_17/thumbnail.webp",
+    "slotIndices": [1]
+  },
+  {
+    "id": 18,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_18/svg_1.svg",
+      "widgets/photo_effects/data_18/svg_2.svg"
+    ],
+    "listBoolean": [
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_18/cap_1.webp",
+      "widgets/photo_effects/data_18/cap_2.webp"
+    ],
+    "background": "widgets/photo_effects/data_18/background.webp",
+    "sticker": "widgets/photo_effects/data_18/sticker.webp",
+    "effectJson": "widgets/photo_effects/data_18/effect.json",
+    "thumbnail": "widgets/photo_effects/data_18/thumbnail.webp",
+    "slotIndices": [1, 2]
+  },
+  {
+    "id": 19,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_19/svg_1.svg",
+      "widgets/photo_effects/data_19/svg_2.svg",
+      "widgets/photo_effects/data_19/svg_3.svg",
+      "widgets/photo_effects/data_19/svg_4.svg",
+      "widgets/photo_effects/data_19/svg_5.svg",
+      "widgets/photo_effects/data_19/svg_6.svg",
+      "widgets/photo_effects/data_19/svg_7.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_19/cap_1.webp",
+      "widgets/photo_effects/data_19/cap_2.webp",
+      "widgets/photo_effects/data_19/cap_3.webp",
+      "widgets/photo_effects/data_19/cap_4.webp",
+      "widgets/photo_effects/data_19/cap_5.webp",
+      "widgets/photo_effects/data_19/cap_6.webp",
+      "widgets/photo_effects/data_19/cap_7.webp"
+    ],
+    "background": "widgets/photo_effects/data_19/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_19/effect.json",
+    "thumbnail": "widgets/photo_effects/data_19/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4, 5, 6, 7]
+  },
+  {
+    "id": 20,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_20/svg_1.svg",
+      "widgets/photo_effects/data_20/svg_2.svg",
+      "widgets/photo_effects/data_20/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_20/cap_1.webp",
+      "widgets/photo_effects/data_20/cap_2.webp",
+      "widgets/photo_effects/data_20/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_20/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_20/effect.json",
+    "thumbnail": "widgets/photo_effects/data_20/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 21,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_21/svg_1.svg",
+      "widgets/photo_effects/data_21/svg_2.svg",
+      "widgets/photo_effects/data_21/svg_3.svg",
+      "widgets/photo_effects/data_21/svg_4.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_21/cap_1.webp",
+      "widgets/photo_effects/data_21/cap_2.webp",
+      "widgets/photo_effects/data_21/cap_3.webp",
+      "widgets/photo_effects/data_21/cap_4.webp"
+    ],
+    "background": "widgets/photo_effects/data_21/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_21/effect.json",
+    "thumbnail": "widgets/photo_effects/data_21/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4]
+  },
+  {
+    "category": "collage",
+    "id": 2,
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_10/svg_1.svg",
+      "widgets/photo_effects/data_10/svg_2.svg",
+      "widgets/photo_effects/data_10/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_10/cap_1.webp",
+      "widgets/photo_effects/data_10/cap_2.webp",
+      "widgets/photo_effects/data_10/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_10/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_10/effect.json",
+    "thumbnail": "widgets/photo_effects/data_10/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "category": "collage",
+    "id": 3,
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_11/svg_1.svg",
+      "widgets/photo_effects/data_11/svg_2.svg",
+      "widgets/photo_effects/data_11/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_11/cap_1.webp",
+      "widgets/photo_effects/data_11/cap_2.webp",
+      "widgets/photo_effects/data_11/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_11/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_11/effect.json",
+    "thumbnail": "widgets/photo_effects/data_11/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "category": "collage",
+    "id": 4,
+    "isReward": true,
+    "isPremium": true,
+    "listSvg": [
+      "widgets/photo_effects/data_12/svg_1.svg",
+      "widgets/photo_effects/data_12/svg_2.svg",
+      "widgets/photo_effects/data_12/svg_3.svg",
+      "widgets/photo_effects/data_12/svg_4.svg",
+      "widgets/photo_effects/data_12/svg_5.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_12/cap_1.webp",
+      "widgets/photo_effects/data_12/cap_2.webp",
+      "widgets/photo_effects/data_12/cap_3.webp",
+      "widgets/photo_effects/data_12/cap_4.webp",
+      "widgets/photo_effects/data_12/cap_5.webp"
+    ],
+    "background": "widgets/photo_effects/data_12/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_12/effect.json",
+    "thumbnail": "widgets/photo_effects/data_12/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4, 5]
+  },
+  {
+    "id": 5,
+    "isReward": true,
+    "category": "collage",
+    "listSvg": [
+      "widgets/photo_effects/data_2/svg_1.svg",
+      "widgets/photo_effects/data_2/svg_2.svg",
+      "widgets/photo_effects/data_2/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_2/cap_1.webp",
+      "widgets/photo_effects/data_2/cap_2.webp",
+      "widgets/photo_effects/data_2/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_2/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_2/effect.json",
+    "thumbnail": "widgets/photo_effects/data_2/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 6,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_3/svg_1.svg",
+      "widgets/photo_effects/data_3/svg_2.svg",
+      "widgets/photo_effects/data_3/svg_3.svg",
+      "widgets/photo_effects/data_3/svg_4.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_3/cap_1.webp",
+      "widgets/photo_effects/data_3/cap_2.webp",
+      "widgets/photo_effects/data_3/cap_3.webp",
+      "widgets/photo_effects/data_3/cap_4.webp"
+    ],
+    "background": "widgets/photo_effects/data_3/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_3/effect.json",
+    "thumbnail": "widgets/photo_effects/data_3/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4]
+  },
+  {
+    "id": 7,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_4/svg_1.svg",
+      "widgets/photo_effects/data_4/svg_2.svg",
+      "widgets/photo_effects/data_4/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_4/cap_1.webp",
+      "widgets/photo_effects/data_4/cap_2.webp",
+      "widgets/photo_effects/data_4/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_4/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_4/effect.json",
+    "thumbnail": "widgets/photo_effects/data_4/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 8,
+    "isReward": true,
+    "category": "collage",
+    "listSvg": [
+      "widgets/photo_effects/data_5/svg_1.svg",
+      "widgets/photo_effects/data_5/svg_2.svg",
+      "widgets/photo_effects/data_5/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_5/cap_1.webp",
+      "widgets/photo_effects/data_5/cap_2.webp",
+      "widgets/photo_effects/data_5/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_5/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_5/effect.json",
+    "thumbnail": "widgets/photo_effects/data_5/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 9,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_6/svg_1.svg",
+      "widgets/photo_effects/data_6/svg_2.svg",
+      "widgets/photo_effects/data_6/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_6/cap_1.webp",
+      "widgets/photo_effects/data_6/cap_2.webp",
+      "widgets/photo_effects/data_6/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_6/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_6/effect.json",
+    "thumbnail": "widgets/photo_effects/data_6/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 10,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_7/svg_1.svg",
+      "widgets/photo_effects/data_7/svg_2.svg"
+    ],
+    "listBoolean": [
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_7/cap_1.webp",
+      "widgets/photo_effects/data_7/cap_2.webp"
+    ],
+    "background": "widgets/photo_effects/data_7/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_7/effect.json",
+    "thumbnail": "widgets/photo_effects/data_7/thumbnail.webp",
+    "slotIndices": [1, 2]
+  },
+  {
+    "id": 11,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_8/svg_1.svg",
+      "widgets/photo_effects/data_8/svg_2.svg",
+      "widgets/photo_effects/data_8/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_8/cap_1.webp",
+      "widgets/photo_effects/data_8/cap_2.webp",
+      "widgets/photo_effects/data_8/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_8/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_8/effect.json",
+    "thumbnail": "widgets/photo_effects/data_8/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 12,
+    "category": "collage",
+    "isReward": true,
+    "listSvg": [
+      "widgets/photo_effects/data_9/svg_1.svg",
+      "widgets/photo_effects/data_9/svg_2.svg"
+    ],
+    "listBoolean": [
+      false,
+      false
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_9/cap_1.webp",
+      "widgets/photo_effects/data_9/cap_2.webp"
+    ],
+    "background": "widgets/photo_effects/data_9/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_9/effect.json",
+    "thumbnail": "widgets/photo_effects/data_9/thumbnail.webp",
+    "slotIndices": [1, 2]
+  },
+  {
+    "id": 22,
+    "isReward": true,
+    "category": "world_cup",
+    "listSvg": [
+      "widgets/photo_effects/data_22/svg_1.svg",
+      "widgets/photo_effects/data_22/svg_2.svg",
+      "widgets/photo_effects/data_22/svg_3.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_22/cap_1.webp",
+      "widgets/photo_effects/data_22/cap_2.webp",
+      "widgets/photo_effects/data_22/cap_3.webp"
+    ],
+    "background": "widgets/photo_effects/data_22/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_22/effect.json",
+    "thumbnail": "widgets/photo_effects/data_22/thumbnail.webp",
+    "slotIndices": [1, 2, 3]
+  },
+  {
+    "id": 23,
+    "isReward": true,
+    "category": "world_cup",
+    "listSvg": [
+      "widgets/photo_effects/data_23/svg_1.svg",
+      "widgets/photo_effects/data_23/svg_2.svg",
+      "widgets/photo_effects/data_23/svg_3.svg",
+      "widgets/photo_effects/data_23/svg_4.svg",
+      "widgets/photo_effects/data_23/svg_5.svg",
+      "widgets/photo_effects/data_23/svg_6.svg",
+      "widgets/photo_effects/data_23/svg_7.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_23/cap_1.webp",
+      "widgets/photo_effects/data_23/cap_2.webp",
+      "widgets/photo_effects/data_23/cap_3.webp",
+      "widgets/photo_effects/data_23/cap_4.webp",
+      "widgets/photo_effects/data_23/cap_5.webp",
+      "widgets/photo_effects/data_23/cap_6.webp",
+      "widgets/photo_effects/data_23/cap_7.webp"
+    ],
+    "background": "widgets/photo_effects/data_23/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_23/effect.json",
+    "thumbnail": "widgets/photo_effects/data_23/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4, 5, 6, 7]
+  },
+  {
+    "id": 24,
+    "isReward": true,
+    "category": "world_cup",
+    "listSvg": [
+      "widgets/photo_effects/data_24/svg_1.svg",
+      "widgets/photo_effects/data_24/svg_2.svg",
+      "widgets/photo_effects/data_24/svg_3.svg",
+      "widgets/photo_effects/data_24/svg_4.svg",
+      "widgets/photo_effects/data_24/svg_5.svg",
+      "widgets/photo_effects/data_24/svg_6.svg",
+      "widgets/photo_effects/data_24/svg_7.svg",
+      "widgets/photo_effects/data_24/svg_8.svg",
+      "widgets/photo_effects/data_24/svg_9.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_24/cap_1.webp",
+      "widgets/photo_effects/data_24/cap_2.webp",
+      "widgets/photo_effects/data_24/cap_3.webp",
+      "widgets/photo_effects/data_24/cap_4.webp",
+      "widgets/photo_effects/data_24/cap_5.webp",
+      "widgets/photo_effects/data_24/cap_6.webp",
+      "widgets/photo_effects/data_24/cap_7.webp",
+      "widgets/photo_effects/data_24/cap_8.webp",
+      "widgets/photo_effects/data_24/cap_9.webp"
+    ],
+    "background": "widgets/photo_effects/data_24/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_24/effect.json",
+    "thumbnail": "widgets/photo_effects/data_24/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  },
+  {
+    "id": 25,
+    "isReward": true,
+    "category": "world_cup",
+    "listSvg": [
+      "widgets/photo_effects/data_25/svg_2.svg",
+      "widgets/photo_effects/data_25/svg_3.svg",
+      "widgets/photo_effects/data_25/svg_4.svg",
+      "widgets/photo_effects/data_25/svg_5.svg",
+      "widgets/photo_effects/data_25/svg_6.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_25/cap_2.webp",
+      "widgets/photo_effects/data_25/cap_3.webp",
+      "widgets/photo_effects/data_25/cap_4.webp",
+      "widgets/photo_effects/data_25/cap_5.webp",
+      "widgets/photo_effects/data_25/cap_6.webp"
+    ],
+    "background": "widgets/photo_effects/data_25/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_25/effect.json",
+    "thumbnail": "widgets/photo_effects/data_25/thumbnail.webp",
+    "slotIndices": [2, 3, 4, 5, 6]
+  },
+  {
+    "id": 26,
+    "isReward": true,
+    "category": "world_cup",
+    "listSvg": [
+      "widgets/photo_effects/data_26/svg_1.svg",
+      "widgets/photo_effects/data_26/svg_2.svg",
+      "widgets/photo_effects/data_26/svg_3.svg",
+      "widgets/photo_effects/data_26/svg_4.svg",
+      "widgets/photo_effects/data_26/svg_5.svg",
+      "widgets/photo_effects/data_26/svg_6.svg",
+      "widgets/photo_effects/data_26/svg_7.svg",
+      "widgets/photo_effects/data_26/svg_8.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_26/cap_1.webp",
+      "widgets/photo_effects/data_26/cap_2.webp",
+      "widgets/photo_effects/data_26/cap_3.webp",
+      "widgets/photo_effects/data_26/cap_4.webp",
+      "widgets/photo_effects/data_26/cap_5.webp",
+      "widgets/photo_effects/data_26/cap_6.webp",
+      "widgets/photo_effects/data_26/cap_7.webp",
+      "widgets/photo_effects/data_26/cap_8.webp"
+    ],
+    "background": "widgets/photo_effects/data_26/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_26/effect.json",
+    "thumbnail": "widgets/photo_effects/data_26/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4, 5, 6, 7, 8]
+  },
+  {
+    "id": 27,
+    "isReward": true,
+    "category": "world_cup",
+    "listSvg": [
+      "widgets/photo_effects/data_27/svg_1.svg",
+      "widgets/photo_effects/data_27/svg_2.svg",
+      "widgets/photo_effects/data_27/svg_3.svg",
+      "widgets/photo_effects/data_27/svg_4.svg",
+      "widgets/photo_effects/data_27/svg_5.svg"
+    ],
+    "listBoolean": [
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "listCap": [
+      "widgets/photo_effects/data_27/cap_1.webp",
+      "widgets/photo_effects/data_27/cap_2.webp",
+      "widgets/photo_effects/data_27/cap_3.webp",
+      "widgets/photo_effects/data_27/cap_4.webp",
+      "widgets/photo_effects/data_27/cap_5.webp"
+    ],
+    "background": "widgets/photo_effects/data_27/background.webp",
+    "sticker": "",
+    "effectJson": "widgets/photo_effects/data_27/effect.json",
+    "thumbnail": "widgets/photo_effects/data_27/thumbnail.webp",
+    "slotIndices": [1, 2, 3, 4, 5]
+  }
+]

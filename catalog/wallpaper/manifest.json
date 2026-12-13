@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 2026121401,
+  "minAppVersionCode": 1,
+  "categoryOrder": [],
+  "diyEffectIds": [
+    1,
+    4,
+    13,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "files": [
+    {
+      "name": "category_wallpaper_only.json",
+      "size": 3891,
+      "sha256": "5611390a68654f8a68238c1e9a014390134dfdeeff2eb1fc79890eeb36b14027"
+    },
+    {
+      "name": "data_wallpaper.json",
+      "size": 130412,
+      "sha256": "e75436a79b4230156d4a215cb6899041948fc378510869bae2e705da666c35d8"
+    },
+    {
+      "name": "data_wallpaper_lammatech.json",
+      "size": 10407,
+      "sha256": "a7069e56a9a5a3d0fba321265f9d4d5e422949eaee769801be99f89d66d72d24"
+    },
+    {
+      "name": "data_live_wallpaper.json",
+      "size": 23008,
+      "sha256": "2beb095ca70d40101ddda92da64649ba02d3d5d1d4493ce385f06889e2653119"
+    },
+    {
+      "name": "data_pallax.json",
+      "size": 786,
+      "sha256": "756da6d6047331367de1d609da9f4f2abcaac2058245ebf9a733257efe866da7"
+    },
+    {
+      "name": "data_widget_photo_effect.json",
+      "size": 23166,
+      "sha256": "2c353b43cfd195cf6faa9ad5de06b9bd8fbfb8bdce25e0e5bb02bef13938e7a0"
+    }
+  ]
+}

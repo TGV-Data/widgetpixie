@@ -1,0 +1,874 @@
+[
+  {
+    "id": 1,
+    "video": "wallpapers/video/cartoon_1.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_1.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 2,
+    "video": "wallpapers/video/cartoon_2.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_2.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 3,
+    "video": "wallpapers/video/cartoon_3.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_3.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 4,
+    "video": "wallpapers/video/cartoon_4.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_4.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 5,
+    "video": "wallpapers/video/cartoon_5.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_5.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 6,
+    "video": "wallpapers/video/cartoon_6.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_6.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 7,
+    "video": "wallpapers/video/cartoon_7.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_7.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 8,
+    "video": "wallpapers/video/cartoon_8.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_8.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 9,
+    "video": "wallpapers/video/cartoon_9.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_9.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 10,
+    "video": "wallpapers/video/cartoon_10.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cartoon_10.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 11,
+    "video": "wallpapers/video/cute_1.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_1.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 12,
+    "video": "wallpapers/video/cute_2.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_2.webp",
+    "category": "cartoon",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 13,
+    "video": "wallpapers/video/cute_3.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_3.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 14,
+    "video": "wallpapers/video/cute_4.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_4.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 15,
+    "video": "wallpapers/video/cute_5.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_5.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 16,
+    "video": "wallpapers/video/cute_6.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_6.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 17,
+    "video": "wallpapers/video/cute_7.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_7.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 18,
+    "video": "wallpapers/video/cute_8.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_8.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 19,
+    "video": "wallpapers/video/cute_9.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_9.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 20,
+    "video": "wallpapers/video/cute_10.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_10.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 21,
+    "video": "wallpapers/video/cute_11.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_11.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 22,
+    "video": "wallpapers/video/cute_12.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_12.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 23,
+    "video": "wallpapers/video/cute_13.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/cute_13.webp",
+    "category": "cute",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 24,
+    "video": "wallpapers/video/meme_1.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/meme_1.webp",
+    "category": "meme",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 25,
+    "video": "wallpapers/video/meme_2.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/meme_2.webp",
+    "category": "meme",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 26,
+    "video": "wallpapers/video/meme_3.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/meme_3.webp",
+    "category": "meme",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 27,
+    "video": "wallpapers/video/meme_4.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/meme_4.webp",
+    "category": "meme",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 28,
+    "video": "wallpapers/video/meme_5.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/meme_5.webp",
+    "category": "meme",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 31,
+    "video": "wallpapers/video/trending_3.mp4",
+    "thumbnail": "wallpapers/video/thumbnail/trending_3.webp",
+    "category": "ai",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 32,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_1.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_1.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 33,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_2.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_2.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 34,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_3.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_3.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 35,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_4.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_4.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 36,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_5.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_5.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 37,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_6.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_6.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 38,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_7.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_7.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 39,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_8.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_8.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 40,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_9.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_9.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 41,
+    "category": "ai",
+    "video": "wallpapers/live/maxlabs/ai/ai_10.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/ai/ai_10.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 42,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_1.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_1.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 43,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_2.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_2.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 44,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_3.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_3.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 45,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_4.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_4.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 46,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_5.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_5.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 47,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_6.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_6.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 48,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_7.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_7.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 49,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_8.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_8.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 50,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_9.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_9.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 51,
+    "category": "anime",
+    "video": "wallpapers/live/maxlabs/anime/anime_10.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/anime/anime_10.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 52,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_1.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_1.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 53,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_2.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_2.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 54,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_3.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_3.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 55,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_4.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_4.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 56,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_5.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_5.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 57,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_6.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_6.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 58,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_7.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_7.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 59,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_8.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_8.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 60,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_9.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_9.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 61,
+    "category": "cars",
+    "video": "wallpapers/live/maxlabs/cars/cars_10.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cars/cars_10.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 62,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_1.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_1.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 63,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_2.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_2.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 64,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_3.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_3.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 65,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_4.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_4.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 66,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_5.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_5.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 67,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_6.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_6.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 68,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_7.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_7.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 69,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_8.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_8.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 70,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_9.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_9.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 71,
+    "category": "cartoon",
+    "video": "wallpapers/live/maxlabs/cartoon/cartoon_10.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/cartoon/cartoon_10.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 72,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_1.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_1.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 73,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_2.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_2.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 74,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_3.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_3.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 75,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_4.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_4.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 76,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_5.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_5.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 77,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_6.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_6.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 78,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_7.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_7.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 79,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_8.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_8.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 80,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_9.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_9.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 81,
+    "category": "eyes",
+    "video": "wallpapers/live/maxlabs/eyes/eyes_10.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/eyes/eyes_10.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 82,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_1.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_1.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 83,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_2.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_2.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 84,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_3.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_3.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 85,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_4.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_4.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 86,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_5.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_5.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 87,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_6.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_6.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 88,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_7.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_7.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 89,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_8.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_8.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 90,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_9.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_9.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 91,
+    "category": "flashlight",
+    "video": "wallpapers/live/maxlabs/flashlight/flashlight_10.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/flashlight/flashlight_10.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 92,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_1.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_1.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 93,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_2.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_2.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 94,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_3.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_3.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 95,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_4.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_4.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 96,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_5.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_5.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 97,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_6.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_6.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 98,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_7.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_7.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 99,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_8.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_8.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 100,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_9.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_9.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 101,
+    "category": "smoke",
+    "video": "wallpapers/live/maxlabs/smoke/smoke_10.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/smoke/smoke_10.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 102,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_1.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_1.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 103,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_2.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_2.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 104,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_3.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_3.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 105,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_4.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_4.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 106,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_5.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_5.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 107,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_6.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_6.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 108,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_7.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_7.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 109,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_8.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_8.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 110,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_9.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_9.webp",
+    "isPremium": false,
+    "isReward": true
+  },
+  {
+    "id": 111,
+    "category": "space",
+    "video": "wallpapers/live/maxlabs/space/space_10.mp4",
+    "thumbnail": "wallpapers/live/maxlabs/space/space_10.webp",
+    "isPremium": false,
+    "isReward": true
+  }
+]

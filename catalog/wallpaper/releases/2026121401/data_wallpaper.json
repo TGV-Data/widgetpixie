@@ -1,0 +1,3362 @@
+[
+  {
+    "id": 1,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_1.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_1.webp"
+  },
+  {
+    "id": 2,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_2.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_2.webp"
+  },
+  {
+    "id": 3,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_3.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_3.webp"
+  },
+  {
+    "id": 4,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_4.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_4.webp"
+  },
+  {
+    "id": 5,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_5.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_5.webp"
+  },
+  {
+    "id": 6,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_6.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_6.webp"
+  },
+  {
+    "id": 7,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_7.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_7.webp"
+  },
+  {
+    "id": 8,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_8.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_8.webp"
+  },
+  {
+    "id": 9,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_9.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_9.webp"
+  },
+  {
+    "id": 10,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_10.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_10.webp"
+  },
+  {
+    "id": 11,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_11.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_11.webp"
+  },
+  {
+    "id": 12,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_12.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_12.webp"
+  },
+  {
+    "id": 13,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_1.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_1.webp"
+  },
+  {
+    "id": 14,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_2.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_2.webp"
+  },
+  {
+    "id": 15,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_3.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_3.webp"
+  },
+  {
+    "id": 16,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_4.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_4.webp"
+  },
+  {
+    "id": 17,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_5.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_5.webp"
+  },
+  {
+    "id": 18,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_6.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_6.webp"
+  },
+  {
+    "id": 19,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_7.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_7.webp"
+  },
+  {
+    "id": 20,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_8.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_8.webp"
+  },
+  {
+    "id": 21,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_9.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_9.webp"
+  },
+  {
+    "id": 22,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_10.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_10.webp"
+  },
+  {
+    "id": 23,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_11.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_11.webp"
+  },
+  {
+    "id": 24,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_12.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_12.webp"
+  },
+  {
+    "id": 25,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_13.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_13.webp"
+  },
+  {
+    "id": 26,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_14.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_14.webp"
+  },
+  {
+    "id": 27,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_15.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_15.webp"
+  },
+  {
+    "id": 28,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_16.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_16.webp"
+  },
+  {
+    "id": 29,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_17.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_17.webp"
+  },
+  {
+    "id": 30,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_18.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_18.webp"
+  },
+  {
+    "id": 31,
+    "category": "anime",
+    "url": "wallpapers/static/anime/anime_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/anime/anime_19.webp",
+    "detailPreview": "wallpapers/detail-previews/anime/anime_19.webp"
+  },
+  {
+    "id": 32,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_1.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_1.webp"
+  },
+  {
+    "id": 33,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_2.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_2.webp"
+  },
+  {
+    "id": 34,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_3.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_3.webp"
+  },
+  {
+    "id": 35,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_4.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_4.webp"
+  },
+  {
+    "id": 36,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_5.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_5.webp"
+  },
+  {
+    "id": 37,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_6.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_6.webp"
+  },
+  {
+    "id": 38,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_7.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_7.webp"
+  },
+  {
+    "id": 39,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_8.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_8.webp"
+  },
+  {
+    "id": 40,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_9.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_9.webp"
+  },
+  {
+    "id": 41,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_10.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_10.webp"
+  },
+  {
+    "id": 42,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_11.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_11.webp"
+  },
+  {
+    "id": 43,
+    "category": "anime",
+    "url": "wallpapers/static/cartoon/cartoon_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cartoon/cartoon_12.webp",
+    "detailPreview": "wallpapers/detail-previews/cartoon/cartoon_12.webp"
+  },
+  {
+    "id": 44,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_1.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_1.webp"
+  },
+  {
+    "id": 45,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_2.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_2.webp"
+  },
+  {
+    "id": 46,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_3.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_3.webp"
+  },
+  {
+    "id": 47,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_4.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_4.webp"
+  },
+  {
+    "id": 48,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_5.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_5.webp"
+  },
+  {
+    "id": 49,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_6.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_6.webp"
+  },
+  {
+    "id": 50,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_7.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_7.webp"
+  },
+  {
+    "id": 51,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_8.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_8.webp"
+  },
+  {
+    "id": 52,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_9.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_9.webp"
+  },
+  {
+    "id": 53,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_10.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_10.webp"
+  },
+  {
+    "id": 54,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_11.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_11.webp"
+  },
+  {
+    "id": 55,
+    "category": "aesthetic",
+    "url": "wallpapers/static/couple/couple_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/couple/couple_12.webp",
+    "detailPreview": "wallpapers/detail-previews/couple/couple_12.webp"
+  },
+  {
+    "id": 56,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_1.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_1.webp"
+  },
+  {
+    "id": 57,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_2.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_2.webp"
+  },
+  {
+    "id": 58,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_3.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_3.webp"
+  },
+  {
+    "id": 59,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_4.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_4.webp"
+  },
+  {
+    "id": 60,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_5.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_5.webp"
+  },
+  {
+    "id": 61,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_6.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_6.webp"
+  },
+  {
+    "id": 62,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_7.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_7.webp"
+  },
+  {
+    "id": 63,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_8.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_8.webp"
+  },
+  {
+    "id": 64,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_9.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_9.webp"
+  },
+  {
+    "id": 65,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_10.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_10.webp"
+  },
+  {
+    "id": 66,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_11.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_11.webp"
+  },
+  {
+    "id": 67,
+    "category": "neon",
+    "url": "wallpapers/static/kool/kool_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/kool/kool_12.webp",
+    "detailPreview": "wallpapers/detail-previews/kool/kool_12.webp"
+  },
+  {
+    "id": 68,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_1.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_1.webp"
+  },
+  {
+    "id": 69,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_2.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_2.webp"
+  },
+  {
+    "id": 70,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_3.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_3.webp"
+  },
+  {
+    "id": 71,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_4.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_4.webp"
+  },
+  {
+    "id": 72,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_5.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_5.webp"
+  },
+  {
+    "id": 73,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_6.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_6.webp"
+  },
+  {
+    "id": 74,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_7.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_7.webp"
+  },
+  {
+    "id": 75,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_8.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_8.webp"
+  },
+  {
+    "id": 76,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_9.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_9.webp"
+  },
+  {
+    "id": 77,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_10.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_10.webp"
+  },
+  {
+    "id": 78,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_11.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_11.webp"
+  },
+  {
+    "id": 79,
+    "category": "aesthetic",
+    "url": "wallpapers/static/famous/famous_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/famous/famous_12.webp",
+    "detailPreview": "wallpapers/detail-previews/famous/famous_12.webp"
+  },
+  {
+    "id": 80,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_1.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_1.webp"
+  },
+  {
+    "id": 81,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_2.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_2.webp"
+  },
+  {
+    "id": 82,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_3.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_3.webp"
+  },
+  {
+    "id": 83,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_4.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_4.webp"
+  },
+  {
+    "id": 84,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_5.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_5.webp"
+  },
+  {
+    "id": 85,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_6.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_6.webp"
+  },
+  {
+    "id": 86,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_7.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_7.webp"
+  },
+  {
+    "id": 87,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_8.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_8.webp"
+  },
+  {
+    "id": 88,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_9.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_9.webp"
+  },
+  {
+    "id": 89,
+    "category": "cute",
+    "url": "wallpapers/static/cute/cute_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/cute/cute_10.webp",
+    "detailPreview": "wallpapers/detail-previews/cute/cute_10.webp"
+  },
+  {
+    "id": 90,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_1.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_1.webp"
+  },
+  {
+    "id": 91,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_2.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_2.webp"
+  },
+  {
+    "id": 92,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_3.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_3.webp"
+  },
+  {
+    "id": 93,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_4.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_4.webp"
+  },
+  {
+    "id": 94,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_5.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_5.webp"
+  },
+  {
+    "id": 95,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_6.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_6.webp"
+  },
+  {
+    "id": 96,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_7.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_7.webp"
+  },
+  {
+    "id": 97,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_8.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_8.webp"
+  },
+  {
+    "id": 98,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_9.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_9.webp"
+  },
+  {
+    "id": 99,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_10.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_10.webp"
+  },
+  {
+    "id": 100,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_11.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_11.webp"
+  },
+  {
+    "id": 101,
+    "category": "aesthetic",
+    "url": "wallpapers/static/fluffy/fluffy_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/fluffy/fluffy_12.webp",
+    "detailPreview": "wallpapers/detail-previews/fluffy/fluffy_12.webp"
+  },
+  {
+    "id": 102,
+    "category": "pastel",
+    "url": "wallpapers/static/jelly/jelly_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/jelly/jelly_1.webp",
+    "detailPreview": "wallpapers/detail-previews/jelly/jelly_1.webp"
+  },
+  {
+    "id": 103,
+    "category": "pastel",
+    "url": "wallpapers/static/jelly/jelly_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/jelly/jelly_2.webp",
+    "detailPreview": "wallpapers/detail-previews/jelly/jelly_2.webp"
+  },
+  {
+    "id": 104,
+    "category": "pastel",
+    "url": "wallpapers/static/jelly/jelly_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/jelly/jelly_3.webp",
+    "detailPreview": "wallpapers/detail-previews/jelly/jelly_3.webp"
+  },
+  {
+    "id": 105,
+    "category": "pastel",
+    "url": "wallpapers/static/jelly/jelly_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/jelly/jelly_4.webp",
+    "detailPreview": "wallpapers/detail-previews/jelly/jelly_4.webp"
+  },
+  {
+    "id": 106,
+    "category": "pastel",
+    "url": "wallpapers/static/jelly/jelly_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/jelly/jelly_5.webp",
+    "detailPreview": "wallpapers/detail-previews/jelly/jelly_5.webp"
+  },
+  {
+    "id": 107,
+    "category": "pastel",
+    "url": "wallpapers/static/jelly/jelly_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/jelly/jelly_6.webp",
+    "detailPreview": "wallpapers/detail-previews/jelly/jelly_6.webp"
+  },
+  {
+    "id": 108,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_13.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_13.webp"
+  },
+  {
+    "id": 109,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_14.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_14.webp"
+  },
+  {
+    "id": 110,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_15.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_15.webp"
+  },
+  {
+    "id": 111,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_16.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_16.webp"
+  },
+  {
+    "id": 112,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_17.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_17.webp"
+  },
+  {
+    "id": 113,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_18.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_18.webp"
+  },
+  {
+    "id": 114,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_19.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_19.webp"
+  },
+  {
+    "id": 115,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_20.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_20.webp"
+  },
+  {
+    "id": 116,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_21.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_21.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_21.webp"
+  },
+  {
+    "id": 117,
+    "category": "neon",
+    "url": "wallpapers/static/glitter/glitter_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/glitter/glitter_1.webp",
+    "detailPreview": "wallpapers/detail-previews/glitter/glitter_1.webp"
+  },
+  {
+    "id": 118,
+    "category": "neon",
+    "url": "wallpapers/static/glitter/glitter_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/glitter/glitter_2.webp",
+    "detailPreview": "wallpapers/detail-previews/glitter/glitter_2.webp"
+  },
+  {
+    "id": 119,
+    "category": "neon",
+    "url": "wallpapers/static/glitter/glitter_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/glitter/glitter_3.webp",
+    "detailPreview": "wallpapers/detail-previews/glitter/glitter_3.webp"
+  },
+  {
+    "id": 120,
+    "category": "neon",
+    "url": "wallpapers/static/glitter/glitter_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/glitter/glitter_4.webp",
+    "detailPreview": "wallpapers/detail-previews/glitter/glitter_4.webp"
+  },
+  {
+    "id": 121,
+    "category": "neon",
+    "url": "wallpapers/static/glitter/glitter_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/glitter/glitter_5.webp",
+    "detailPreview": "wallpapers/detail-previews/glitter/glitter_5.webp"
+  },
+  {
+    "id": 122,
+    "category": "neon",
+    "url": "wallpapers/static/glitter/glitter_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/glitter/glitter_6.webp",
+    "detailPreview": "wallpapers/detail-previews/glitter/glitter_6.webp"
+  },
+  {
+    "id": 123,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/aesthetic_22.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/aesthetic_22.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/aesthetic_22.webp"
+  },
+  {
+    "id": 124,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/maxlabs_aesthetic_01.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/maxlabs_aesthetic_01.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/maxlabs_aesthetic_01.webp"
+  },
+  {
+    "id": 125,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/maxlabs_aesthetic_03.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/maxlabs_aesthetic_03.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/maxlabs_aesthetic_03.webp"
+  },
+  {
+    "id": 126,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/maxlabs_aesthetic_05.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/maxlabs_aesthetic_05.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/maxlabs_aesthetic_05.webp"
+  },
+  {
+    "id": 127,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/maxlabs_aesthetic_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/maxlabs_aesthetic_10.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/maxlabs_aesthetic_10.webp"
+  },
+  {
+    "id": 128,
+    "category": "aesthetic",
+    "url": "wallpapers/static/aesthetic/maxlabs_aesthetic_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/aesthetic/maxlabs_aesthetic_14.webp",
+    "detailPreview": "wallpapers/detail-previews/aesthetic/maxlabs_aesthetic_14.webp"
+  },
+  {
+    "id": 129,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_1.webp"
+  },
+  {
+    "id": 130,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_2.webp"
+  },
+  {
+    "id": 131,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_3.webp"
+  },
+  {
+    "id": 132,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_4.webp"
+  },
+  {
+    "id": 133,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_5.webp"
+  },
+  {
+    "id": 134,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_6.webp"
+  },
+  {
+    "id": 135,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_7.webp"
+  },
+  {
+    "id": 136,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_8.webp"
+  },
+  {
+    "id": 137,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_9.webp"
+  },
+  {
+    "id": 138,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_10.webp"
+  },
+  {
+    "id": 139,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_11.webp"
+  },
+  {
+    "id": 140,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_12.webp"
+  },
+  {
+    "id": 141,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_13.webp"
+  },
+  {
+    "id": 142,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_14.webp"
+  },
+  {
+    "id": 143,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_15.webp"
+  },
+  {
+    "id": 144,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_16.webp"
+  },
+  {
+    "id": 145,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_17.webp"
+  },
+  {
+    "id": 146,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_18.webp"
+  },
+  {
+    "id": 147,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_19.webp"
+  },
+  {
+    "id": 148,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/lunar_new_year/lunar_new_year_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/lunar_new_year/lunar_new_year_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/lunar_new_year/lunar_new_year_20.webp"
+  },
+  {
+    "id": 149,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_2.webp"
+  },
+  {
+    "id": 150,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_4.webp"
+  },
+  {
+    "id": 151,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_6.webp"
+  },
+  {
+    "id": 152,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_7.webp"
+  },
+  {
+    "id": 153,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_8.webp"
+  },
+  {
+    "id": 154,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_9.webp"
+  },
+  {
+    "id": 155,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_11.webp"
+  },
+  {
+    "id": 156,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_12.webp"
+  },
+  {
+    "id": 157,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_13.webp"
+  },
+  {
+    "id": 158,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_15.webp"
+  },
+  {
+    "id": 159,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_16.webp"
+  },
+  {
+    "id": 160,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_17.webp"
+  },
+  {
+    "id": 161,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_18.webp"
+  },
+  {
+    "id": 162,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_19.webp"
+  },
+  {
+    "id": 163,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_20.webp"
+  },
+  {
+    "id": 164,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_21.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_21.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_21.webp"
+  },
+  {
+    "id": 165,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_22.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_22.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_22.webp"
+  },
+  {
+    "id": 166,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_23.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_23.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_23.webp"
+  },
+  {
+    "id": 167,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_24.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_24.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_24.webp"
+  },
+  {
+    "id": 168,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_25.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_25.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_25.webp"
+  },
+  {
+    "id": 169,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_26.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_26.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_26.webp"
+  },
+  {
+    "id": 170,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_27.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_27.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_27.webp"
+  },
+  {
+    "id": 171,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_28.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_28.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_28.webp"
+  },
+  {
+    "id": 172,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_29.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_29.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_29.webp"
+  },
+  {
+    "id": 173,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_30.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_30.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_30.webp"
+  },
+  {
+    "id": 174,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_31.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_31.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_31.webp"
+  },
+  {
+    "id": 175,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_32.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_32.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_32.webp"
+  },
+  {
+    "id": 176,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_33.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_33.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_33.webp"
+  },
+  {
+    "id": 177,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_34.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_34.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_34.webp"
+  },
+  {
+    "id": 178,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_35.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_35.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_35.webp"
+  },
+  {
+    "id": 179,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_36.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_36.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_36.webp"
+  },
+  {
+    "id": 180,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_37.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_37.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_37.webp"
+  },
+  {
+    "id": 181,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_38.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_38.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_38.webp"
+  },
+  {
+    "id": 182,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_39.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_39.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_39.webp"
+  },
+  {
+    "id": 183,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_40.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_40.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_40.webp"
+  },
+  {
+    "id": 184,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_41.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_41.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_41.webp"
+  },
+  {
+    "id": 185,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_42.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_42.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_42.webp"
+  },
+  {
+    "id": 186,
+    "category": "aesthetic",
+    "url": "wallpapers/static/maxlabs/aesthetic/aesthetic_43.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/aesthetic/aesthetic_43.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/aesthetic/aesthetic_43.webp"
+  },
+  {
+    "id": 187,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_1.webp"
+  },
+  {
+    "id": 188,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_2.webp"
+  },
+  {
+    "id": 189,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_3.webp"
+  },
+  {
+    "id": 190,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_4.webp"
+  },
+  {
+    "id": 191,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_5.webp"
+  },
+  {
+    "id": 192,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_6.webp"
+  },
+  {
+    "id": 193,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_7.webp"
+  },
+  {
+    "id": 194,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_8.webp"
+  },
+  {
+    "id": 195,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_9.webp"
+  },
+  {
+    "id": 196,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_10.webp"
+  },
+  {
+    "id": 197,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_11.webp"
+  },
+  {
+    "id": 198,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_12.webp"
+  },
+  {
+    "id": 199,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_13.webp"
+  },
+  {
+    "id": 200,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_14.webp"
+  },
+  {
+    "id": 201,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_15.webp"
+  },
+  {
+    "id": 202,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_16.webp"
+  },
+  {
+    "id": 203,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_17.webp"
+  },
+  {
+    "id": 204,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_18.webp"
+  },
+  {
+    "id": 205,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_19.webp"
+  },
+  {
+    "id": 206,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_20.webp"
+  },
+  {
+    "id": 207,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_21.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_21.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_21.webp"
+  },
+  {
+    "id": 208,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_22.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_22.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_22.webp"
+  },
+  {
+    "id": 209,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_23.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_23.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_23.webp"
+  },
+  {
+    "id": 210,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_24.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_24.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_24.webp"
+  },
+  {
+    "id": 211,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_25.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_25.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_25.webp"
+  },
+  {
+    "id": 212,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_26.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_26.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_26.webp"
+  },
+  {
+    "id": 213,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_27.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_27.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_27.webp"
+  },
+  {
+    "id": 214,
+    "category": "animal",
+    "url": "wallpapers/static/maxlabs/animal/animal_28.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/animal/animal_28.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/animal/animal_28.webp"
+  },
+  {
+    "id": 215,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_1.webp"
+  },
+  {
+    "id": 216,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_2.webp"
+  },
+  {
+    "id": 217,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_3.webp"
+  },
+  {
+    "id": 218,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_4.webp"
+  },
+  {
+    "id": 219,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_5.webp"
+  },
+  {
+    "id": 220,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_6.webp"
+  },
+  {
+    "id": 221,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_7.webp"
+  },
+  {
+    "id": 222,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_8.webp"
+  },
+  {
+    "id": 223,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_9.webp"
+  },
+  {
+    "id": 224,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_10.webp"
+  },
+  {
+    "id": 225,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_11.webp"
+  },
+  {
+    "id": 226,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_12.webp"
+  },
+  {
+    "id": 227,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_13.webp"
+  },
+  {
+    "id": 228,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_14.webp"
+  },
+  {
+    "id": 229,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_15.webp"
+  },
+  {
+    "id": 230,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_16.webp"
+  },
+  {
+    "id": 231,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_17.webp"
+  },
+  {
+    "id": 232,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_18.webp"
+  },
+  {
+    "id": 233,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_19.webp"
+  },
+  {
+    "id": 234,
+    "category": "anime",
+    "url": "wallpapers/static/maxlabs/anime/anime_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/anime/anime_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/anime/anime_20.webp"
+  },
+  {
+    "id": 235,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_1.webp"
+  },
+  {
+    "id": 236,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_2.webp"
+  },
+  {
+    "id": 237,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_3.webp"
+  },
+  {
+    "id": 238,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_4.webp"
+  },
+  {
+    "id": 239,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_5.webp"
+  },
+  {
+    "id": 240,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_6.webp"
+  },
+  {
+    "id": 241,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_7.webp"
+  },
+  {
+    "id": 242,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_8.webp"
+  },
+  {
+    "id": 243,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_9.webp"
+  },
+  {
+    "id": 244,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_10.webp"
+  },
+  {
+    "id": 245,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_11.webp"
+  },
+  {
+    "id": 246,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_12.webp"
+  },
+  {
+    "id": 247,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_13.webp"
+  },
+  {
+    "id": 248,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_14.webp"
+  },
+  {
+    "id": 249,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_15.webp"
+  },
+  {
+    "id": 250,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_16.webp"
+  },
+  {
+    "id": 251,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_17.webp"
+  },
+  {
+    "id": 252,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_18.webp"
+  },
+  {
+    "id": 253,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_19.webp"
+  },
+  {
+    "id": 254,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_20.webp"
+  },
+  {
+    "id": 255,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_21.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_21.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_21.webp"
+  },
+  {
+    "id": 256,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/christmas/christmas_22.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/christmas/christmas_22.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/christmas/christmas_22.webp"
+  },
+  {
+    "id": 257,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_1.webp"
+  },
+  {
+    "id": 258,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_2.webp"
+  },
+  {
+    "id": 259,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_3.webp"
+  },
+  {
+    "id": 260,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_4.webp"
+  },
+  {
+    "id": 261,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_5.webp"
+  },
+  {
+    "id": 262,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_6.webp"
+  },
+  {
+    "id": 263,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_7.webp"
+  },
+  {
+    "id": 264,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_8.webp"
+  },
+  {
+    "id": 265,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_9.webp"
+  },
+  {
+    "id": 266,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_10.webp"
+  },
+  {
+    "id": 267,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_11.webp"
+  },
+  {
+    "id": 268,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_12.webp"
+  },
+  {
+    "id": 269,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_13.webp"
+  },
+  {
+    "id": 270,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_14.webp"
+  },
+  {
+    "id": 271,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_15.webp"
+  },
+  {
+    "id": 272,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_16.webp"
+  },
+  {
+    "id": 273,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_17.webp"
+  },
+  {
+    "id": 274,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_18.webp"
+  },
+  {
+    "id": 275,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_19.webp"
+  },
+  {
+    "id": 276,
+    "category": "dark",
+    "url": "wallpapers/static/maxlabs/dark/dark_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/dark/dark_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/dark/dark_20.webp"
+  },
+  {
+    "id": 277,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_1.webp"
+  },
+  {
+    "id": 278,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_2.webp"
+  },
+  {
+    "id": 279,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_3.webp"
+  },
+  {
+    "id": 280,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_4.webp"
+  },
+  {
+    "id": 281,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_5.webp"
+  },
+  {
+    "id": 282,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_6.webp"
+  },
+  {
+    "id": 283,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_7.webp"
+  },
+  {
+    "id": 284,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_8.webp"
+  },
+  {
+    "id": 285,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_9.webp"
+  },
+  {
+    "id": 286,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_10.webp"
+  },
+  {
+    "id": 287,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_11.webp"
+  },
+  {
+    "id": 288,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_12.webp"
+  },
+  {
+    "id": 289,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_13.webp"
+  },
+  {
+    "id": 290,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_14.webp"
+  },
+  {
+    "id": 291,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_15.webp"
+  },
+  {
+    "id": 292,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/game/game_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/game/game_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/game/game_16.webp"
+  },
+  {
+    "id": 293,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_1.webp"
+  },
+  {
+    "id": 294,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_2.webp"
+  },
+  {
+    "id": 295,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_3.webp"
+  },
+  {
+    "id": 296,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_4.webp"
+  },
+  {
+    "id": 297,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_5.webp"
+  },
+  {
+    "id": 298,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_6.webp"
+  },
+  {
+    "id": 299,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_7.webp"
+  },
+  {
+    "id": 300,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_8.webp"
+  },
+  {
+    "id": 301,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_9.webp"
+  },
+  {
+    "id": 302,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_10.webp"
+  },
+  {
+    "id": 303,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_11.webp"
+  },
+  {
+    "id": 304,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_12.webp"
+  },
+  {
+    "id": 305,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_13.webp"
+  },
+  {
+    "id": 306,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_14.webp"
+  },
+  {
+    "id": 307,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/glitter/glitter_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/glitter/glitter_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/glitter/glitter_15.webp"
+  },
+  {
+    "id": 308,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_1.webp"
+  },
+  {
+    "id": 309,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_2.webp"
+  },
+  {
+    "id": 310,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_3.webp"
+  },
+  {
+    "id": 311,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_4.webp"
+  },
+  {
+    "id": 312,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_5.webp"
+  },
+  {
+    "id": 313,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_6.webp"
+  },
+  {
+    "id": 314,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_7.webp"
+  },
+  {
+    "id": 315,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_8.webp"
+  },
+  {
+    "id": 316,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_9.webp"
+  },
+  {
+    "id": 317,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_10.webp"
+  },
+  {
+    "id": 318,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_11.webp"
+  },
+  {
+    "id": 319,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_12.webp"
+  },
+  {
+    "id": 320,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_13.webp"
+  },
+  {
+    "id": 321,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_14.webp"
+  },
+  {
+    "id": 322,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_15.webp"
+  },
+  {
+    "id": 323,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_16.webp"
+  },
+  {
+    "id": 324,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_17.webp"
+  },
+  {
+    "id": 325,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_18.webp"
+  },
+  {
+    "id": 326,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_19.webp"
+  },
+  {
+    "id": 327,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_20.webp"
+  },
+  {
+    "id": 328,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/halloween/halloween_21.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/halloween/halloween_21.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/halloween/halloween_21.webp"
+  },
+  {
+    "id": 329,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_1.webp"
+  },
+  {
+    "id": 330,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_2.webp"
+  },
+  {
+    "id": 331,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_3.webp"
+  },
+  {
+    "id": 332,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_4.webp"
+  },
+  {
+    "id": 333,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_5.webp"
+  },
+  {
+    "id": 334,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_6.webp"
+  },
+  {
+    "id": 335,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_7.webp"
+  },
+  {
+    "id": 336,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_8.webp"
+  },
+  {
+    "id": 337,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_9.webp"
+  },
+  {
+    "id": 338,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_10.webp"
+  },
+  {
+    "id": 339,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_11.webp"
+  },
+  {
+    "id": 340,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_12.webp"
+  },
+  {
+    "id": 341,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_13.webp"
+  },
+  {
+    "id": 342,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_14.webp"
+  },
+  {
+    "id": 343,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_15.webp"
+  },
+  {
+    "id": 344,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_16.webp"
+  },
+  {
+    "id": 345,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_17.webp"
+  },
+  {
+    "id": 346,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_18.webp"
+  },
+  {
+    "id": 347,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_19.webp"
+  },
+  {
+    "id": 348,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_20.webp"
+  },
+  {
+    "id": 349,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_21.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_21.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_21.webp"
+  },
+  {
+    "id": 350,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kawaii/kawaii_22.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kawaii/kawaii_22.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kawaii/kawaii_22.webp"
+  },
+  {
+    "id": 351,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_1.webp"
+  },
+  {
+    "id": 352,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_2.webp"
+  },
+  {
+    "id": 353,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_3.webp"
+  },
+  {
+    "id": 354,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_4.webp"
+  },
+  {
+    "id": 355,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_5.webp"
+  },
+  {
+    "id": 356,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_6.webp"
+  },
+  {
+    "id": 357,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_7.webp"
+  },
+  {
+    "id": 358,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_8.webp"
+  },
+  {
+    "id": 359,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_9.webp"
+  },
+  {
+    "id": 360,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_10.webp"
+  },
+  {
+    "id": 361,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_11.webp"
+  },
+  {
+    "id": 362,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_12.webp"
+  },
+  {
+    "id": 363,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_13.webp"
+  },
+  {
+    "id": 364,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_14.webp"
+  },
+  {
+    "id": 365,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_15.webp"
+  },
+  {
+    "id": 366,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_16.webp"
+  },
+  {
+    "id": 367,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_17.webp"
+  },
+  {
+    "id": 368,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_18.webp"
+  },
+  {
+    "id": 369,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_19.webp"
+  },
+  {
+    "id": 370,
+    "category": "cute",
+    "url": "wallpapers/static/maxlabs/kuromi/kuromi_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/kuromi/kuromi_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/kuromi/kuromi_20.webp"
+  },
+  {
+    "id": 371,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_1.webp"
+  },
+  {
+    "id": 372,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_2.webp"
+  },
+  {
+    "id": 373,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_3.webp"
+  },
+  {
+    "id": 374,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_4.webp"
+  },
+  {
+    "id": 375,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_5.webp"
+  },
+  {
+    "id": 376,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_6.webp"
+  },
+  {
+    "id": 377,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_7.webp"
+  },
+  {
+    "id": 378,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_8.webp"
+  },
+  {
+    "id": 379,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_9.webp"
+  },
+  {
+    "id": 380,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_10.webp"
+  },
+  {
+    "id": 381,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_11.webp"
+  },
+  {
+    "id": 382,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_12.webp"
+  },
+  {
+    "id": 383,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_13.webp"
+  },
+  {
+    "id": 384,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_14.webp"
+  },
+  {
+    "id": 385,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_15.webp"
+  },
+  {
+    "id": 386,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_16.webp"
+  },
+  {
+    "id": 387,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_17.webp"
+  },
+  {
+    "id": 388,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_18.webp"
+  },
+  {
+    "id": 389,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_19.webp"
+  },
+  {
+    "id": 390,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/mid_autumn/mid_autumn_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/mid_autumn/mid_autumn_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/mid_autumn/mid_autumn_20.webp"
+  },
+  {
+    "id": 391,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_1.webp"
+  },
+  {
+    "id": 392,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_2.webp"
+  },
+  {
+    "id": 393,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_3.webp"
+  },
+  {
+    "id": 394,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_4.webp"
+  },
+  {
+    "id": 395,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_5.webp"
+  },
+  {
+    "id": 396,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_6.webp"
+  },
+  {
+    "id": 397,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_7.webp"
+  },
+  {
+    "id": 398,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_8.webp"
+  },
+  {
+    "id": 399,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_9.webp"
+  },
+  {
+    "id": 400,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_10.webp"
+  },
+  {
+    "id": 401,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_11.webp"
+  },
+  {
+    "id": 402,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_12.webp"
+  },
+  {
+    "id": 403,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_13.webp"
+  },
+  {
+    "id": 404,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_14.webp"
+  },
+  {
+    "id": 405,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_15.webp"
+  },
+  {
+    "id": 406,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_16.webp"
+  },
+  {
+    "id": 407,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_17.webp"
+  },
+  {
+    "id": 408,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_18.webp"
+  },
+  {
+    "id": 409,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_19.webp"
+  },
+  {
+    "id": 410,
+    "category": "nature",
+    "url": "wallpapers/static/maxlabs/nature/nature_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/nature/nature_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/nature/nature_20.webp"
+  },
+  {
+    "id": 411,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_1.webp"
+  },
+  {
+    "id": 412,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_2.webp"
+  },
+  {
+    "id": 413,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_3.webp"
+  },
+  {
+    "id": 414,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_4.webp"
+  },
+  {
+    "id": 415,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_5.webp"
+  },
+  {
+    "id": 416,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_6.webp"
+  },
+  {
+    "id": 417,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_7.webp"
+  },
+  {
+    "id": 418,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_8.webp"
+  },
+  {
+    "id": 419,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_9.webp"
+  },
+  {
+    "id": 420,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_10.webp"
+  },
+  {
+    "id": 421,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_11.webp"
+  },
+  {
+    "id": 422,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_12.webp"
+  },
+  {
+    "id": 423,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_13.webp"
+  },
+  {
+    "id": 424,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_14.webp"
+  },
+  {
+    "id": 425,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_15.webp"
+  },
+  {
+    "id": 426,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_16.webp"
+  },
+  {
+    "id": 427,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_17.webp"
+  },
+  {
+    "id": 428,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_18.webp"
+  },
+  {
+    "id": 429,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_19.webp"
+  },
+  {
+    "id": 430,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/neon/neon_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/neon/neon_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/neon/neon_20.webp"
+  },
+  {
+    "id": 431,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_1.webp"
+  },
+  {
+    "id": 432,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_2.webp"
+  },
+  {
+    "id": 433,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_3.webp"
+  },
+  {
+    "id": 434,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_4.webp"
+  },
+  {
+    "id": 435,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_5.webp"
+  },
+  {
+    "id": 436,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_6.webp"
+  },
+  {
+    "id": 437,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_7.webp"
+  },
+  {
+    "id": 438,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_8.webp"
+  },
+  {
+    "id": 439,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_9.webp"
+  },
+  {
+    "id": 440,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_10.webp"
+  },
+  {
+    "id": 441,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_11.webp"
+  },
+  {
+    "id": 442,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_12.webp"
+  },
+  {
+    "id": 443,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_13.webp"
+  },
+  {
+    "id": 444,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_14.webp"
+  },
+  {
+    "id": 445,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_15.webp"
+  },
+  {
+    "id": 446,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_16.webp"
+  },
+  {
+    "id": 447,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_17.webp"
+  },
+  {
+    "id": 448,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_18.webp"
+  },
+  {
+    "id": 449,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_19.webp"
+  },
+  {
+    "id": 450,
+    "category": "neon",
+    "url": "wallpapers/static/maxlabs/sport/sport_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/sport/sport_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/sport/sport_20.webp"
+  },
+  {
+    "id": 451,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_1.webp"
+  },
+  {
+    "id": 452,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_2.webp"
+  },
+  {
+    "id": 453,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_3.webp"
+  },
+  {
+    "id": 454,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_4.webp"
+  },
+  {
+    "id": 455,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_5.webp"
+  },
+  {
+    "id": 456,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_6.webp"
+  },
+  {
+    "id": 457,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_7.webp"
+  },
+  {
+    "id": 458,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_8.webp"
+  },
+  {
+    "id": 459,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_9.webp"
+  },
+  {
+    "id": 460,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/thanksgiving/thanksgiving_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/thanksgiving/thanksgiving_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/thanksgiving/thanksgiving_10.webp"
+  },
+  {
+    "id": 461,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_1.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_1.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_1.webp"
+  },
+  {
+    "id": 462,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_2.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_2.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_2.webp"
+  },
+  {
+    "id": 463,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_3.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_3.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_3.webp"
+  },
+  {
+    "id": 464,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_4.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_4.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_4.webp"
+  },
+  {
+    "id": 465,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_5.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_5.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_5.webp"
+  },
+  {
+    "id": 466,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_6.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_6.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_6.webp"
+  },
+  {
+    "id": 467,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_7.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_7.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_7.webp"
+  },
+  {
+    "id": 468,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_8.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_8.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_8.webp"
+  },
+  {
+    "id": 469,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_9.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_9.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_9.webp"
+  },
+  {
+    "id": 470,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_10.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_10.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_10.webp"
+  },
+  {
+    "id": 471,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_11.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_11.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_11.webp"
+  },
+  {
+    "id": 472,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_12.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_12.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_12.webp"
+  },
+  {
+    "id": 473,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_13.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_13.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_13.webp"
+  },
+  {
+    "id": 474,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_14.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_14.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_14.webp"
+  },
+  {
+    "id": 475,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_15.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_15.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_15.webp"
+  },
+  {
+    "id": 476,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_16.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_16.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_16.webp"
+  },
+  {
+    "id": 477,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_17.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_17.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_17.webp"
+  },
+  {
+    "id": 478,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_18.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_18.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_18.webp"
+  },
+  {
+    "id": 479,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_19.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_19.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_19.webp"
+  },
+  {
+    "id": 480,
+    "category": "festival",
+    "url": "wallpapers/static/maxlabs/valentine/valentine_20.webp",
+    "gridThumbnail": "wallpapers/grid-thumbnails/maxlabs/valentine/valentine_20.webp",
+    "detailPreview": "wallpapers/detail-previews/maxlabs/valentine/valentine_20.webp"
+  }
+]
