@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "version": 2026121301,
+  "files": [
+    {
+      "name": "data_theme.json",
+      "size": 61215,
+      "sha256": "7242e980f16a7fa9469f8b0c8b61aac7d4318119432364b0889056ace8362ef8"
+    },
+    {
+      "name": "data_theme_lammatech.json",
+      "size": 1095265,
+      "sha256": "45b67ea571888e973fabae5b44e46664cbd64a493a14b3a35a78b2a6b2ea7cf0"
+    },
+    {
+      "name": "data_theme_maxlabs.json",
+      "size": 350175,
+      "sha256": "5131281a4fc83a4d5847024b47a1db703ae4f431202c653fd120761443fb45d7"
+    },
+    {
+      "name": "data_theme_widget.json",
+      "size": 87741,
+      "sha256": "6a1ef8c164033a05756919e810cd2255b144e7572f5d76d146bb7d03197bdff5"
+    },
+    {
+      "name": "data_theme_widget_maxlabs.json",
+      "size": 957564,
+      "sha256": "a1acf1c7d20c70dc3784dbc2ffa4720c1bdd4869573e60873b82c7c1f0a8c703"
+    },
+    {
+      "name": "data_theme_widgets_available_lammatech.json",
+      "size": 375071,
+      "sha256": "495914bbaf9539a7739fbce5da336cd337cdaffaea435bf1c6deabd7c4062379"
+    }
+  ]
+}
