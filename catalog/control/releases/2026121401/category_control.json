@@ -1,0 +1,106 @@
+[
+  {
+    "type": "cartoon",
+    "en": "Cartoon",
+    "de": "Zeichentrick",
+    "es": "Caricatura",
+    "fr": "Dessin animé",
+    "in": "Kartun",
+    "it": "Cartone animato",
+    "nl": "Tekenfilm",
+    "pt": "Desenho animado",
+    "ro": "Desen animat",
+    "ru": "Мультфильм",
+    "vi": "Hoạt hình"
+  },
+  {
+    "type": "festival",
+    "en": "Festival",
+    "de": "Festival",
+    "es": "Festival",
+    "fr": "Festival",
+    "in": "Festival",
+    "it": "Festival",
+    "nl": "Festival",
+    "pt": "Festival",
+    "ro": "Festival",
+    "ru": "Фестиваль",
+    "vi": "Lễ hội"
+  },
+  {
+    "type": "kpop",
+    "en": "K-Pop",
+    "de": "K-Pop",
+    "es": "K-Pop",
+    "fr": "K-Pop",
+    "in": "K-Pop",
+    "it": "K-Pop",
+    "nl": "K-Pop",
+    "pt": "K-Pop",
+    "ro": "K-Pop",
+    "ru": "K-Pop",
+    "vi": "K-Pop"
+  },
+  {
+    "type": "cute",
+    "en": "Cute",
+    "de": "Niedlich",
+    "es": "Lindo",
+    "fr": "Mignon",
+    "in": "Lucu",
+    "it": "Carino",
+    "nl": "Schattig",
+    "pt": "Fofo",
+    "ro": "Drăguț",
+    "ru": "Милый",
+    "vi": "Dễ thương"
+  },
+  {
+    "type": "pastel",
+    "en": "Pastel",
+    "de": "Pastell",
+    "es": "Pastel",
+    "fr": "Pastel",
+    "in": "Pastel",
+    "it": "Pastello",
+    "nl": "Pastel",
+    "pt": "Pastel",
+    "ro": "Pastel",
+    "ru": "Пастель",
+    "vi": "Màu pastel"
+  },
+  {
+    "type": "aesthetic",
+    "en": "Aesthetic",
+    "de": "Ästhetisch",
+    "es": "Estético",
+    "fr": "Esthétique",
+    "in": "Estetika",
+    "it": "Estetico",
+    "nl": "Esthetisch",
+    "pt": "Estético",
+    "ro": "Estetic",
+    "ru": "Эстетика",
+    "vi": "Thẩm mỹ"
+  },
+  {
+    "type": "dark",
+    "en": "Dark",
+    "vi": "Tối giản"
+  },
+  {
+    "type": "nature",
+    "en": "Nature",
+    "vi": "Thiên nhiên"
+  },
+  {
+    "type": "neon",
+    "en": "Neon",
+    "vi": "Neon"
+  },
+  {
+    "type": "sport",
+    "en": "Sport",
+    "vi": "Thể thao"
+  }
+]

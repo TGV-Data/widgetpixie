@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "version": 2026121401,
+  "minAppVersionCode": 1,
+  "files": [
+    {
+      "name": "category_control.json",
+      "size": 1947,
+      "sha256": "10707e4b2c32242a62bfc7c7b3844f678f9963a1ff9bbee32aa40d5cc64607ef"
+    },
+    {
+      "name": "control_center_theme.json",
+      "size": 500916,
+      "sha256": "1a7a97a176196d4e7e31ce4a742c58057d3d9cbf245c2d2c58d5632a07ab55b3"
+    },
+    {
+      "name": "control_center_maxlabs.json",
+      "size": 430683,
+      "sha256": "060680f47a36120dec0c083a67e2aa8efd72abb2d7946f9764fe475d621f4e26"
+    },
+    {
+      "name": "control_center_tomodev.json",
+      "size": 880928,
+      "sha256": "f1ffe97c9c738d28e688dc69fed0e7d638df83d7c93a6a46b112c5dff32c1d0d"
+    },
+    {
+      "name": "control_center_maxlabs_categories.json",
+      "size": 733,
+      "sha256": "2e9dac2e597f79830e7cae6b464c054f27fd16bd11c51eef8914bbe9d4346057"
+    },
+    {
+      "name": "control_center_tomodev_categories.json",
+      "size": 733,
+      "sha256": "2e9dac2e597f79830e7cae6b464c054f27fd16bd11c51eef8914bbe9d4346057"
+    }
+  ]
+}
