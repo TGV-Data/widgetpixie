@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "version": 2026121301,
+  "version": 2026121302,
   "files": [
     {
       "name": "data_theme.json",
-      "size": 61215,
-      "sha256": "7242e980f16a7fa9469f8b0c8b61aac7d4318119432364b0889056ace8362ef8"
+      "size": 83173,
+      "sha256": "c638706830dfeb2427971881cfbfb5b62762ea323e07898a29b51be4f2167463"
     },
     {
       "name": "data_theme_lammatech.json",
-      "size": 1095265,
-      "sha256": "45b67ea571888e973fabae5b44e46664cbd64a493a14b3a35a78b2a6b2ea7cf0"
+      "size": 1285426,
+      "sha256": "df2219a442468f761109468098bf66e2e288c52625d0ab5f0a2d70600d0f317d"
     },
     {
       "name": "data_theme_maxlabs.json",
-      "size": 350175,
-      "sha256": "5131281a4fc83a4d5847024b47a1db703ae4f431202c653fd120761443fb45d7"
+      "size": 456898,
+      "sha256": "566fb8b1449beef5644f2889030584a42ffe47f7b021f5a9205987189928ac7a"
     },
     {
       "name": "data_theme_widget.json",
       "size": 87741,
-      "sha256": "6a1ef8c164033a05756919e810cd2255b144e7572f5d76d146bb7d03197bdff5"
+      "sha256": "957e239ac89b03406533771e7776ceaca741c810ba7c373f68af40a1e2db6b2b"
     },
     {
       "name": "data_theme_widget_maxlabs.json",
@@ -29,8 +29,8 @@
     },
     {
       "name": "data_theme_widgets_available_lammatech.json",
-      "size": 375071,
-      "sha256": "495914bbaf9539a7739fbce5da336cd337cdaffaea435bf1c6deabd7c4062379"
+      "size": 374023,
+      "sha256": "164964b6a564a185e3a0fdd57fbd247feb6108db4aa0e7bee44a67059f45d88a"
     }
   ]
 }
