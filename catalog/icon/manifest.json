@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "version": 2026121401,
+  "minAppVersionCode": 1,
+  "files": [
+    {
+      "name": "category_icon.json",
+      "size": 2458,
+      "sha256": "56cca43e58147a2eb688f30b94ae1069851477d5df7318907d3eed3ea98423e9"
+    },
+    {
+      "name": "data_icon.json",
+      "size": 24640,
+      "sha256": "a2b3c4b4debc66d3b18022015dd0272b5dfa279176e67da000150555d5fa8075"
+    },
+    {
+      "name": "data_icon_maxlabs.json",
+      "size": 35618,
+      "sha256": "93c092f55954941d1abb7626a419b35ff4f0c2b49d7cef39b491fe2fa226d5a2"
+    },
+    {
+      "name": "data_icon_lammatech.json",
+      "size": 481056,
+      "sha256": "77ae865fc411b9f9e710e135509656b49cc7be1346045fb78a474ff73d47c63f"
+    },
+    {
+      "name": "data_icon_style_lammatech.json",
+      "size": 52079,
+      "sha256": "607c62a97564bac2825f993cae01603c9088d536a58447de36c2ad4b420fee32"
+    },
+    {
+      "name": "data_custom_icon_lammatech.json",
+      "size": 59048,
+      "sha256": "7f21de10aca6a0bc6f57657e209f7d6b18463a1a9d54639763ea81521bda35a1"
+    }
+  ]
+}

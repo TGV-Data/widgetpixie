@@ -1,0 +1,1797 @@
+{
+  "styles": [
+    {
+      "id": "style_1",
+      "name": "Style 1",
+      "folder": "style_1",
+      "path": "style_1.json",
+      "premium": false,
+      "sort": "1",
+      "icons": [
+        {
+          "icon_id": "youtube",
+          "name": "YouTube",
+          "folder": "style_1",
+          "thumbnail": "style_1/YouTube.png",
+          "package_name": "com.google.android.youtube",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/YouTube.webp"
+        },
+        {
+          "icon_id": "facebook",
+          "name": "Facebook",
+          "folder": "style_1",
+          "thumbnail": "style_1/Facebook.png",
+          "package_name": "com.facebook.katana",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Facebook.webp"
+        },
+        {
+          "icon_id": "x",
+          "name": "X",
+          "folder": "style_1",
+          "thumbnail": "style_1/X.png",
+          "package_name": "com.x.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/X.webp"
+        },
+        {
+          "icon_id": "behance",
+          "name": "Behance",
+          "folder": "style_1",
+          "thumbnail": "style_1/Behance.png",
+          "package_name": "com.behance.behance",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Behance.webp"
+        },
+        {
+          "icon_id": "dribbble",
+          "name": "Dribbble",
+          "folder": "style_1",
+          "thumbnail": "style_1/Dribbble.png",
+          "package_name": "com.dribbble.client",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Dribbble.webp"
+        },
+        {
+          "icon_id": "dropbox",
+          "name": "Dropbox",
+          "folder": "style_1",
+          "thumbnail": "style_1/Dropbox.png",
+          "package_name": "com.dropbox.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Dropbox.webp"
+        },
+        {
+          "icon_id": "google_play",
+          "name": "Google Play",
+          "folder": "style_1",
+          "thumbnail": "style_1/Google Play.png",
+          "package_name": "com.android.vending",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Google%20Play.webp"
+        },
+        {
+          "icon_id": "instagram",
+          "name": "Instagram",
+          "folder": "style_1",
+          "thumbnail": "style_1/Instagram.png",
+          "package_name": "com.instagram.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Instagram.webp"
+        },
+        {
+          "icon_id": "linkedin",
+          "name": "LinkedIn",
+          "folder": "style_1",
+          "thumbnail": "style_1/LinkedIn.png",
+          "package_name": "com.linkedin.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/LinkedIn.webp"
+        },
+        {
+          "icon_id": "paypal",
+          "name": "PayPal",
+          "folder": "style_1",
+          "thumbnail": "style_1/PayPal.png",
+          "package_name": "com.paypal.android.p2pmobile",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/PayPal.webp"
+        },
+        {
+          "icon_id": "pinterest",
+          "name": "Pinterest",
+          "folder": "style_1",
+          "thumbnail": "style_1/Pinterest.png",
+          "package_name": "com.pinterest",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Pinterest.webp"
+        },
+        {
+          "icon_id": "setting",
+          "name": "Setting",
+          "folder": "style_1",
+          "thumbnail": "style_1/Setting.png",
+          "package_name": "com.android.settings",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Setting.webp"
+        },
+        {
+          "icon_id": "skype",
+          "name": "Skype",
+          "folder": "style_1",
+          "thumbnail": "style_1/Skype.png",
+          "package_name": "com.skype.raider",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Skype.webp"
+        },
+        {
+          "icon_id": "snapchat",
+          "name": "Snapchat",
+          "folder": "style_1",
+          "thumbnail": "style_1/Snapchat.png",
+          "package_name": "com.snapchat.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Snapchat.webp"
+        },
+        {
+          "icon_id": "soundcloud",
+          "name": "SoundCloud",
+          "folder": "style_1",
+          "thumbnail": "style_1/SoundCloud.png",
+          "package_name": "com.soundcloud.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/SoundCloud.webp"
+        },
+        {
+          "icon_id": "spotify",
+          "name": "Spotify",
+          "folder": "style_1",
+          "thumbnail": "style_1/Spotify.png",
+          "package_name": "com.spotify.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Spotify.webp"
+        },
+        {
+          "icon_id": "tumblr",
+          "name": "Tumblr",
+          "folder": "style_1",
+          "thumbnail": "style_1/Tumblr.png",
+          "package_name": "com.tumblr",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Tumblr.webp"
+        },
+        {
+          "icon_id": "vimeo",
+          "name": "Vimeo",
+          "folder": "style_1",
+          "thumbnail": "style_1/Vimeo.png",
+          "package_name": "com.vimeo.android.videoapp",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/Vimeo.webp"
+        },
+        {
+          "icon_id": "whatsapp",
+          "name": "WhatsApp",
+          "folder": "style_1",
+          "thumbnail": "style_1/WhatsApp.png",
+          "package_name": "com.whatsapp",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_1/WhatsApp.webp"
+        }
+      ]
+    },
+    {
+      "id": "style_2",
+      "name": "Style 2",
+      "folder": "style_2",
+      "path": "style_2.json",
+      "premium": false,
+      "sort": "2",
+      "icons": [
+        {
+          "icon_id": "youtube",
+          "name": "YouTube",
+          "folder": "style_2",
+          "thumbnail": "style_2/YouTube.png",
+          "package_name": "com.google.android.youtube",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/YouTube.webp"
+        },
+        {
+          "icon_id": "facebook",
+          "name": "Facebook",
+          "folder": "style_2",
+          "thumbnail": "style_2/Facebook.png",
+          "package_name": "com.facebook.katana",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Facebook.webp"
+        },
+        {
+          "icon_id": "x",
+          "name": "X",
+          "folder": "style_2",
+          "thumbnail": "style_2/X.png",
+          "package_name": "com.x.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/X.webp"
+        },
+        {
+          "icon_id": "alarm",
+          "name": "Alarm",
+          "folder": "style_2",
+          "thumbnail": "style_2/Alarm.png",
+          "package_name": "com.android.deskclock",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Alarm.webp"
+        },
+        {
+          "icon_id": "calendar",
+          "name": "Calendar",
+          "folder": "style_2",
+          "thumbnail": "style_2/Calendar.png",
+          "package_name": "com.google.android.calendar",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Calendar.webp"
+        },
+        {
+          "icon_id": "chrome",
+          "name": "Chrome",
+          "folder": "style_2",
+          "thumbnail": "style_2/Chrome.png",
+          "package_name": "com.android.chrome",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Chrome.webp"
+        },
+        {
+          "icon_id": "drive",
+          "name": "Drive",
+          "folder": "style_2",
+          "thumbnail": "style_2/Drive.png",
+          "package_name": "com.google.android.apps.docs",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Drive.webp"
+        },
+        {
+          "icon_id": "google",
+          "name": "Google",
+          "folder": "style_2",
+          "thumbnail": "style_2/Google.png",
+          "package_name": "com.google.android.googlequicksearchbox",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Google.webp"
+        },
+        {
+          "icon_id": "instagram",
+          "name": "Instagram",
+          "folder": "style_2",
+          "thumbnail": "style_2/Instagram.png",
+          "package_name": "com.instagram.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Instagram.webp"
+        },
+        {
+          "icon_id": "line",
+          "name": "LINE",
+          "folder": "style_2",
+          "thumbnail": "style_2/LINE.png",
+          "package_name": "jp.naver.line.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/LINE.webp"
+        },
+        {
+          "icon_id": "linkedin",
+          "name": "LinkedIn",
+          "folder": "style_2",
+          "thumbnail": "style_2/LinkedIn.png",
+          "package_name": "com.linkedin.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/LinkedIn.webp"
+        },
+        {
+          "icon_id": "maps",
+          "name": "Maps",
+          "folder": "style_2",
+          "thumbnail": "style_2/Maps.png",
+          "package_name": "com.google.android.apps.maps",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Maps.webp"
+        },
+        {
+          "icon_id": "messenger",
+          "name": "Messenger",
+          "folder": "style_2",
+          "thumbnail": "style_2/Messenger.png",
+          "package_name": "com.facebook.orca",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Messenger.webp"
+        },
+        {
+          "icon_id": "note",
+          "name": "Note",
+          "folder": "style_2",
+          "thumbnail": "style_2/Note.png",
+          "package_name": "com.google.android.keep",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Note.webp"
+        },
+        {
+          "icon_id": "pinterest",
+          "name": "Pinterest",
+          "folder": "style_2",
+          "thumbnail": "style_2/Pinterest.png",
+          "package_name": "com.pinterest",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Pinterest.webp"
+        },
+        {
+          "icon_id": "play_store",
+          "name": "Play Store",
+          "folder": "style_2",
+          "thumbnail": "style_2/Play Store.png",
+          "package_name": "com.android.vending",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Play%20Store.webp"
+        },
+        {
+          "icon_id": "reddit",
+          "name": "Reddit",
+          "folder": "style_2",
+          "thumbnail": "style_2/Reddit.png",
+          "package_name": "com.reddit.frontpage",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Reddit.webp"
+        },
+        {
+          "icon_id": "settings",
+          "name": "Settings",
+          "folder": "style_2",
+          "thumbnail": "style_2/Settings.png",
+          "package_name": "com.android.settings",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Settings.webp"
+        },
+        {
+          "icon_id": "snapchat",
+          "name": "Snapchat",
+          "folder": "style_2",
+          "thumbnail": "style_2/Snapchat.png",
+          "package_name": "com.snapchat.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Snapchat.webp"
+        },
+        {
+          "icon_id": "telegram",
+          "name": "Telegram",
+          "folder": "style_2",
+          "thumbnail": "style_2/Telegram.png",
+          "package_name": "org.telegram.messenger",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Telegram.webp"
+        },
+        {
+          "icon_id": "tiktok",
+          "name": "TikTok",
+          "folder": "style_2",
+          "thumbnail": "style_2/TikTok.png",
+          "package_name": "com.ss.android.ugc.trill",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/TikTok.webp"
+        },
+        {
+          "icon_id": "weather",
+          "name": "Weather",
+          "folder": "style_2",
+          "thumbnail": "style_2/Weather.png",
+          "package_name": "com.google.android.apps.weather",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_2/Weather.webp"
+        }
+      ]
+    },
+    {
+      "id": "style_3",
+      "name": "Style 3",
+      "folder": "style_3",
+      "path": "style_3.json",
+      "premium": true,
+      "sort": "3",
+      "icons": [
+        {
+          "icon_id": "youtube",
+          "name": "YouTube",
+          "folder": "style_3",
+          "thumbnail": "style_3/YouTube.png",
+          "package_name": "com.google.android.youtube",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/YouTube.webp"
+        },
+        {
+          "icon_id": "facebook",
+          "name": "Facebook",
+          "folder": "style_3",
+          "thumbnail": "style_3/Facebook.png",
+          "package_name": "com.facebook.katana",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Facebook.webp"
+        },
+        {
+          "icon_id": "x",
+          "name": "X",
+          "folder": "style_3",
+          "thumbnail": "style_3/X.png",
+          "package_name": "com.x.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/X.webp"
+        },
+        {
+          "icon_id": "amazon",
+          "name": "Amazon",
+          "folder": "style_3",
+          "thumbnail": "style_3/Amazon.png",
+          "package_name": "com.amazon.mShop.android.shopping",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Amazon.webp"
+        },
+        {
+          "icon_id": "drive",
+          "name": "Drive",
+          "folder": "style_3",
+          "thumbnail": "style_3/Drive.png",
+          "package_name": "com.google.android.apps.docs",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Drive.webp"
+        },
+        {
+          "icon_id": "dribbble",
+          "name": "Dribbble",
+          "folder": "style_3",
+          "thumbnail": "style_3/Dribbble.png",
+          "package_name": "com.dribbble.client",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Dribbble.webp"
+        },
+        {
+          "icon_id": "google",
+          "name": "Google",
+          "folder": "style_3",
+          "thumbnail": "style_3/Google.png",
+          "package_name": "com.google.android.googlequicksearchbox",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Google.webp"
+        },
+        {
+          "icon_id": "instagram",
+          "name": "Instagram",
+          "folder": "style_3",
+          "thumbnail": "style_3/Instagram.png",
+          "package_name": "com.instagram.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Instagram.webp"
+        },
+        {
+          "icon_id": "linkedin",
+          "name": "LinkedIn",
+          "folder": "style_3",
+          "thumbnail": "style_3/LinkedIn.png",
+          "package_name": "com.linkedin.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/LinkedIn.webp"
+        },
+        {
+          "icon_id": "maps",
+          "name": "Maps",
+          "folder": "style_3",
+          "thumbnail": "style_3/Maps.png",
+          "package_name": "com.google.android.apps.maps",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Maps.webp"
+        },
+        {
+          "icon_id": "paypal",
+          "name": "PayPal",
+          "folder": "style_3",
+          "thumbnail": "style_3/PayPal.png",
+          "package_name": "com.paypal.android.p2pmobile",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/PayPal.webp"
+        },
+        {
+          "icon_id": "pinterest",
+          "name": "Pinterest",
+          "folder": "style_3",
+          "thumbnail": "style_3/Pinterest.png",
+          "package_name": "com.pinterest",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Pinterest.webp"
+        },
+        {
+          "icon_id": "settings",
+          "name": "Settings",
+          "folder": "style_3",
+          "thumbnail": "style_3/Settings.png",
+          "package_name": "com.android.settings",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Settings.webp"
+        },
+        {
+          "icon_id": "skype",
+          "name": "Skype",
+          "folder": "style_3",
+          "thumbnail": "style_3/Skype.png",
+          "package_name": "com.skype.raider",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Skype.webp"
+        },
+        {
+          "icon_id": "snapchat",
+          "name": "Snapchat",
+          "folder": "style_3",
+          "thumbnail": "style_3/Snapchat.png",
+          "package_name": "com.snapchat.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Snapchat.webp"
+        },
+        {
+          "icon_id": "soundcloud",
+          "name": "SoundCloud",
+          "folder": "style_3",
+          "thumbnail": "style_3/SoundCloud.png",
+          "package_name": "com.soundcloud.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/SoundCloud.webp"
+        },
+        {
+          "icon_id": "spotify",
+          "name": "Spotify",
+          "folder": "style_3",
+          "thumbnail": "style_3/Spotify.png",
+          "package_name": "com.spotify.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/Spotify.webp"
+        },
+        {
+          "icon_id": "whatsapp",
+          "name": "WhatsApp",
+          "folder": "style_3",
+          "thumbnail": "style_3/WhatsApp.png",
+          "package_name": "com.whatsapp",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_3/WhatsApp.webp"
+        }
+      ]
+    },
+    {
+      "id": "style_4",
+      "name": "Style 4",
+      "folder": "style_4",
+      "path": "style_4.json",
+      "premium": true,
+      "sort": "4",
+      "icons": [
+        {
+          "icon_id": "youtube",
+          "name": "YouTube",
+          "folder": "style_4",
+          "thumbnail": "style_4/YouTube.png",
+          "package_name": "com.google.android.youtube",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/YouTube.webp"
+        },
+        {
+          "icon_id": "x",
+          "name": "X",
+          "folder": "style_4",
+          "thumbnail": "style_4/X.png",
+          "package_name": "com.x.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/X.webp"
+        },
+        {
+          "icon_id": "facebook",
+          "name": "Facebook",
+          "folder": "style_4",
+          "thumbnail": "style_4/Facebook.png",
+          "package_name": "com.facebook.katana",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Facebook.webp"
+        },
+        {
+          "icon_id": "behance",
+          "name": "Behance",
+          "folder": "style_4",
+          "thumbnail": "style_4/Behance.png",
+          "package_name": "com.behance.behance",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Behance.webp"
+        },
+        {
+          "icon_id": "dribbble",
+          "name": "Dribbble",
+          "folder": "style_4",
+          "thumbnail": "style_4/Dribbble.png",
+          "package_name": "com.dribbble.client",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Dribbble.webp"
+        },
+        {
+          "icon_id": "google",
+          "name": "Google",
+          "folder": "style_4",
+          "thumbnail": "style_4/Google.png",
+          "package_name": "com.google.android.googlequicksearchbox",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Google.webp"
+        },
+        {
+          "icon_id": "instagram",
+          "name": "Instagram",
+          "folder": "style_4",
+          "thumbnail": "style_4/Instagram.png",
+          "package_name": "com.instagram.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Instagram.webp"
+        },
+        {
+          "icon_id": "linkedin",
+          "name": "LinkedIn",
+          "folder": "style_4",
+          "thumbnail": "style_4/LinkedIn.png",
+          "package_name": "com.linkedin.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/LinkedIn.webp"
+        },
+        {
+          "icon_id": "paypal",
+          "name": "PayPal",
+          "folder": "style_4",
+          "thumbnail": "style_4/PayPal.png",
+          "package_name": "com.paypal.android.p2pmobile",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/PayPal.webp"
+        },
+        {
+          "icon_id": "pinterest",
+          "name": "Pinterest",
+          "folder": "style_4",
+          "thumbnail": "style_4/Pinterest.png",
+          "package_name": "com.pinterest",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Pinterest.webp"
+        },
+        {
+          "icon_id": "setting",
+          "name": "Setting",
+          "folder": "style_4",
+          "thumbnail": "style_4/Setting.png",
+          "package_name": "com.android.settings",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Setting.webp"
+        },
+        {
+          "icon_id": "skype",
+          "name": "Skype",
+          "folder": "style_4",
+          "thumbnail": "style_4/Skype.png",
+          "package_name": "com.skype.raider",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Skype.webp"
+        },
+        {
+          "icon_id": "snapchat",
+          "name": "Snapchat",
+          "folder": "style_4",
+          "thumbnail": "style_4/Snapchat.png",
+          "package_name": "com.snapchat.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Snapchat.webp"
+        },
+        {
+          "icon_id": "soundcloud",
+          "name": "SoundCloud",
+          "folder": "style_4",
+          "thumbnail": "style_4/SoundCloud.png",
+          "package_name": "com.soundcloud.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/SoundCloud.webp"
+        },
+        {
+          "icon_id": "spotify",
+          "name": "Spotify",
+          "folder": "style_4",
+          "thumbnail": "style_4/Spotify.png",
+          "package_name": "com.spotify.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Spotify.webp"
+        },
+        {
+          "icon_id": "tumblr",
+          "name": "Tumblr",
+          "folder": "style_4",
+          "thumbnail": "style_4/Tumblr.png",
+          "package_name": "com.tumblr",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/Tumblr.webp"
+        },
+        {
+          "icon_id": "whatsapp",
+          "name": "WhatsApp",
+          "folder": "style_4",
+          "thumbnail": "style_4/WhatsApp.png",
+          "package_name": "com.whatsapp",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_4/WhatsApp.webp"
+        }
+      ]
+    },
+    {
+      "id": "style_5",
+      "name": "Style 5",
+      "folder": "style_5",
+      "path": "style_5.json",
+      "premium": true,
+      "sort": "5",
+      "icons": [
+        {
+          "icon_id": "youtube",
+          "name": "YouTube",
+          "folder": "style_5",
+          "thumbnail": "style_5/YouTube.png",
+          "package_name": "com.google.android.youtube",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/YouTube.webp"
+        },
+        {
+          "icon_id": "facebook",
+          "name": "Facebook",
+          "folder": "style_5",
+          "thumbnail": "style_5/Facebook.png",
+          "package_name": "com.facebook.katana",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Facebook.webp"
+        },
+        {
+          "icon_id": "x",
+          "name": "X",
+          "folder": "style_5",
+          "thumbnail": "style_5/X.png",
+          "package_name": "com.x.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/X.webp"
+        },
+        {
+          "icon_id": "dribbble",
+          "name": "Dribbble",
+          "folder": "style_5",
+          "thumbnail": "style_5/Dribbble.png",
+          "package_name": "com.dribbble.client",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Dribbble.webp"
+        },
+        {
+          "icon_id": "drive",
+          "name": "Drive",
+          "folder": "style_5",
+          "thumbnail": "style_5/Drive.png",
+          "package_name": "com.google.android.apps.docs",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Drive.webp"
+        },
+        {
+          "icon_id": "gmail",
+          "name": "Gmail",
+          "folder": "style_5",
+          "thumbnail": "style_5/Gmail.png",
+          "package_name": "com.google.android.gm",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Gmail.webp"
+        },
+        {
+          "icon_id": "instagram",
+          "name": "Instagram",
+          "folder": "style_5",
+          "thumbnail": "style_5/Instagram.png",
+          "package_name": "com.instagram.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Instagram.webp"
+        },
+        {
+          "icon_id": "line",
+          "name": "Line",
+          "folder": "style_5",
+          "thumbnail": "style_5/Line.png",
+          "package_name": "jp.naver.line.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Line.webp"
+        },
+        {
+          "icon_id": "linkedin",
+          "name": "LinkedIn",
+          "folder": "style_5",
+          "thumbnail": "style_5/LinkedIn.png",
+          "package_name": "com.linkedin.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/LinkedIn.webp"
+        },
+        {
+          "icon_id": "maps",
+          "name": "Maps",
+          "folder": "style_5",
+          "thumbnail": "style_5/Maps.png",
+          "package_name": "com.google.android.apps.maps",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Maps.webp"
+        },
+        {
+          "icon_id": "messenger",
+          "name": "Messenger",
+          "folder": "style_5",
+          "thumbnail": "style_5/Messenger.png",
+          "package_name": "com.facebook.orca",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Messenger.webp"
+        },
+        {
+          "icon_id": "pinterest",
+          "name": "Pinterest",
+          "folder": "style_5",
+          "thumbnail": "style_5/Pinterest.png",
+          "package_name": "com.pinterest",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Pinterest.webp"
+        },
+        {
+          "icon_id": "skype",
+          "name": "Skype",
+          "folder": "style_5",
+          "thumbnail": "style_5/Skype.png",
+          "package_name": "com.skype.raider",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Skype.webp"
+        },
+        {
+          "icon_id": "snapchat",
+          "name": "Snapchat",
+          "folder": "style_5",
+          "thumbnail": "style_5/Snapchat.png",
+          "package_name": "com.snapchat.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Snapchat.webp"
+        },
+        {
+          "icon_id": "spotify",
+          "name": "Spotify",
+          "folder": "style_5",
+          "thumbnail": "style_5/Spotify.png",
+          "package_name": "com.spotify.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Spotify.webp"
+        },
+        {
+          "icon_id": "telegram",
+          "name": "Telegram",
+          "folder": "style_5",
+          "thumbnail": "style_5/Telegram.png",
+          "package_name": "org.telegram.messenger",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Telegram.webp"
+        },
+        {
+          "icon_id": "tiktok",
+          "name": "Tiktok",
+          "folder": "style_5",
+          "thumbnail": "style_5/Tiktok.png",
+          "package_name": "com.ss.android.ugc.trill",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Tiktok.webp"
+        },
+        {
+          "icon_id": "whatsapp",
+          "name": "WhatsApp",
+          "folder": "style_5",
+          "thumbnail": "style_5/WhatsApp.png",
+          "package_name": "com.whatsapp",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/WhatsApp.webp"
+        },
+        {
+          "icon_id": "wifi",
+          "name": "Wifi",
+          "folder": "style_5",
+          "thumbnail": "style_5/Wifi.png",
+          "package_name": "com.android.settings",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Wifi.webp"
+        },
+        {
+          "icon_id": "zoom",
+          "name": "Zoom",
+          "folder": "style_5",
+          "thumbnail": "style_5/Zoom.png",
+          "package_name": "us.zoom.videomeetings",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_5/Zoom.webp"
+        }
+      ]
+    },
+    {
+      "id": "style_6",
+      "name": "Style 6",
+      "folder": "style_6",
+      "path": "style_6.json",
+      "premium": true,
+      "sort": "6",
+      "icons": [
+        {
+          "icon_id": "youtube",
+          "name": "YouTube",
+          "folder": "style_6",
+          "thumbnail": "style_6/YouTube.png",
+          "package_name": "com.google.android.youtube",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/YouTube.webp"
+        },
+        {
+          "icon_id": "facebook",
+          "name": "Facebook",
+          "folder": "style_6",
+          "thumbnail": "style_6/Facebook.png",
+          "package_name": "com.facebook.katana",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Facebook.webp"
+        },
+        {
+          "icon_id": "x",
+          "name": "X",
+          "folder": "style_6",
+          "thumbnail": "style_6/X.png",
+          "package_name": "com.x.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/X.webp"
+        },
+        {
+          "icon_id": "amazon",
+          "name": "Amazon",
+          "folder": "style_6",
+          "thumbnail": "style_6/Amazon.png",
+          "package_name": "com.amazon.mShop.android.shopping",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Amazon.webp"
+        },
+        {
+          "icon_id": "chrome",
+          "name": "Chrome",
+          "folder": "style_6",
+          "thumbnail": "style_6/Chrome.png",
+          "package_name": "com.android.chrome",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Chrome.webp"
+        },
+        {
+          "icon_id": "drive",
+          "name": "Drive",
+          "folder": "style_6",
+          "thumbnail": "style_6/Drive.png",
+          "package_name": "com.google.android.apps.docs",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Drive.webp"
+        },
+        {
+          "icon_id": "google",
+          "name": "Google",
+          "folder": "style_6",
+          "thumbnail": "style_6/Google.png",
+          "package_name": "com.google.android.googlequicksearchbox",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Google.webp"
+        },
+        {
+          "icon_id": "instagram",
+          "name": "Instagram",
+          "folder": "style_6",
+          "thumbnail": "style_6/Instagram.png",
+          "package_name": "com.instagram.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Instagram.webp"
+        },
+        {
+          "icon_id": "line",
+          "name": "LINE",
+          "folder": "style_6",
+          "thumbnail": "style_6/LINE.png",
+          "package_name": "jp.naver.line.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/LINE.webp"
+        },
+        {
+          "icon_id": "linkedin",
+          "name": "LinkedIn",
+          "folder": "style_6",
+          "thumbnail": "style_6/LinkedIn.png",
+          "package_name": "com.linkedin.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/LinkedIn.webp"
+        },
+        {
+          "icon_id": "messenger",
+          "name": "Messenger",
+          "folder": "style_6",
+          "thumbnail": "style_6/Messenger.png",
+          "package_name": "com.facebook.orca",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Messenger.webp"
+        },
+        {
+          "icon_id": "pinterest",
+          "name": "Pinterest",
+          "folder": "style_6",
+          "thumbnail": "style_6/Pinterest.png",
+          "package_name": "com.pinterest",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Pinterest.webp"
+        },
+        {
+          "icon_id": "phone",
+          "name": "Phone",
+          "folder": "style_6",
+          "thumbnail": "style_6/Phone.png",
+          "package_name": "com.google.android.dialer",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Phone.webp"
+        },
+        {
+          "icon_id": "reddit",
+          "name": "Reddit",
+          "folder": "style_6",
+          "thumbnail": "style_6/Reddit.png",
+          "package_name": "com.reddit.frontpage",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Reddit.webp"
+        },
+        {
+          "icon_id": "skype",
+          "name": "Skype",
+          "folder": "style_6",
+          "thumbnail": "style_6/Skype.png",
+          "package_name": "com.skype.raider",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Skype.webp"
+        },
+        {
+          "icon_id": "snapchat",
+          "name": "Snapchat",
+          "folder": "style_6",
+          "thumbnail": "style_6/Snapchat.png",
+          "package_name": "com.snapchat.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Snapchat.webp"
+        },
+        {
+          "icon_id": "spotify",
+          "name": "Spotify",
+          "folder": "style_6",
+          "thumbnail": "style_6/Spotify.png",
+          "package_name": "com.spotify.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/Spotify.webp"
+        },
+        {
+          "icon_id": "whatsapp",
+          "name": "WhatsApp",
+          "folder": "style_6",
+          "thumbnail": "style_6/WhatsApp.png",
+          "package_name": "com.whatsapp",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_6/WhatsApp.webp"
+        }
+      ]
+    },
+    {
+      "id": "style_7",
+      "name": "Style 7",
+      "folder": "style_7",
+      "path": "style_7.json",
+      "premium": true,
+      "sort": "7",
+      "icons": [
+        {
+          "icon_id": "youtube",
+          "name": "YouTube",
+          "folder": "style_7",
+          "thumbnail": "style_7/YouTube.png",
+          "package_name": "com.google.android.youtube",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/YouTube.webp"
+        },
+        {
+          "icon_id": "facebook",
+          "name": "Facebook",
+          "folder": "style_7",
+          "thumbnail": "style_7/Facebook.png",
+          "package_name": "com.facebook.katana",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Facebook.webp"
+        },
+        {
+          "icon_id": "x",
+          "name": "X",
+          "folder": "style_7",
+          "thumbnail": "style_7/X.png",
+          "package_name": "com.x.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/X.webp"
+        },
+        {
+          "icon_id": "alarm",
+          "name": "Alarm",
+          "folder": "style_7",
+          "thumbnail": "style_7/Alarm.png",
+          "package_name": "com.android.deskclock",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Alarm.webp"
+        },
+        {
+          "icon_id": "amazon",
+          "name": "Amazon",
+          "folder": "style_7",
+          "thumbnail": "style_7/Amazon.png",
+          "package_name": "com.amazon.mShop.android.shopping",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Amazon.webp"
+        },
+        {
+          "icon_id": "calculator",
+          "name": "Calculator",
+          "folder": "style_7",
+          "thumbnail": "style_7/Calculator.png",
+          "package_name": "com.google.android.calculator",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Calculator.webp"
+        },
+        {
+          "icon_id": "calendar",
+          "name": "Calendar",
+          "folder": "style_7",
+          "thumbnail": "style_7/Calendar.png",
+          "package_name": "com.google.android.calendar",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Calendar.webp"
+        },
+        {
+          "icon_id": "camera",
+          "name": "Camera",
+          "folder": "style_7",
+          "thumbnail": "style_7/Camera.png",
+          "package_name": "com.android.camera",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Camera.webp"
+        },
+        {
+          "icon_id": "chrome",
+          "name": "Chrome",
+          "folder": "style_7",
+          "thumbnail": "style_7/Chrome.png",
+          "package_name": "com.android.chrome",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Chrome.webp"
+        },
+        {
+          "icon_id": "discord",
+          "name": "Discord",
+          "folder": "style_7",
+          "thumbnail": "style_7/Discord.png",
+          "package_name": "com.discord",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Discord.webp"
+        },
+        {
+          "icon_id": "frame_275",
+          "name": "Frame 275",
+          "folder": "style_7",
+          "thumbnail": "style_7/Frame 275.png",
+          "package_name": "com.example.frame275",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Frame%20275.webp"
+        },
+        {
+          "icon_id": "frame_276",
+          "name": "Frame 276",
+          "folder": "style_7",
+          "thumbnail": "style_7/Frame 276.png",
+          "package_name": "com.example.frame276",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Frame%20276.webp"
+        },
+        {
+          "icon_id": "gmail",
+          "name": "Gmail",
+          "folder": "style_7",
+          "thumbnail": "style_7/Gmail.png",
+          "package_name": "com.google.android.gm",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Gmail.webp"
+        },
+        {
+          "icon_id": "google",
+          "name": "Google",
+          "folder": "style_7",
+          "thumbnail": "style_7/Google.png",
+          "package_name": "com.google.android.googlequicksearchbox",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Google.webp"
+        },
+        {
+          "icon_id": "instagram",
+          "name": "Instagram",
+          "folder": "style_7",
+          "thumbnail": "style_7/Instagram.png",
+          "package_name": "com.instagram.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Instagram.webp"
+        },
+        {
+          "icon_id": "linkedin",
+          "name": "LinkedIn",
+          "folder": "style_7",
+          "thumbnail": "style_7/LinkedIn.png",
+          "package_name": "com.linkedin.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/LinkedIn.webp"
+        },
+        {
+          "icon_id": "maps",
+          "name": "Maps",
+          "folder": "style_7",
+          "thumbnail": "style_7/Maps.png",
+          "package_name": "com.google.android.apps.maps",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Maps.webp"
+        },
+        {
+          "icon_id": "messenger",
+          "name": "Messenger",
+          "folder": "style_7",
+          "thumbnail": "style_7/Messenger.png",
+          "package_name": "com.facebook.orca",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Messenger.webp"
+        },
+        {
+          "icon_id": "messenges",
+          "name": "Messenges",
+          "folder": "style_7",
+          "thumbnail": "style_7/Messenges.png",
+          "package_name": "com.google.android.apps.messaging",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Messenges.webp"
+        },
+        {
+          "icon_id": "music",
+          "name": "Music",
+          "folder": "style_7",
+          "thumbnail": "style_7/Music.png",
+          "package_name": "com.google.android.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Music.webp"
+        },
+        {
+          "icon_id": "netflix",
+          "name": "Netflix",
+          "folder": "style_7",
+          "thumbnail": "style_7/Netflix.png",
+          "package_name": "com.netflix.mediaclient",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Netflix.webp"
+        },
+        {
+          "icon_id": "note",
+          "name": "Note",
+          "folder": "style_7",
+          "thumbnail": "style_7/Note.png",
+          "package_name": "com.google.android.keep",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Note.webp"
+        },
+        {
+          "icon_id": "phone",
+          "name": "Phone",
+          "folder": "style_7",
+          "thumbnail": "style_7/Phone.png",
+          "package_name": "com.google.android.dialer",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Phone.webp"
+        },
+        {
+          "icon_id": "photo",
+          "name": "Photo",
+          "folder": "style_7",
+          "thumbnail": "style_7/Photo.png",
+          "package_name": "com.google.android.apps.photos",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Photo.webp"
+        },
+        {
+          "icon_id": "reddit",
+          "name": "Reddit",
+          "folder": "style_7",
+          "thumbnail": "style_7/Reddit.png",
+          "package_name": "com.reddit.frontpage",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Reddit.webp"
+        },
+        {
+          "icon_id": "setting",
+          "name": "Setting",
+          "folder": "style_7",
+          "thumbnail": "style_7/Setting.png",
+          "package_name": "com.android.settings",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Setting.webp"
+        },
+        {
+          "icon_id": "snapchat",
+          "name": "Snapchat",
+          "folder": "style_7",
+          "thumbnail": "style_7/Snapchat.png",
+          "package_name": "com.snapchat.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Snapchat.webp"
+        },
+        {
+          "icon_id": "spotify",
+          "name": "Spotify",
+          "folder": "style_7",
+          "thumbnail": "style_7/Spotify.png",
+          "package_name": "com.spotify.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Spotify.webp"
+        },
+        {
+          "icon_id": "tiktok",
+          "name": "Tiktok",
+          "folder": "style_7",
+          "thumbnail": "style_7/Tiktok.png",
+          "package_name": "com.ss.android.ugc.trill",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Tiktok.webp"
+        },
+        {
+          "icon_id": "tumblr",
+          "name": "Tumblr",
+          "folder": "style_7",
+          "thumbnail": "style_7/Tumblr.png",
+          "package_name": "com.tumblr",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Tumblr.webp"
+        },
+        {
+          "icon_id": "weather",
+          "name": "Weather",
+          "folder": "style_7",
+          "thumbnail": "style_7/Weather.png",
+          "package_name": "com.google.android.apps.weather",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/Weather.webp"
+        },
+        {
+          "icon_id": "whatsapp",
+          "name": "WhatsApp",
+          "folder": "style_7",
+          "thumbnail": "style_7/WhatsApp.png",
+          "package_name": "com.whatsapp",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_7/WhatsApp.webp"
+        }
+      ]
+    },
+    {
+      "id": "style_8",
+      "name": "Style 8",
+      "folder": "style_8",
+      "path": "style_8.json",
+      "premium": true,
+      "sort": "8",
+      "icons": [
+        {
+          "icon_id": "youtube",
+          "name": "YouTube",
+          "folder": "style_8",
+          "thumbnail": "style_8/YouTube.png",
+          "package_name": "com.google.android.youtube",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/YouTube.webp"
+        },
+        {
+          "icon_id": "facebook",
+          "name": "Facebook",
+          "folder": "style_8",
+          "thumbnail": "style_8/Facebook.png",
+          "package_name": "com.facebook.katana",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Facebook.webp"
+        },
+        {
+          "icon_id": "x",
+          "name": "X",
+          "folder": "style_8",
+          "thumbnail": "style_8/X.png",
+          "package_name": "com.x.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/X.webp"
+        },
+        {
+          "icon_id": "alarm",
+          "name": "Alarm",
+          "folder": "style_8",
+          "thumbnail": "style_8/Alarm.png",
+          "package_name": "com.android.deskclock",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Alarm.webp"
+        },
+        {
+          "icon_id": "calculator",
+          "name": "Calculator",
+          "folder": "style_8",
+          "thumbnail": "style_8/Calculator.png",
+          "package_name": "com.google.android.calculator",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Calculator.webp"
+        },
+        {
+          "icon_id": "calendar",
+          "name": "Calendar",
+          "folder": "style_8",
+          "thumbnail": "style_8/Calendar.png",
+          "package_name": "com.google.android.calendar",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Calendar.webp"
+        },
+        {
+          "icon_id": "camera",
+          "name": "Camera",
+          "folder": "style_8",
+          "thumbnail": "style_8/Camera.png",
+          "package_name": "com.android.camera",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Camera.webp"
+        },
+        {
+          "icon_id": "contact",
+          "name": "Contact",
+          "folder": "style_8",
+          "thumbnail": "style_8/Contact.png",
+          "package_name": "com.android.contacts",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Contact.webp"
+        },
+        {
+          "icon_id": "chrome",
+          "name": "Chrome",
+          "folder": "style_8",
+          "thumbnail": "style_8/Chrome.png",
+          "package_name": "com.android.chrome",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Chrome.webp"
+        },
+        {
+          "icon_id": "file",
+          "name": "File",
+          "folder": "style_8",
+          "thumbnail": "style_8/File.png",
+          "package_name": "com.google.android.apps.nbu.files",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/File.webp"
+        },
+        {
+          "icon_id": "gmail",
+          "name": "Gmail",
+          "folder": "style_8",
+          "thumbnail": "style_8/Gmail.png",
+          "package_name": "com.google.android.gm",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Gmail.webp"
+        },
+        {
+          "icon_id": "google_play",
+          "name": "Google Play",
+          "folder": "style_8",
+          "thumbnail": "style_8/Google Play.png",
+          "package_name": "com.android.vending",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Google%20Play.webp"
+        },
+        {
+          "icon_id": "instagram",
+          "name": "Instagram",
+          "folder": "style_8",
+          "thumbnail": "style_8/Instagram.png",
+          "package_name": "com.instagram.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Instagram.webp"
+        },
+        {
+          "icon_id": "maps",
+          "name": "Maps",
+          "folder": "style_8",
+          "thumbnail": "style_8/Maps.png",
+          "package_name": "com.google.android.apps.maps",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Maps.webp"
+        },
+        {
+          "icon_id": "messenger",
+          "name": "Messenger",
+          "folder": "style_8",
+          "thumbnail": "style_8/Messenger.png",
+          "package_name": "com.facebook.orca",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Messenger.webp"
+        },
+        {
+          "icon_id": "messenges",
+          "name": "Messenges",
+          "folder": "style_8",
+          "thumbnail": "style_8/Messenges.png",
+          "package_name": "com.google.android.apps.messaging",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Messenges.webp"
+        },
+        {
+          "icon_id": "music",
+          "name": "Music",
+          "folder": "style_8",
+          "thumbnail": "style_8/Music.png",
+          "package_name": "com.google.android.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Music.webp"
+        },
+        {
+          "icon_id": "note",
+          "name": "Note",
+          "folder": "style_8",
+          "thumbnail": "style_8/Note.png",
+          "package_name": "com.google.android.keep",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Note.webp"
+        },
+        {
+          "icon_id": "pinterest",
+          "name": "Pinterest",
+          "folder": "style_8",
+          "thumbnail": "style_8/Pinterest.png",
+          "package_name": "com.pinterest",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Pinterest.webp"
+        },
+        {
+          "icon_id": "phone",
+          "name": "Phone",
+          "folder": "style_8",
+          "thumbnail": "style_8/Phone.png",
+          "package_name": "com.google.android.dialer",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Phone.webp"
+        },
+        {
+          "icon_id": "photo",
+          "name": "Photo",
+          "folder": "style_8",
+          "thumbnail": "style_8/Photo.png",
+          "package_name": "com.google.android.apps.photos",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Photo.webp"
+        },
+        {
+          "icon_id": "settings",
+          "name": "Settings",
+          "folder": "style_8",
+          "thumbnail": "style_8/Settings.png",
+          "package_name": "com.android.settings",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Settings.webp"
+        },
+        {
+          "icon_id": "snapchat",
+          "name": "SnapChat",
+          "folder": "style_8",
+          "thumbnail": "style_8/SnapChat.png",
+          "package_name": "com.snapchat.android",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/SnapChat.webp"
+        },
+        {
+          "icon_id": "spotify",
+          "name": "Spotify",
+          "folder": "style_8",
+          "thumbnail": "style_8/Spotify.png",
+          "package_name": "com.spotify.music",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Spotify.webp"
+        },
+        {
+          "icon_id": "telegram",
+          "name": "Telegram",
+          "folder": "style_8",
+          "thumbnail": "style_8/Telegram.png",
+          "package_name": "org.telegram.messenger",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Telegram.webp"
+        },
+        {
+          "icon_id": "tiktok",
+          "name": "Tiktok",
+          "folder": "style_8",
+          "thumbnail": "style_8/Tiktok.png",
+          "package_name": "com.ss.android.ugc.trill",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Tiktok.webp"
+        },
+        {
+          "icon_id": "weather",
+          "name": "Weather",
+          "folder": "style_8",
+          "thumbnail": "style_8/Weather.png",
+          "package_name": "com.google.android.apps.weather",
+          "premium": true,
+          "url": "icons/lammatech_custom/style_icon/style_8/Weather.webp"
+        }
+      ]
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "bg_1",
+      "name": "Background 1",
+      "thumbnail": "bg_1.png",
+      "premium": false,
+      "url": "icons/lammatech_custom/bg_icon/bg_1.webp"
+    },
+    {
+      "id": "bg_2",
+      "name": "Background 2",
+      "thumbnail": "bg_2.png",
+      "premium": false,
+      "url": "icons/lammatech_custom/bg_icon/bg_2.webp"
+    },
+    {
+      "id": "bg_3",
+      "name": "Background 3",
+      "thumbnail": "bg_3.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_3.webp"
+    },
+    {
+      "id": "bg_4",
+      "name": "Background 4",
+      "thumbnail": "bg_4.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_4.webp"
+    },
+    {
+      "id": "bg_5",
+      "name": "Background 5",
+      "thumbnail": "bg_5.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_5.webp"
+    },
+    {
+      "id": "bg_6",
+      "name": "Background 6",
+      "thumbnail": "bg_6.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_6.webp"
+    },
+    {
+      "id": "bg_7",
+      "name": "Background 7",
+      "thumbnail": "bg_7.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_7.webp"
+    },
+    {
+      "id": "bg_8",
+      "name": "Background 8",
+      "thumbnail": "bg_8.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_8.webp"
+    },
+    {
+      "id": "bg_9",
+      "name": "Background 9",
+      "thumbnail": "bg_9.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_9.webp"
+    },
+    {
+      "id": "bg_10",
+      "name": "Background 10",
+      "thumbnail": "bg_10.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_10.webp"
+    },
+    {
+      "id": "bg_11",
+      "name": "Background 11",
+      "thumbnail": "bg_11.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_11.webp"
+    },
+    {
+      "id": "bg_12",
+      "name": "Background 12",
+      "thumbnail": "bg_12.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_12.webp"
+    },
+    {
+      "id": "bg_13",
+      "name": "Background 13",
+      "thumbnail": "bg_13.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_13.webp"
+    },
+    {
+      "id": "bg_14",
+      "name": "Background 14",
+      "thumbnail": "bg_14.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_14.webp"
+    },
+    {
+      "id": "bg_15",
+      "name": "Background 15",
+      "thumbnail": "bg_15.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_15.webp"
+    },
+    {
+      "id": "bg_16",
+      "name": "Background 16",
+      "thumbnail": "bg_16.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_16.webp"
+    },
+    {
+      "id": "bg_17",
+      "name": "Background 17",
+      "thumbnail": "bg_17.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_17.webp"
+    },
+    {
+      "id": "bg_18",
+      "name": "Background 18",
+      "thumbnail": "bg_18.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_18.webp"
+    },
+    {
+      "id": "bg_19",
+      "name": "Background 19",
+      "thumbnail": "bg_19.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_19.webp"
+    },
+    {
+      "id": "bg_20",
+      "name": "Background 20",
+      "thumbnail": "bg_20.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_20.webp"
+    },
+    {
+      "id": "bg_21",
+      "name": "Background 21",
+      "thumbnail": "bg_21.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_21.webp"
+    },
+    {
+      "id": "bg_22",
+      "name": "Background 22",
+      "thumbnail": "bg_22.png",
+      "premium": true,
+      "url": "icons/lammatech_custom/bg_icon/bg_22.webp"
+    }
+  ]
+}
