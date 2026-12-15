@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 2026121401,
+  "version": 2026121501,
   "minAppVersionCode": 1,
   "files": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "name": "data_widget_native_lammatech.json",
-      "size": 49929,
-      "sha256": "1185336e4be9ccd765e6ded1ab609fe4f46dfab34f2626cb5e0c3baada8cb04e"
+      "size": 49921,
+      "sha256": "bb75a6e896679fa495991150a28176b79e706569c01e21f7d632c15a294a0ed4"
     },
     {
       "name": "data_widget_photo_lammatech.json",
