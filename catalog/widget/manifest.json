@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 2026121501,
+  "version": 2026121601,
   "minAppVersionCode": 1,
   "files": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "name": "data_widget_maxlabs.json",
-      "size": 74248,
-      "sha256": "8d1efd6d36e56227a982e1c653da2cd47650925bab1787ecb975ebba991a9978"
+      "size": 75364,
+      "sha256": "5a3d99f8e248c8e61c94788655087745d3611c9e3059b4e4f93a2627981a1066"
     },
     {
       "name": "data_widget_native_lammatech.json",
-      "size": 49921,
-      "sha256": "bb75a6e896679fa495991150a28176b79e706569c01e21f7d632c15a294a0ed4"
+      "size": 51867,
+      "sha256": "6a39aebff414a15144b711ea8ddb276f208121657fed1b4972a5148b70a3f8eb"
     },
     {
       "name": "data_widget_photo_lammatech.json",

@@ -1,0 +1,1862 @@
+[
+  {
+    "id": 680067,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_7/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_7/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680070,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_8/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_8/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680073,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_9/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_9/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680076,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_31/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_31/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680079,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_32/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_32/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680082,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_33/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_33/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680085,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_34/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_34/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680088,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_35/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_35/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680091,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_36/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_36/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680094,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_37/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_37/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680097,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_38/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_38/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680100,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_39/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_39/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680103,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_40/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_40/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680106,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_41/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_41/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680109,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_42/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_42/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680112,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_43/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_43/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680115,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_44/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_44/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680118,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_45/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_45/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680121,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_46/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_46/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680124,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_47/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_47/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680127,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_48/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_48/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680130,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_49/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_49/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680133,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_50/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_50/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680136,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_51/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_51/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680139,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_52/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_52/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680142,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_53/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_53/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680145,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_54/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_54/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680148,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_55/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_55/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680151,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_56/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_56/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680154,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_57/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_57/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680157,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_58/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_58/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680160,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_59/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_59/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680163,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_60/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_60/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680166,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_61/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_61/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680169,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_62/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_62/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680172,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_63/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_63/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680175,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_64/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_64/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680178,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_65/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_65/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680181,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_66/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_66/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680184,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_67/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_67/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680187,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_68/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_68/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680190,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_69/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_69/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680193,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_70/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_70/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680196,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_71/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_71/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680199,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_72/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_72/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680202,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_73/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_73/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680205,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_74/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_74/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680208,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_75/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_75/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680211,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_76/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_76/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680214,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_77/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_77/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680217,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_78/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_78/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680220,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_79/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_79/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680223,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_80/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_80/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680226,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_81/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_81/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680229,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_82/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_82/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680232,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_83/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_83/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680235,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_84/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_84/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680238,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_85/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_85/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680241,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_86/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_86/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680244,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_87/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_87/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680247,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_88/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_88/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680250,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_89/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_89/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680253,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_90/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_90/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680256,
+    "span": 1,
+    "type": 1,
+    "thumbnail": "widgets/catalog/lammatech/clock/clock_91/small_preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/lammatech/clock/clock_91/background.webp",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680026,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_3/medium_preview.webp",
+    "prefs": {
+      "layout": "month",
+      "monthTitleWithYear": true,
+      "weekStartsMonday": true,
+      "showAdjacentDays": true,
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_3/medium_background.webp",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680029,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_4/medium_preview.webp",
+    "prefs": {
+      "layout": "month",
+      "monthTitleWithYear": true,
+      "weekStartsMonday": true,
+      "showAdjacentDays": true,
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_4/medium_background.webp",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680032,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_5/medium_preview.webp",
+    "prefs": {
+      "layout": "month",
+      "monthTitleWithYear": true,
+      "weekStartsMonday": true,
+      "showAdjacentDays": true,
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_5/medium_background.webp",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680035,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_7/medium_preview.webp",
+    "prefs": {
+      "layout": "month",
+      "monthTitleWithYear": true,
+      "weekStartsMonday": true,
+      "showAdjacentDays": true,
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_7/medium_background.webp",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680038,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_8/medium_preview.webp",
+    "prefs": {
+      "layout": "month",
+      "monthTitleWithYear": true,
+      "weekStartsMonday": true,
+      "showAdjacentDays": true,
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_8/medium_background.webp",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680041,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_9/medium_preview.webp",
+    "prefs": {
+      "layout": "month",
+      "monthTitleWithYear": true,
+      "weekStartsMonday": true,
+      "showAdjacentDays": true,
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_9/medium_background.webp",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680044,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_10/medium_preview.webp",
+    "prefs": {
+      "layout": "month",
+      "monthTitleWithYear": true,
+      "weekStartsMonday": true,
+      "showAdjacentDays": true,
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_10/medium_background.webp",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680047,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_13/medium_preview.webp",
+    "prefs": {
+      "layout": "month",
+      "monthTitleWithYear": true,
+      "weekStartsMonday": true,
+      "showAdjacentDays": true,
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_13/medium_background.webp",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680050,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_16/medium_preview.webp",
+    "prefs": {
+      "calTodayTextColor": "#C8187E",
+      "calTodayBgColor": "#FFE7C4",
+      "calSundayColor": "#FFFFFF",
+      "layout": "date_month",
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_16/medium_background.webp",
+      "calHeaderColor": "#C8187E",
+      "calDayColor": "#C8187E",
+      "descColor": "#FFFFFF",
+      "titleColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680053,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_17/medium_preview.webp",
+    "prefs": {
+      "layout": "date_month",
+      "calSundayColor": "#2B5C9E",
+      "calTodayBgColor": "#C9C0D6",
+      "calTodayTextColor": "#1C1820",
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_17/medium_background.webp",
+      "calHeaderColor": "#1C1820",
+      "calDayColor": "#1C1820",
+      "descColor": "#FFFFFF",
+      "titleColor": "#1C1820"
+    }
+  },
+  {
+    "id": 680056,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_18/medium_preview.webp",
+    "prefs": {
+      "dateOffsetY": -10,
+      "gridOffsetY": -30,
+      "layout": "date_month",
+      "calSundayColor": "#2B5C9E",
+      "calTodayBgColor": "#C9C0D6",
+      "calTodayTextColor": "#1C1820",
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_18/medium_background.webp",
+      "calHeaderColor": "#1C1820",
+      "calDayColor": "#1C1820",
+      "descColor": "#FFFFFF",
+      "titleColor": "#1C1820"
+    }
+  },
+  {
+    "id": 680059,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_19/medium_preview.webp",
+    "prefs": {
+      "layout": "weekday_date_month",
+      "calSundayColor": "#3A2A8C",
+      "calTodayBgColor": "#C9C0D6",
+      "calTodayTextColor": "#1C1820",
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_19/medium_background.webp",
+      "calHeaderColor": "#1C1820",
+      "calDayColor": "#1C1820",
+      "descColor": "#FFFFFF",
+      "titleColor": "#1C1820"
+    }
+  },
+  {
+    "id": 680062,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_20/medium_preview.webp",
+    "prefs": {
+      "layout": "weekday_date_month",
+      "calSundayColor": "#C2505A",
+      "calTodayBgColor": "#C9C0D6",
+      "calTodayTextColor": "#1C1820",
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_20/medium_background.webp",
+      "calHeaderColor": "#1C1820",
+      "calDayColor": "#1C1820",
+      "descColor": "#FFFFFF",
+      "titleColor": "#1C1820"
+    }
+  },
+  {
+    "id": 680065,
+    "span": 2,
+    "type": 4,
+    "thumbnail": "widgets/catalog/lammatech/calendar/calendar_21/medium_preview.webp",
+    "prefs": {
+      "dateOffsetY": -26,
+      "gridOffsetX": -32,
+      "layout": "weekday_date_month",
+      "calSundayColor": "#2E1A80",
+      "calTodayBgColor": "#C9C0D6",
+      "calTodayTextColor": "#1C1820",
+      "backgroundPhotoUri": "widgets/catalog/lammatech/calendar/calendar_21/medium_background.webp",
+      "calHeaderColor": "#1C1820",
+      "calDayColor": "#1C1820",
+      "descColor": "#FFFFFF",
+      "titleColor": "#1C1820"
+    }
+  },
+  {
+    "id": 680290,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_1/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_1/medium_background.webp",
+      "timeColor": "#ffffff",
+      "dateColor": "#ffffff",
+      "dayOfWeekColor": "#ffffff"
+    }
+  },
+  {
+    "id": 680293,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_2/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_2/medium_background.webp",
+      "timeColor": "#ffffff",
+      "dateColor": "#ffffff",
+      "dayOfWeekColor": "#ffffff"
+    }
+  },
+  {
+    "id": 680296,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_3/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_3/background.webp",
+      "timeColor": "#ffffff",
+      "dateColor": "#ffffff",
+      "dayOfWeekColor": "#ffffff"
+    }
+  },
+  {
+    "id": 680299,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_4/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_4/medium_background.webp",
+      "timeColor": "#ffffff",
+      "dateColor": "#ffffff",
+      "dayOfWeekColor": "#ffffff"
+    }
+  },
+  {
+    "id": 680302,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_5/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_5/medium_background.webp",
+      "timeColor": "#FFBE82",
+      "dateColor": "#FFBE82",
+      "dayOfWeekColor": "#FFBE82"
+    }
+  },
+  {
+    "id": 680305,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_6/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_6/medium_background.webp",
+      "timeColor": "#F9F38D",
+      "dateColor": "#F9F38D",
+      "dayOfWeekColor": "#F9F38D"
+    }
+  },
+  {
+    "id": 680308,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_7/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_7/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680311,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_8/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_8/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680314,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_9/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_9/background.webp",
+      "timeColor": "#844B4B",
+      "dateColor": "#844B4B",
+      "dayOfWeekColor": "#844B4B"
+    }
+  },
+  {
+    "id": 680317,
+    "span": 2,
+    "type": 8,
+    "thumbnail": "widgets/catalog/lammatech/digital_clock/digital_clock_10/medium_preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/lammatech/calendar/calendar_10/medium_background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 680001,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/lammatech/battery/battery_1/small_preview.webp",
+    "prefs": {
+      "textColor": "#6C594B",
+      "baseUrl": "lammatech:battery_1"
+    }
+  },
+  {
+    "id": 680004,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/lammatech/battery/battery_2/small_preview.webp",
+    "prefs": {
+      "textColor": "#FF7190",
+      "baseUrl": "lammatech:battery_2"
+    }
+  },
+  {
+    "id": 680007,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/lammatech/battery/battery_3/small_preview.webp",
+    "prefs": {
+      "textColor": "#027DDF",
+      "baseUrl": "lammatech:battery_3"
+    }
+  },
+  {
+    "id": 680010,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/lammatech/battery/battery_4/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "baseUrl": "lammatech:battery_4"
+    }
+  },
+  {
+    "id": 680013,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/lammatech/battery/battery_5/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "baseUrl": "lammatech:battery_5"
+    }
+  },
+  {
+    "id": 680016,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/lammatech/battery/battery_6/small_preview.webp",
+    "prefs": {
+      "textColor": "#60773C",
+      "baseUrl": "lammatech:battery_6"
+    }
+  },
+  {
+    "id": 680019,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/lammatech/battery/battery_7/small_preview.webp",
+    "prefs": {
+      "textColor": "#85180F",
+      "baseUrl": "lammatech:battery_7"
+    }
+  },
+  {
+    "id": 680022,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/lammatech/battery/battery_8/small_preview.webp",
+    "prefs": {
+      "textColor": "#7CB935",
+      "baseUrl": "lammatech:battery_8"
+    }
+  },
+  {
+    "id": 680259,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_1/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_1/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680262,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_2/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_2/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680265,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_3/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_3/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680268,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_4/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_4/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680271,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_5/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_5/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680274,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_5/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_5/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680277,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_7/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_7/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680280,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_8/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_8/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680283,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_9/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_9/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680286,
+    "span": 1,
+    "type": 15,
+    "thumbnail": "widgets/catalog/lammatech/daily_quote/quote_10/small_preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/lammatech/daily_quote/quote_10/small_preview.webp",
+      "style": 1,
+      "collection": "positive"
+    }
+  },
+  {
+    "id": 680434,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_1/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_1/medium_background.webp"
+    }
+  },
+  {
+    "id": 680437,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_2/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_2/medium_background.webp"
+    }
+  },
+  {
+    "id": 680440,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_3/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_3/medium_background.webp"
+    }
+  },
+  {
+    "id": 680443,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_4/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_4/medium_background.webp"
+    }
+  },
+  {
+    "id": 680446,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_5/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_5/medium_background.webp"
+    }
+  },
+  {
+    "id": 680449,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_6/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_6/medium_background.webp"
+    }
+  },
+  {
+    "id": 680452,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_7/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_7/medium_background.webp"
+    }
+  },
+  {
+    "id": 680455,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_8/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_8/medium_background.webp"
+    }
+  },
+  {
+    "id": 680458,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_9/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_9/medium_background.webp"
+    }
+  },
+  {
+    "id": 680461,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_10/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_10/medium_background.webp"
+    }
+  },
+  {
+    "id": 680464,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_31/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_31/medium_background.webp"
+    }
+  },
+  {
+    "id": 680467,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_32/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_32/medium_background.webp"
+    }
+  },
+  {
+    "id": 680470,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_33/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_33/medium_background.webp"
+    }
+  },
+  {
+    "id": 680473,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_34/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_34/medium_background.webp"
+    }
+  },
+  {
+    "id": 680476,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_35/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_35/background.webp"
+    }
+  },
+  {
+    "id": 680479,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_36/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_36/medium_background.webp"
+    }
+  },
+  {
+    "id": 680482,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_37/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_37/medium_background.webp"
+    }
+  },
+  {
+    "id": 680485,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_38/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_38/background.webp"
+    }
+  },
+  {
+    "id": 680488,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_39/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_39/medium_background.webp"
+    }
+  },
+  {
+    "id": 680491,
+    "span": 2,
+    "type": 16,
+    "thumbnail": "widgets/catalog/lammatech/xpanel/xpanel_40/medium_preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/lammatech/xpanel/xpanel_40/medium_background.webp"
+    }
+  },
+  {
+    "id": 680343,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_1/preview.webp",
+    "prefs": {
+      "textColor": "#ffffff",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_1/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680346,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_2/preview.webp",
+    "prefs": {
+      "textColor": "#4E4E4E",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_2/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680349,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_3/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_3/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680352,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_4/preview.webp",
+    "prefs": {
+      "textColor": "#000000",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_4/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680355,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_5/preview.webp",
+    "prefs": {
+      "textColor": "#722121",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_5/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680358,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_6/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_6/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680361,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_7/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_7/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680364,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_8/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_8/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680367,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_9/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_9/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680370,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_10/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_10/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680373,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_11/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_11/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680376,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_12/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_12/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680379,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_13/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_13/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680382,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_14/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_14/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680385,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_15/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_15/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680388,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_16/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_16/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680391,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_17/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_17/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680394,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_18/preview.webp",
+    "prefs": {
+      "textColor": "#953A3A",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_18/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680397,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_19/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_19/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680400,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_20/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_20/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680403,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_21/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_21/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680406,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_22/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_22/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680409,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_23/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_23/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680412,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_24/preview.webp",
+    "prefs": {
+      "textColor": "#AA6C6C",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_24/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680415,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_25/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_25/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680418,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_26/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_26/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680421,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_27/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_27/background.webp",
+      "style": 1
+    }
+  },
+  {
+    "id": 680424,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_28/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_28/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680427,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_29/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_29/background.webp",
+      "style": 2
+    }
+  },
+  {
+    "id": 680430,
+    "span": 1,
+    "type": 17,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_30/preview.webp",
+    "prefs": {
+      "textColor": "#FFFFFF",
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_30/background.webp",
+      "style": 2
+    }
+  }
+]

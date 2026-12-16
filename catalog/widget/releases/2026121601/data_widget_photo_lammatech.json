@@ -1,0 +1,98 @@
+[
+  {
+    "id": 680319,
+    "span": 1,
+    "type": 5,
+    "thumbnail": "widgets/catalog/lammatech/photo/photo_3/small_preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/lammatech/photo/photo_3/small_preview.webp"
+      ]
+    },
+    "isReward": false
+  },
+  {
+    "id": 680322,
+    "span": 1,
+    "type": 5,
+    "thumbnail": "widgets/catalog/lammatech/photo/photo_4/small_preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/lammatech/photo/photo_4/small_preview.webp"
+      ]
+    },
+    "isReward": false
+  },
+  {
+    "id": 680325,
+    "span": 1,
+    "type": 5,
+    "thumbnail": "widgets/catalog/lammatech/photo/photo_5/small_preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/lammatech/photo/photo_5/small_preview.webp"
+      ]
+    },
+    "isReward": false
+  },
+  {
+    "id": 680328,
+    "span": 1,
+    "type": 5,
+    "thumbnail": "widgets/catalog/lammatech/photo/photo_6/small_preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/lammatech/photo/photo_6/small_preview.webp"
+      ]
+    },
+    "isReward": false
+  },
+  {
+    "id": 680331,
+    "span": 1,
+    "type": 5,
+    "thumbnail": "widgets/catalog/lammatech/photo/photo_7/small_preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/lammatech/photo/photo_7/small_preview.webp"
+      ]
+    },
+    "isReward": false
+  },
+  {
+    "id": 680334,
+    "span": 1,
+    "type": 5,
+    "thumbnail": "widgets/catalog/lammatech/photo/photo_8/small_preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/lammatech/photo/photo_8/small_preview.webp"
+      ]
+    },
+    "isReward": false
+  },
+  {
+    "id": 680337,
+    "span": 1,
+    "type": 5,
+    "thumbnail": "widgets/catalog/lammatech/photo/photo_9/small_preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/lammatech/photo/photo_9/small_preview.webp"
+      ]
+    },
+    "isReward": false
+  },
+  {
+    "id": 680340,
+    "span": 1,
+    "type": 5,
+    "thumbnail": "widgets/catalog/lammatech/photo/photo_10/small_preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/lammatech/photo/photo_10/small_preview.webp"
+      ]
+    },
+    "isReward": false
+  }
+]

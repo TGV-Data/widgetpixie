@@ -1,0 +1,2844 @@
+[
+  {
+    "id": 20001,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_1/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_1/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20031,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_1/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_1/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20061,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_1/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_1/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20091,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_2/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_2/background.webp",
+      "timeColor": "#ffffff",
+      "dateColor": "#ffffff",
+      "dayOfWeekColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20002,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_2/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_2/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20032,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_2/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_2/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20062,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_2/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_2/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20092,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_3/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_3/background.webp",
+      "timeColor": "#ffffff",
+      "dateColor": "#ffffff",
+      "dayOfWeekColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20003,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_3/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_3/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20033,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_3/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_3/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20063,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_3/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_3/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20093,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_4/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_4/background.webp",
+      "timeColor": "#ffffff",
+      "dateColor": "#ffffff",
+      "dayOfWeekColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20004,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_4/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_4/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20034,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_4/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_4/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20064,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_4/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_4/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20094,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_5/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_5/background.webp",
+      "timeColor": "#FFBE82",
+      "dateColor": "#FFBE82",
+      "dayOfWeekColor": "#FFBE82"
+    }
+  },
+  {
+    "id": 20005,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_5/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_5/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20035,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_5/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_5/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20065,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_5/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_5/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#F15E83",
+      "calDayColor": "#F15E83",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20095,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_6/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_6/background.webp",
+      "timeColor": "#F9F38D",
+      "dateColor": "#F9F38D",
+      "dayOfWeekColor": "#F9F38D"
+    }
+  },
+  {
+    "id": 20006,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_6/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_6/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20036,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_6/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_6/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20066,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_6/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_6/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FCE666",
+      "calDayColor": "#FCE666",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20096,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_7/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_7/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20007,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_7/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_7/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20037,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_7/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_7/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20067,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_7/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_7/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#A1C277",
+      "calDayColor": "#A1C277",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20097,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_8/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_8/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20008,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_8/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_8/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20038,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_8/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_8/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20068,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_8/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_8/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20098,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_9/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_9/background.webp",
+      "timeColor": "#844B4B",
+      "dateColor": "#844B4B",
+      "dayOfWeekColor": "#844B4B"
+    }
+  },
+  {
+    "id": 20009,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_9/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_9/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20039,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_9/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_9/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20069,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_9/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_9/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20099,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_10/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_10/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20010,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_10/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_10/background.webp",
+      "textColor": "#466278",
+      "hourHandColor": "#466278",
+      "minuteHandColor": "#466278"
+    }
+  },
+  {
+    "id": 20040,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_10/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_10/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20070,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_10/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_10/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20100,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_11/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_11/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20011,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_11/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_11/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20041,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_11/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_11/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20071,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_11/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_11/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20101,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_12/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_12/background.webp",
+      "timeColor": "#3D76AC",
+      "dateColor": "#3D76AC",
+      "dayOfWeekColor": "#3D76AC"
+    }
+  },
+  {
+    "id": 20012,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_12/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_12/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20042,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_12/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_12/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20072,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_12/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_12/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#7A9B93",
+      "calDayColor": "#7A9B93",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20102,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_13/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_13/background.webp",
+      "timeColor": "#F5F6F6",
+      "dateColor": "#F5F6F6",
+      "dayOfWeekColor": "#F5F6F6"
+    }
+  },
+  {
+    "id": 20013,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_13/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_13/background.webp",
+      "textColor": "#953A3A",
+      "hourHandColor": "#953A3A",
+      "minuteHandColor": "#953A3A"
+    }
+  },
+  {
+    "id": 20043,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_13/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_13/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20073,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_13/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_13/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFD636",
+      "calDayColor": "#FFD636",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20103,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_14/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_14/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20014,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_14/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_14/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20044,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_14/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_14/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20074,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_14/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_14/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20104,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_15/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_15/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20015,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_15/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_15/background.webp",
+      "textColor": "#FFFFFF",
+      "hourHandColor": "#FFFFFF",
+      "minuteHandColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20045,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_15/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_15/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20075,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_15/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_15/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#953A3A",
+      "calDayColor": "#953A3A",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20105,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_16/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_16/background.webp",
+      "timeColor": "#FFE3E3",
+      "dateColor": "#FFE3E3",
+      "dayOfWeekColor": "#FFE3E3"
+    }
+  },
+  {
+    "id": 20016,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_16/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_16/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20046,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_16/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_16/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20076,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_16/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_16/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#7D2929",
+      "calDayColor": "#7D2929",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20106,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_17/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_17/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20017,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_17/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_17/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20047,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_17/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_17/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20077,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_17/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_17/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20107,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_18/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_18/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20018,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_18/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_18/background.webp",
+      "textColor": "#000000",
+      "hourHandColor": "#000000",
+      "minuteHandColor": "#000000"
+    }
+  },
+  {
+    "id": 20048,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_18/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_18/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20078,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_18/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_18/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20108,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_19/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_19/background.webp",
+      "timeColor": "#652D2D",
+      "dateColor": "#652D2D",
+      "dayOfWeekColor": "#652D2D"
+    }
+  },
+  {
+    "id": 20019,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_19/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_19/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20049,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_19/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_19/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20079,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_19/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_19/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#E0BC30",
+      "calDayColor": "#E0BC30",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20109,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_20/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_20/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20020,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_20/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_20/background.webp",
+      "textColor": "#FFFFFF",
+      "hourHandColor": "#FFFFFF",
+      "minuteHandColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20050,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_20/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_20/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20080,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_20/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_20/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20110,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_21/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_21/background.webp",
+      "timeColor": "#ADC391",
+      "dateColor": "#ADC391",
+      "dayOfWeekColor": "#ADC391"
+    }
+  },
+  {
+    "id": 20021,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_21/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_21/background.webp",
+      "textColor": "#233490",
+      "hourHandColor": "#233490",
+      "minuteHandColor": "#233490"
+    }
+  },
+  {
+    "id": 20051,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_21/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_21/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20081,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_21/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_21/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20111,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_22/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_22/background.webp",
+      "timeColor": "#B14FFF",
+      "dateColor": "#B14FFF",
+      "dayOfWeekColor": "#B14FFF"
+    }
+  },
+  {
+    "id": 20022,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_22/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_22/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20052,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_22/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_22/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20082,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_22/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_22/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#00877F",
+      "calDayColor": "#00877F",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20112,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_23/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_23/background.webp",
+      "timeColor": "#000000",
+      "dateColor": "#000000",
+      "dayOfWeekColor": "#000000"
+    }
+  },
+  {
+    "id": 20023,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_23/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_23/background.webp",
+      "textColor": "#FFFFFF",
+      "hourHandColor": "#FFFFFF",
+      "minuteHandColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20053,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_23/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_23/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20083,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_23/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_23/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20113,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_24/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_24/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20024,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_24/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_24/background.webp",
+      "textColor": "#4F4831",
+      "hourHandColor": "#4F4831",
+      "minuteHandColor": "#4F4831"
+    }
+  },
+  {
+    "id": 20054,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_24/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_24/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20084,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_24/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_24/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FAEEC0",
+      "calDayColor": "#FAEEC0",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20114,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_25/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_25/background.webp",
+      "timeColor": "#C77324",
+      "dateColor": "#C77324",
+      "dayOfWeekColor": "#C77324"
+    }
+  },
+  {
+    "id": 20025,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_25/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_25/background.webp",
+      "textColor": "#FFFFFF",
+      "hourHandColor": "#FFFFFF",
+      "minuteHandColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20055,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_25/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_25/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20085,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_25/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_25/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20115,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_26/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_26/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20026,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_26/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_26/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20056,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_26/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_26/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20086,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_26/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_26/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20116,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_27/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_27/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20027,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_27/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_27/background.webp",
+      "textColor": "#ffffff",
+      "hourHandColor": "#ffffff",
+      "minuteHandColor": "#ffffff"
+    }
+  },
+  {
+    "id": 20057,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_27/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_27/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20087,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_27/preview.webp",
+    "prefs": {
+      "layout": "month",
+      "weekStartsMonday": true,
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_27/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20117,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_28/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_28/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20028,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_28/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_28/background.webp",
+      "textColor": "#FFFFFF",
+      "hourHandColor": "#FFFFFF",
+      "minuteHandColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20058,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_28/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_28/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20088,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_28/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_28/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#DC8E8E",
+      "calDayColor": "#DC8E8E",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20118,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_29/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_29/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20029,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_29/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_29/background.webp",
+      "textColor": "#FFFFFF",
+      "hourHandColor": "#FFFFFF",
+      "minuteHandColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20059,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_29/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_29/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20089,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_29/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_29/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#DDCA7F",
+      "calDayColor": "#DDCA7F",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20119,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_30/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_30/background.webp",
+      "timeColor": "#466278",
+      "dateColor": "#466278",
+      "dayOfWeekColor": "#466278"
+    }
+  },
+  {
+    "id": 20030,
+    "type": 1,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/clock/clock_30/preview.webp",
+    "prefs": {
+      "photoUri": "widgets/catalog/maxlabs/clock/clock_30/background.webp",
+      "textColor": "#8F0000",
+      "hourHandColor": "#8F0000",
+      "minuteHandColor": "#8F0000"
+    }
+  },
+  {
+    "id": 20060,
+    "type": 5,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/photo/photo_30/preview.webp",
+    "prefs": {
+      "photoUris": [
+        "widgets/catalog/maxlabs/photo/photo_30/preview.webp"
+      ]
+    }
+  },
+  {
+    "id": 20090,
+    "type": 4,
+    "span": 2,
+    "thumbnail": "widgets/catalog/maxlabs/calendar/calendar_30/preview.webp",
+    "prefs": {
+      "layout": "date",
+      "backgroundPhotoUri": "widgets/catalog/maxlabs/calendar/calendar_30/background.webp",
+      "titleText": "",
+      "descText": "",
+      "calHeaderColor": "#FFFFFF",
+      "calDayColor": "#FFFFFF",
+      "calTodayBgColor": "#402C2C",
+      "calTodayTextColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 20120,
+    "type": 8,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/digital_clock/digital_clock_31/preview.webp",
+    "prefs": {
+      "bgImagePath": "widgets/catalog/maxlabs/digital_clock/digital_clock_31/background.webp",
+      "timeColor": "#FFFFFF",
+      "dateColor": "#FFFFFF",
+      "dayOfWeekColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21001,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_26/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_26/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21002,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_27/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_27/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21003,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_28/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_28/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21004,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_29/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_29/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21005,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_30/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_30/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21006,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_16/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_16/",
+      "textColor": "#580000"
+    }
+  },
+  {
+    "id": 21007,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_17/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_17/",
+      "textColor": "#580000"
+    }
+  },
+  {
+    "id": 21008,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_18/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_18/",
+      "textColor": "#DA8F85"
+    }
+  },
+  {
+    "id": 21009,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_19/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_19/",
+      "textColor": "#0083D4"
+    }
+  },
+  {
+    "id": 21010,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_20/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_20/",
+      "textColor": "#B90000"
+    }
+  },
+  {
+    "id": 21011,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_21/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_21/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21012,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_22/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_22/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21013,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_23/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_23/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21014,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_24/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_24/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21015,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_25/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_25/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21016,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_anime_1/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_anime_1/",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 21017,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_1/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_1/",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 21018,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_6/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_6/",
+      "textColor": "#F187B6"
+    }
+  },
+  {
+    "id": 21019,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_7/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_7/",
+      "textColor": "#94CCFE"
+    }
+  },
+  {
+    "id": 21020,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_8/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_8/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21021,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_9/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_9/",
+      "textColor": "#F17166"
+    }
+  },
+  {
+    "id": 21022,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_10/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_10/",
+      "textColor": "#046620"
+    }
+  },
+  {
+    "id": 21023,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_11/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_11/",
+      "textColor": "#FFCF01"
+    }
+  },
+  {
+    "id": 21024,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_12/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_12/",
+      "textColor": "#FFFFFF"
+    }
+  },
+  {
+    "id": 21025,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_13/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_13/",
+      "textColor": "#FFA1B9"
+    }
+  },
+  {
+    "id": 21026,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_14/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_14/",
+      "textColor": "#6B1F2A"
+    }
+  },
+  {
+    "id": 21027,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_15/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_15/",
+      "textColor": "#6B1F2A"
+    }
+  },
+  {
+    "id": 21028,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_2/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_2/",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 21029,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_3/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_3/",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 21030,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_4/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_4/",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 21031,
+    "span": 1,
+    "type": 14,
+    "thumbnail": "widgets/catalog/maxlabs/battery/battery_5/preview.webp",
+    "prefs": {
+      "baseUrl": "widgets/catalog/maxlabs/battery/battery_5/",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 22001,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_1/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_1/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 1
+    }
+  },
+  {
+    "id": 22002,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_2/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_2/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 1
+    }
+  },
+  {
+    "id": 22003,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_3/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_3/background.webp",
+      "textColor": "#0B0400",
+      "collection": "positive",
+      "style": 1
+    }
+  },
+  {
+    "id": 22004,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_4/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_4/background.webp",
+      "textColor": "#0B0400",
+      "collection": "positive",
+      "style": 1
+    }
+  },
+  {
+    "id": 22005,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_5/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_5/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22006,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_6/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_6/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 1
+    }
+  },
+  {
+    "id": 22007,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_7/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_7/background.webp",
+      "textColor": "#F1C4C4",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22008,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_8/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_8/background.webp",
+      "textColor": "#9E702A",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22009,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_9/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_9/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22010,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_10/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_10/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22011,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_11/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_11/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 1
+    }
+  },
+  {
+    "id": 22012,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_12/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_12/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22013,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_13/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_13/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22014,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_14/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_14/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22015,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_15/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_15/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22016,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_16/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_16/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 1
+    }
+  },
+  {
+    "id": 22017,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_17/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_17/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22018,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_18/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_18/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22019,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_19/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_19/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22020,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_20/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_20/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22021,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_21/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_21/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 1
+    }
+  },
+  {
+    "id": 22022,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_22/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_22/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22023,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_23/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_23/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22024,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_24/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_24/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22025,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_25/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_25/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22026,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_26/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_26/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 1
+    }
+  },
+  {
+    "id": 22027,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_27/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_27/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22028,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_28/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_28/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 22029,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_29/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_29/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "inspirational",
+      "style": 2
+    }
+  },
+  {
+    "id": 22030,
+    "type": 15,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/daily_quote/quote_30/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/daily_quote/quote_30/background.webp",
+      "textColor": "#FFFFFF",
+      "collection": "positive",
+      "style": 2
+    }
+  },
+  {
+    "id": 24001,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_1/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_1/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24002,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_2/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_2/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24003,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_3/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_3/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24004,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_4/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_4/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24005,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_5/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_5/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24006,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_6/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_6/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24007,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_7/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_7/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24008,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_8/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_8/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24009,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_9/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_9/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24010,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_10/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_10/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24011,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_11/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_11/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24012,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_12/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_12/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24013,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_13/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_13/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24014,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_14/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_14/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24015,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_15/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_15/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24016,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_16/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_16/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24017,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_17/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_17/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24018,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_18/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_18/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24019,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_19/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_19/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24020,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_20/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_20/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24021,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_21/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_21/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24022,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_22/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_22/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24023,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_23/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_23/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24024,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_24/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_24/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24025,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_25/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_25/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24026,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_26/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_26/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24027,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_27/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_27/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24028,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_28/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_28/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24029,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_29/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_29/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 24030,
+    "type": 16,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/xpanel/xpanel_30/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/xpanel/xpanel_30/background.webp",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "id": 23001,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_1/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_1/background.webp",
+      "textColor": "#ffffff",
+      "style": 1
+    }
+  },
+  {
+    "id": 23002,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_2/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_2/background.webp",
+      "textColor": "#4E4E4E",
+      "style": 1
+    }
+  },
+  {
+    "id": 23003,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_3/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_3/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23004,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_4/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_4/background.webp",
+      "textColor": "#000000",
+      "style": 2
+    }
+  },
+  {
+    "id": 23005,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_5/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_5/background.webp",
+      "textColor": "#722121",
+      "style": 2
+    }
+  },
+  {
+    "id": 23006,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_6/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_6/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23007,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_7/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_7/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23008,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_8/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_8/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23009,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_9/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_9/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23010,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_10/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_10/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23011,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_11/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_11/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23012,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_12/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_12/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23013,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_13/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_13/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23014,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_14/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_14/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23015,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_15/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_15/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23016,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_16/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_16/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23017,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_17/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_17/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23018,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_18/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_18/background.webp",
+      "textColor": "#953A3A",
+      "style": 2
+    }
+  },
+  {
+    "id": 23019,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_19/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_19/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23020,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_20/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_20/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23021,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_21/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_21/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23022,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_22/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_22/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23023,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_23/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_23/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23024,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_24/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_24/background.webp",
+      "textColor": "#AA6C6C",
+      "style": 2
+    }
+  },
+  {
+    "id": 23025,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_25/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_25/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23026,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_26/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_26/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23027,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_27/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_27/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 1
+    }
+  },
+  {
+    "id": 23028,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_28/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_28/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23029,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_29/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_29/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  },
+  {
+    "id": 23030,
+    "type": 17,
+    "span": 1,
+    "thumbnail": "widgets/catalog/maxlabs/weather/weather_30/preview.webp",
+    "prefs": {
+      "backgroundUrl": "widgets/catalog/maxlabs/weather/weather_30/background.webp",
+      "textColor": "#FFFFFF",
+      "style": 2
+    }
+  }
+]
