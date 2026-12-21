@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 2026122201,
+  "version": 2026122202,
   "minAppVersionCode": 1,
   "files": [
     {
@@ -15,8 +15,8 @@
     },
     {
       "name": "control_center_maxlabs.json",
-      "size": 456696,
-      "sha256": "2e4071e6aa80f4978d161d50137680731baa3cddcee7036632f699b4e2a5f734"
+      "size": 471805,
+      "sha256": "c23d876e389a47367df37a80410cc1184276d671dcbc8764f888608632f43d8c"
     },
     {
       "name": "control_center_tomodev.json",
