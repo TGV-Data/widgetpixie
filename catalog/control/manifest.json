@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 2026121801,
+  "version": 2026122101,
   "minAppVersionCode": 1,
   "files": [
     {
@@ -10,18 +10,18 @@
     },
     {
       "name": "control_center_theme.json",
-      "size": 502169,
-      "sha256": "c8a0c8044ac00f3b4b303f42c504373e572effbc2d0d74726622b2e532253527"
+      "size": 497852,
+      "sha256": "3121b1a90aee14b33cdf642d17836866e2202d28a2f1dffbd7f8cfb31d32bf65"
     },
     {
       "name": "control_center_maxlabs.json",
-      "size": 430692,
-      "sha256": "68b8cebf37b263567f45a095181ef5cfbed304b603dc4c0aa9343adbdca61b87"
+      "size": 420984,
+      "sha256": "f38c89b71bdfb95474ab47ef2cdf3e99c58c1932c377763efea6cd9fef9806d4"
     },
     {
       "name": "control_center_tomodev.json",
-      "size": 880928,
-      "sha256": "f1ffe97c9c738d28e688dc69fed0e7d638df83d7c93a6a46b112c5dff32c1d0d"
+      "size": 836265,
+      "sha256": "80186812813e4ec14fb21d5733cca3ff4e70c4386405e55cd3c49f324668bd28"
     },
     {
       "name": "control_center_maxlabs_categories.json",
