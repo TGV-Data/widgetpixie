@@ -31,6 +31,7 @@ Tài liệu này mô tả cấu trúc chuẩn, quy ước định dạng, 10 nh�
 3. **Ảnh nền & icon cụm chức năng:** `imgBgConnection`, `imgBgMusic`/`imgMusic`, `imgBgVolume`/`imgVolume`, `imgBgLight`/`imgLight`, `imgFocus`.
 4. **Bộ icon bật/tắt (`itemIcons`):** Danh sách ~20–30 nút điều khiển, mỗi nút có 2 ảnh trạng thái **Bật (`on`)** và **Tắt (`off`)**.
 5. **Bảng màu UI:** `primaryColor`, `secondaryColor`, `bgColorSelected/Unselected`, `iconColorSelected/Unselected`.
+6. **Bố cục nút (`layout`, tuỳ chọn):** Danh sách key theo đúng thứ tự ô trên ảnh preview, app dùng làm layout mặc định khi người dùng chưa tự sửa. Key: `connection`, `music`, `brightness`, `volume`, `rotation`, `focus` (ô dài 2x1: nút Focus, hoặc Timeout ở bộ kiểu iOS), `silent` (ô vuông chuông/Do Not Disturb), key utility (`flashlight`, `clock`, `camera`, `low_power`, `screen_recording`, `voice_recording`, `calculator`, `setting`, `screenshot`, `lock_screen`, `qr_code`, `dark_mode`) và `empty` cho ô preview có nút nhưng data không có art (giữ chỗ trống để các nút khác đúng vị trí). Chỉ ghi key utility khi `itemIcons` có art cho key đó.
 
 ---
 

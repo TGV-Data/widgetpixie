@@ -1,0 +1,52 @@
+[
+  {
+    "type": "festival",
+    "en": "Festival",
+    "vi": "Lễ hội"
+  },
+  {
+    "type": "cartoon",
+    "en": "Cartoon",
+    "vi": "Hoạt hình"
+  },
+  {
+    "type": "cute",
+    "en": "Cute",
+    "vi": "Dễ thương"
+  },
+  {
+    "type": "aesthetic",
+    "en": "Aesthetic",
+    "vi": "Thẩm mỹ"
+  },
+  {
+    "type": "dark",
+    "en": "Dark",
+    "vi": "Tối giản"
+  },
+  {
+    "type": "pastel",
+    "en": "Pastel",
+    "vi": "Pastel"
+  },
+  {
+    "type": "nature",
+    "en": "Nature",
+    "vi": "Thiên nhiên"
+  },
+  {
+    "type": "neon",
+    "en": "Neon",
+    "vi": "Neon"
+  },
+  {
+    "type": "sport",
+    "en": "Sport",
+    "vi": "Thể thao"
+  },
+  {
+    "type": "kpop",
+    "en": "K-Pop",
+    "vi": "K-Pop"
+  }
+]
